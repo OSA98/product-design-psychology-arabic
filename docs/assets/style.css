@@ -93,7 +93,7 @@ li.done .tick::after{content:"✓"}
 .side-list .num{min-width:1.5rem;color:var(--muted);font-variant-numeric:tabular-nums}
 .side-list li.done a::after{content:"✓";margin-inline-start:auto;color:var(--blue)}
 .side-toggle{display:none}
-.onpage{position:sticky;top:var(--top);align-self:start;max-height:calc(100vh - var(--top));overflow-y:auto;padding:1.6rem 0 2rem;font-family:var(--ui);font-size:.84rem;line-height:1.5}
+.onpage{position:sticky;top:var(--top);align-self:start;max-height:calc(100vh - var(--top));overflow-y:auto;overflow-x:hidden;scrollbar-width:thin;padding:1.6rem 0 2rem;font-family:var(--ui);font-size:.84rem;line-height:1.5}
 .onpage p{font-weight:600;margin:0 0 .6rem;color:var(--muted)}
 .onpage ol{list-style:none;margin:0;padding:0;border-inline-start:1px solid var(--rule)}
 .onpage a{display:block;padding:.28rem .8rem;color:var(--muted);text-decoration:none;border-inline-start:2px solid transparent;margin-inline-start:-1px}
@@ -127,6 +127,7 @@ li.done .tick::after{content:"✓"}
 .prose li::marker{color:var(--blue)}
 .prose blockquote{margin:1.1rem 0;padding:.6rem 1.1rem;border-inline-start:3px solid var(--blue);background:var(--blue-soft);border-radius:10px}
 .prose blockquote p{margin:.35rem 0}
+.prose [dir="ltr"]{text-align:left}
 .prose strong{font-weight:700}
 .prose code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.86em;background:var(--blue-soft);padding:.1em .4em;border-radius:5px;direction:ltr;unicode-bidi:isolate}
 .prose pre{direction:ltr;text-align:left;background:var(--surface);border:1px solid var(--rule);border-radius:12px;padding:1rem 1.1rem;overflow-x:auto;line-height:1.45;font-size:.88rem}
