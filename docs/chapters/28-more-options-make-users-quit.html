@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الفصل 28: اختيارات أكتر = مستخدمين بيسيبوا | Product Design Psychology بالعربي</title>
+<meta name="description" content="كل ما تدّي المستخدم اختيارات أكتر، كل ما تدّيله قرارات أكتر. الـ Feature Fatigue و Hick&#x27;s Law بيوضحوا إن المميزات الزيادة بتكسب في جدول المقارنة وبتخسر في التجربة الحقيقية.">
+<meta property="og:title" content="الفصل 28: اختيارات أكتر = مستخدمين بيسيبوا | Product Design Psychology بالعربي">
+<meta property="og:description" content="كل ما تدّي المستخدم اختيارات أكتر، كل ما تدّيله قرارات أكتر. الـ Feature Fatigue و Hick&#x27;s Law بيوضحوا إن المميزات الزيادة بتكسب في جدول المقارنة وبتخسر في التجربة الحقيقية.">
+<meta property="og:image" content="https://productdesignpsychology.com/assets/images/cover-art.png">
+<meta name="theme-color" content="#2741E6">
+<script>try{var t=localStorage.getItem('pdp-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600;700&family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body class="chapter-page">
+<a class="skip" href="#content">انتقل للمحتوى</a>
+<header class="top">
+  <a class="brand" href="../index.html"><span class="brand-ar">علم نفس تصميم المنتجات</span><span class="brand-en">Product Design Psychology بالعربي</span></a>
+  <nav class="nav" aria-label="الأقسام">
+    <a href="../index.html#toc">الفهرس</a>
+    <a href="../glossary.html">القاموس</a>
+    <a href="../people.html">العلماء والتجارب</a>
+    <a href="../cheatsheet.html">ملخص الملخص</a>
+    <a href="https://github.com/OSA98/product-design-psychology-arabic">GitHub</a>
+  </nav>
+  <button class="theme" type="button" aria-label="تغيير الوضع الفاتح والغامق" title="فاتح / غامق"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z" fill="currentColor"/></svg></button>
+</header>
+<div class="progress" aria-hidden="true"><span></span></div>
+<button class="side-toggle" type="button" aria-controls="side" aria-expanded="false">الفصول</button>
+<div class="layout">
+<aside class="side" id="side" aria-label="الفصول"><div class="side-inner">
+<p class="side-part">المقدمة</p><ol class="side-list">
+<li data-ch="0"><a href="../chapters/00-introduction.html"><span class="num">0</span><span>المقدمة: التصميم = علم نفس</span></a></li>
+</ol>
+<p class="side-part">الجزء الأول: عقل المصمم</p><ol class="side-list">
+<li data-ch="1"><a href="../chapters/01-nobody-thinks-like-you.html"><span class="num">1</span><span>محدش بيفكر زيك</span></a></li>
+<li data-ch="2"><a href="../chapters/02-you-ruin-your-own-designs.html"><span class="num">2</span><span>إنت اللي بتبوّظ تصميماتك</span></a></li>
+<li data-ch="3"><a href="../chapters/03-design-for-your-ego.html"><span class="num">3</span><span>بتصمم عشان الـ Ego بتاعك</span></a></li>
+<li data-ch="4"><a href="../chapters/04-your-mind-lies-to-you.html"><span class="num">4</span><span>عقلك بيكدب عليك</span></a></li>
+<li data-ch="5"><a href="../chapters/05-taste-isnt-talent.html"><span class="num">5</span><span>الذوق مش موهبة</span></a></li>
+<li data-ch="6"><a href="../chapters/06-creativity-isnt-magic.html"><span class="num">6</span><span>الإبداع مش سحر</span></a></li>
+<li data-ch="7"><a href="../chapters/07-deadlines-make-you-dumb.html"><span class="num">7</span><span>الـ Deadlines بتخليك أغبى</span></a></li>
+<li data-ch="8"><a href="../chapters/08-love-at-first-sketch.html"><span class="num">8</span><span>حب من أول Sketch</span></a></li>
+<li data-ch="9"><a href="../chapters/09-your-knowledge-is-the-problem.html"><span class="num">9</span><span>معرفتك هي المشكلة</span></a></li>
+<li data-ch="10"><a href="../chapters/10-you-are-not-listening.html"><span class="num">10</span><span>إنت مش بتسمع</span></a></li>
+</ol>
+<p class="side-part">الجزء التاني: الواجهة وعقل المستخدم</p><ol class="side-list">
+<li data-ch="11"><a href="../chapters/11-pass-the-vibe-check-first.html"><span class="num">11</span><span>عدّي اختبار الانطباع الأول</span></a></li>
+<li data-ch="12"><a href="../chapters/12-your-design-is-rigged.html"><span class="num">12</span><span>تصميمك متحيّز مسبقاً</span></a></li>
+<li data-ch="13"><a href="../chapters/13-stop-hiding-whats-clickable.html"><span class="num">13</span><span>بطّل تخبّي اللي بيتضغط عليه</span></a></li>
+<li data-ch="14"><a href="../chapters/14-intuitive-design-is-a-lie.html"><span class="num">14</span><span>التصميم «البديهي» كذبة</span></a></li>
+<li data-ch="15"><a href="../chapters/15-your-ui-is-exhausting.html"><span class="num">15</span><span>الـ UI بتاعك مُرهِق</span></a></li>
+<li data-ch="16"><a href="../chapters/16-stop-breaking-the-pattern.html"><span class="num">16</span><span>بطّل تكسر النمط</span></a></li>
+<li data-ch="17"><a href="../chapters/17-nobody-remembers-your-ui.html"><span class="num">17</span><span>محدش بيفتكر الـ UI بتاعك</span></a></li>
+<li data-ch="18"><a href="../chapters/18-design-the-last-moment-first.html"><span class="num">18</span><span>صمّم آخر لحظة الأول</span></a></li>
+<li data-ch="19"><a href="../chapters/19-fake-progress-is-real-motivation.html"><span class="num">19</span><span>التقدّم الوهمي بيخلق دافع حقيقي</span></a></li>
+<li data-ch="20"><a href="../chapters/20-layout-speaks-before-you-do.html"><span class="num">20</span><span>الـ Layout بيتكلم قبلك</span></a></li>
+</ol>
+<p class="side-part">الجزء التالت: عقل المستخدم</p><ol class="side-list">
+<li data-ch="21"><a href="../chapters/21-users-dont-think-in-tasks.html"><span class="num">21</span><span>المستخدم مش بيفكر في مهام</span></a></li>
+<li data-ch="22"><a href="../chapters/22-users-want-now-not-later.html"><span class="num">22</span><span>المستخدم عايز دلوقتي، مش بعدين</span></a></li>
+<li data-ch="23"><a href="../chapters/23-your-users-are-lying-to-you.html"><span class="num">23</span><span>المستخدمين بيكدبوا عليك</span></a></li>
+<li data-ch="24"><a href="../chapters/24-users-react-then-rationalize.html"><span class="num">24</span><span>المستخدم بيتفاعل الأول، وبعدين يبرر</span></a></li>
+<li data-ch="25"><a href="../chapters/25-users-will-hate-your-new-design.html"><span class="num">25</span><span>المستخدمين هيكرهوا التصميم الجديد بتاعك</span></a></li>
+<li data-ch="26"><a href="../chapters/26-your-design-doesnt-translate.html"><span class="num">26</span><span>التصميم بتاعك مش بيتترجم</span></a></li>
+<li data-ch="27"><a href="../chapters/27-old-habits-beat-better-products.html"><span class="num">27</span><span>العادات القديمة بتكسب المنتجات الأحسن</span></a></li>
+<li data-ch="28"><a href="../chapters/28-more-options-make-users-quit.html" aria-current="page"><span class="num">28</span><span>اختيارات أكتر = مستخدمين بيسيبوا</span></a></li>
+<li data-ch="29"><a href="../chapters/29-users-will-ignore-you.html"><span class="num">29</span><span>المستخدمين هيتجاهلوك</span></a></li>
+<li data-ch="30"><a href="../chapters/30-your-design-made-them-quit.html"><span class="num">30</span><span>التصميم بتاعك خلّاهم يستسلموا</span></a></li>
+</ol>
+<p class="side-part">الجزء الرابع: عقل المؤسسة</p><ol class="side-list">
+<li data-ch="31"><a href="../chapters/31-you-ship-what-your-boss-likes.html"><span class="num">31</span><span>بتطلّع اللي مديرك بيحبه</span></a></li>
+<li data-ch="32"><a href="../chapters/32-good-design-dies-in-meetings.html"><span class="num">32</span><span>التصميم الكويس بيموت في الاجتماعات</span></a></li>
+<li data-ch="33"><a href="../chapters/33-a-redesign-wont-save-you.html"><span class="num">33</span><span>الـ Redesign مش هينقذك</span></a></li>
+<li data-ch="34"><a href="../chapters/34-the-metric-is-not-the-user.html"><span class="num">34</span><span>الرقم مش هو المستخدم</span></a></li>
+<li data-ch="35"><a href="../chapters/35-the-roadmap-ate-the-user.html"><span class="num">35</span><span>الـ Roadmap أكل المستخدم</span></a></li>
+<li data-ch="36"><a href="../chapters/36-better-ship-it-than-admit-it.html"><span class="num">36</span><span>نطلّعه أحسن ما نعترف</span></a></li>
+<li data-ch="37"><a href="../chapters/37-you-design-the-same-mistakes.html"><span class="num">37</span><span>بتصمم نفس الأخطاء</span></a></li>
+<li data-ch="38"><a href="../chapters/38-you-solved-the-wrong-problem.html"><span class="num">38</span><span>حليت المشكلة الغلط</span></a></li>
+<li data-ch="39"><a href="../chapters/39-research-as-alibi.html"><span class="num">39</span><span>البحث كحجة غياب</span></a></li>
+<li data-ch="40"><a href="../chapters/40-now-you-know-too-much.html"><span class="num">40</span><span>دلوقتي إنت بقيت تعرف كتير</span></a></li>
+</ol>
+</div></aside>
+<main id="content" class="page">
+<article class="chapter">
+<header class="ch-head">
+  <p class="ch-part"><a href="../index.html#part-3">الجزء التالت: عقل المستخدم</a></p>
+  <p class="ch-num">الفصل 28</p>
+  <h1>اختيارات أكتر = مستخدمين بيسيبوا</h1>
+  <p class="ch-en" lang="en" dir="ltr">More Options Make Users Quit</p>
+  <figure class="plate"><img src="https://productdesignpsychology.com/assets/images/chapter-28.png" alt="رسمة الفصل من كتاب Product Design Psychology" loading="eager" onerror="this.closest('figure').remove()"><figcaption>الرسمة من <a href="https://productdesignpsychology.com/28-more-options-make-users-quit/">صفحة الفصل في الكتاب</a></figcaption></figure>
+</header>
+<section id="idea" class="idea"><h2>الفكرة في جملة</h2><p><mark>كل ما تدّي المستخدم اختيارات أكتر، كل ما تدّيله قرارات أكتر. الـ Feature Fatigue و Hick&#x27;s Law بيوضحوا إن المميزات الزيادة بتكسب في جدول المقارنة وبتخسر في التجربة الحقيقية.</mark></p></section>
+<section id="full" class="full prose"><h2>الشرح الكامل</h2><p>العنوان الفرعي: ليه إضافة Features بتخلّي المنتج أصعب في الاستخدام.</p>
+<h3 id="الفصل-كله-في-جملة-واحدة">الفصل كله في جملة واحدة</h3>
+<blockquote>
+<p>كل ما تدّي المستخدم اختيارات أكتر، كل ما تدّيله قرارات أكتر لازم ياخدها، والقرارات دي بتتعبه وممكن تخليه يسيب المنتج.</p>
+</blockquote>
+<hr />
+<h3 id="الفكرة-الأساسية-tldr">الفكرة الأساسية (TL;DR)</h3>
+<p>فيه حاجتين بيشرحوا المشكلة دي:</p>
+<ol>
+<li>Feature Fatigue (إرهاق المميزات): كتر المميزات بيتعب المستخدم.</li>
+<li>Hick’s Law (قانون هيك): كل ما الاختيارات تزيد، القرار بياخد وقت أطول.</li>
+</ol>
+<p>الـ Features الزيادة ممكن تساعدك تكسب في جدول المقارنة (Comparison Table) قدام المنافسين، لكنها غالباً بتخلّي التجربة الحقيقية (Real Experience) أوحش.</p>
+<hr />
+<h3 id="أولا-نفهم-الفكرة-من-الحياة-العادية">أولاً: نفهم الفكرة من الحياة العادية</h3>
+<h4 id="مثال-1-ريموت-التلفزيون">مثال 1: ريموت التلفزيون 📺</h4>
+<p>بص على ريموت التلفزيون في بيتكم. فيه حوالي 50 زرار. إنت بتستخدم منهم كام؟ غالباً 5 بس: تشغيل، صوت، قنوات، ورجوع.</p>
+<p>الـ 45 زرار التانيين مش بيعملوا حاجة غير إنهم بيصعّبوا عليك تلاقي الـ 5 اللي محتاجهم، خصوصاً في الضلمة. 😄</p>
+<h4 id="مثال-2-الغسالة">مثال 2: الغسالة 🧺</h4>
+<p>لما بتشتري غسالة من المحل، بتنبهر بالغسالة اللي فيها 20 برنامج: قطن، صوف، حرير، ملابس أطفال، غسيل سريع، غسيل بخار...</p>
+<p>بعد ما تروّح؟ ماما أو إنت بتستخدموا برنامج واحد أو اتنين طول الوقت. والباقي؟ موجود، وكل مرة بتلف الزرار بتعدّي عليه.</p>
+<h4 id="مثال-3-منيو-المطعم">مثال 3: منيو المطعم 🍔</h4>
+<ul>
+<li>مطعم منيو بتاعه 15 صفحة وفيه 200 صنف: بتقعد ربع ساعة تقلّب، ومش عارف تختار، وبعد ما تطلب بتقول "يا ريتني طلبت الحاجة التانية".</li>
+<li>مطعم فيه 5 أصناف بس: بتختار في دقيقة ومرتاح.</li>
+</ul>
+<p>ده بالظبط اللي بيحصل في المنتجات الرقمية.</p>
+<hr />
+<h3 id="ثانيا-فخ-المميزات-the-feature-trap">ثانياً: فخ المميزات (The Feature Trap)</h3>
+<blockquote>
+<p>إنت ادّيت المستخدمين أكتر، وخلّيت المنتج أوحش. ده هو فخ المميزات.</p>
+</blockquote>
+<p>ليه الفرق بتقع في الفخ ده؟
+لأن اختيارات أكتر بتبان كأنها قيمة أكتر (More Options Look Like More Value). فالفريق يفضل يضيف Capabilities (قدرات وإمكانيات).</p>
+<p>وبعدين إيه اللي بيحصل؟
+المستخدم يفتح المنتج، ويلاقي نفسه لازم:</p>
+<ul>
+<li>يختار (Choose)</li>
+<li>يدوّر بعينه (Scan)</li>
+<li>يقارن (Compare)</li>
+<li>يشك في اختياره (Second-guess)</li>
+</ul>
+<p>وكل ده في منتج المفروض كان هيوفّر له وقت!</p>
+<hr />
+<h3 id="ثالثا-العلم-ورا-الكلام-ده">ثالثاً: العلم ورا الكلام ده</h3>
+<h4 id="1-feature-fatigue-اشتريت-المعقد-وندمت-2005">1. Feature Fatigue: "اشتريت المعقد وندمت" (2005)</h4>
+<p>Debora Viana Thompson و Rebecca Hamilton و Roland Rust سمّوا الظاهرة دي سنة 2005: Feature Fatigue.</p>
+<p>الفكرة إن نفس المميزات بتتحس بشكل مختلف قبل وبعد الشراء:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>قبل ما تمتلك المنتج 🛒</th>
+<th>بعد ما تمتلكه 🏠</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>المميزات الزيادة بتخلّيه يبان قوي وقادر (Capable)</td>
+<td>نفس المميزات بقت حاجات لازم تختار حواليها وتعدّي منها</td>
+</tr>
+<tr>
+<td>"واو، ده بيعمل كل حاجة!"</td>
+<td>"أنا بس عايز أعمل حاجة واحدة، فين هي؟!"</td>
+</tr>
+</tbody>
+</table></div>
+<p>ده بالظبط مثال الغسالة: في المحل الـ 20 برنامج كانوا ميزة، في البيت بقوا زحمة.</p>
+<blockquote>
+<p>💡 معنى Overbuy Complexity (عنوان الجزء ده في الكتاب): إن الناس بتشتري تعقيد أكتر من اللي محتاجاه، لأنه وقت الشراء بيبان أمان.</p>
+</blockquote>
+<h4 id="2-barry-schwartz-الاختيارات-الكتير-بتعمل-ندم">2. Barry Schwartz: الاختيارات الكتير بتعمل ندم</h4>
+<p>Barry Schwartz بص للمشكلة من زاوية تانية:</p>
+<blockquote>
+<p>اختيارات أكتر غالباً بتعمل ندم أكتر (More Regret) وتجنّب أكتر (More Avoidance)، مش رضا أكتر (Not More Satisfaction).</p>
+</blockquote>
+<ul>
+<li>الندم: كل ما الاختيارات تكتر، كل ما تفكر "يمكن الاختيار التاني كان أحسن".</li>
+<li>التجنّب: أحياناً الاختيارات تبقى كتير لدرجة إنك ماتختارش خالص وتسيب الموضوع.</li>
+</ul>
+<blockquote>
+<p>💡 إضافة من خارج الكتاب: Schwartz كتب كتاب مشهور اسمه The Paradox of Choice (مفارقة الاختيار). وفيه تجربة مشهورة جداً بتتحكي معاه اسمها تجربة المربّى (Jam Study): في سوبر ماركت، لما عرضوا 24 نوع مربى للتذوق، ناس كتير وقفت تتفرج بس قليل اللي اشترى. ولما عرضوا 6 أنواع بس، نسبة الشراء كانت أعلى بكتير. (للأمانة: أبحاث بعدها لقت إن التأثير ده مش بيظهر بنفس القوة في كل الحالات، بس الفكرة العامة لسه مهمة.)</p>
+</blockquote>
+<h4 id="3-william-hick-الاختيارات-بتبطأ-القرار">3. William Hick: الاختيارات بتبطّأ القرار</h4>
+<p>William Hick قاس التكلفة دي بشكل أبسط من زمان قبل الاتنين دول:</p>
+<blockquote>
+<p>اختيارات أكتر = قرارات أبطأ (More options slow decisions down).</p>
+</blockquote>
+<p>ده اسمه Hick’s Law (قانون هيك)، وهو من أشهر قوانين الـ UX اللي لازم تحفظها.</p>
+<blockquote>
+<p>💡 إضافة من خارج الكتاب: القانون ده اتنشر سنة 1952، وأحياناً بيتسمى Hick-Hyman Law. والملاحظة المهمة إن الوقت مش بيزيد بنفس النسبة مع كل اختيار جديد، لكنه بيفضل يزيد. يعني الاختيار رقم 20 بيضيف وقت أقل من الاختيار رقم 2، بس برضه بيضيف.</p>
+</blockquote>
+<h4 id="الملخص-في-جدول">الملخص في جدول</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>العالم</th>
+<th>الفكرة في كلمتين</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Thompson, Hamilton &amp; Rust</td>
+<td>المميزات بتغري قبل الشراء وبتتعب بعده</td>
+</tr>
+<tr>
+<td>Barry Schwartz</td>
+<td>اختيارات أكتر = ندم وتجنّب</td>
+</tr>
+<tr>
+<td>William Hick</td>
+<td>اختيارات أكتر = قرار أبطأ</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="المشكلة-بالظبط-فين">المشكلة بالظبط فين؟</h4>
+<p>الكاتب بيوضح إن المشكلة مش المجهود بشكل عام. المشكلة في اللحظة اللي يبقى فيها قدام المستخدم طرق (Paths) أو مميزات (Features) أو إعدادات (Settings) أو أفعال (Actions) كتير لدرجة إن الاختيار نفسه يبقى هو الحِمل (The Choice Itself Becomes the Burden).</p>
+<h4 id="الحمل-ده-بيظهر-مرتين">الحِمل ده بيظهر مرتين</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>المرة الأولى: وقت الشراء 🛒</th>
+<th>المرة التانية: وقت الاستخدام 💻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>المنتج المليان بيبان أأمن لأنه بيغطي حالات أكتر</td>
+<td>نفس الكتر بيتحول لـ:</td>
+</tr>
+<tr>
+<td></td>
+<td>Menu Weight (تقل القوايم)</td>
+</tr>
+<tr>
+<td></td>
+<td>Setup Weight (تقل الإعداد)</td>
+</tr>
+<tr>
+<td></td>
+<td>Doubt (شك وتردد)</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>الحاجة اللي خلّت المنتج يكسب في المقارنة، ممكن تخلّي الشغل الحقيقي أبطأ لما المستخدم يبقى جوه.</p>
+</blockquote>
+<hr />
+<h3 id="رابعا-معظم-اللي-ضفته-محدش-بيستخدمه">رابعاً: معظم اللي ضفته محدش بيستخدمه</h3>
+<h4 id="دراسة-pendo-2019">دراسة Pendo (2019)</h4>
+<p>شركة Pendo بصّت على 615 منتج Software، ولقت إن:</p>
+<blockquote>
+<p>80% من الـ Features نادراً أو عمرها ما اتستخدمت (Rarely or Never Used).</p>
+</blockquote>
+<p>يعني من كل 10 مميزات، 8 تقريباً محدش بيلمسها!</p>
+<h4 id="طب-ما-تسيبها-هي-بتضر-بإيه">طب ما تسيبها، هي بتضر بإيه؟ 🤔</h4>
+<p>ده اللي الفرق بتضحك بيه على نفسها. فاكرين إن الـ Features اللي محدش بيستخدمها مش بتأذي طالما المهمة الأساسية شغالة.</p>
+<p>الحقيقة إنها مش بتقعد ساكتة في الكود (Codebase). هي بتظهر في:</p>
+<ul>
+<li>Menus (القوايم)</li>
+<li>Settings (الإعدادات)</li>
+<li>Onboarding (التعريف بالمنتج)</li>
+<li>Navigation (التنقل)</li>
+<li>Comparison Pages (صفحات المقارنة)</li>
+</ul>
+<p>وكل واحدة فيهم حاجة زيادة المستخدم لازم يعدّي عليها بعينه أو ياخد فيها قرار.</p>
+<h4 id="signal-vs-noise-الإشارة-مقابل-الضوضاء">Signal vs. Noise (الإشارة مقابل الضوضاء)</h4>
+<p>الـ Features دي بتفضل تطلب من المستخدم يفرز الإشارة من الضوضاء (Sort Signal from Noise):</p>
+<ul>
+<li>Signal = الحاجة المهمة اللي إنت عايزها</li>
+<li>Noise = كل الحاجات التانية اللي ملهاش لازمة دلوقتي</li>
+</ul>
+<p>مثال الكاتب: شاف ده بيحصل في Settings Pages، ناس داخلة تغيّر حاجة واحدة، وتتخبط في 15 حاجة.</p>
+<p>تخيلها: عايز تغيّر صورة البروفايل بس، تفتح الإعدادات تلاقي 15 قسم: الخصوصية، الأمان، الإشعارات، اللغة، الحساب، البيانات، الربط... وتقعد تدوّر.</p>
+<h4 id="الكركبة-بتغير-الإحساس-حتى-لو-ماحدش-استخدم-الـ-feature">الكركبة بتغيّر الإحساس حتى لو ماحدش استخدم الـ Feature</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>اللي المستخدم بيشوفه</th>
+<th>الرسالة اللي بتوصله</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Crowded Toolbar (شريط أدوات زحمة)</td>
+<td>"ده هياخد مني شغل ومجهود"</td>
+</tr>
+<tr>
+<td>Packed Settings Page (صفحة إعدادات مليانة)</td>
+<td>"لازم أفهم النظام كله قبل ما أقدر أثق فيه"</td>
+</tr>
+</tbody>
+</table></div>
+<p>وحتى لو المستخدمين تجاهلوا نص الأزرار، هما برضه لازم يفهموا المنتج من خلال الكركبة دي كلها.</p>
+<blockquote>
+<p>🔗 ده الفصل 24 بالظبط: الإحساس الأول بيوصل قبل الاستخدام. الشاشة المزحومة بتدّي إحساس "تقل" قبل ما تدوس على أي حاجة.</p>
+</blockquote>
+<hr />
+<h3 id="خامسا-دراسة-حالة-jira">خامساً: دراسة حالة: Jira</h3>
+<h4 id="الأول-يعني-إيه-jira">الأول: يعني إيه Jira؟</h4>
+<p>Jira برنامج بتستخدمه فرق تطوير البرمجيات عشان ينظموا الشغل والمهام. كل مهمة بتتكتب في "كارت"، وتتوزع على حد، وتتابع حالتها (لسه / شغالين فيها / خلصت).</p>
+<h4 id="القصة">القصة</h4>
+<ul>
+<li>Jira بدأ كـ Bug Tracker (برنامج بسيط لتسجيل ومتابعة الأخطاء في البرامج).</li>
+<li>بعدين كبر... وكبر... وكبر:</li>
+<li>Custom Fields (خانات مخصصة)</li>
+<li>Permission Layers (طبقات صلاحيات: مين يشوف إيه ومين يعدّل إيه)</li>
+<li>Issue Types (أنواع المهام)</li>
+<li>Automation Rules (قواعد تشغيل تلقائي)</li>
+<li>Workflow States أكتر (حالات أكتر للمهمة)</li>
+<li>Modules أكتر (أجزاء إضافية)</li>
+<li>Plugins أكتر (إضافات خارجية)</li>
+<li>النتيجة: فرق كتير في الشركات الكبيرة بقت محتاجة Admins (مسؤولين متخصصين) بس عشان البرنامج يفضل مفهوم! 😅</li>
+</ul>
+<h4 id="تجربة-الكاتب-الشخصية">تجربة الكاتب الشخصية</h4>
+<p>الكاتب فاكر لما شركته (Degreed) نقلت لـ Jira. اللي صدمه مش Feature واحدة وحشة، لكن التراكم (The Pileup):</p>
+<ul>
+<li>تنقل في كل حتة</li>
+<li>اختيارات في كل حتة</li>
+<li>أفعال وإعدادات وقرارات في كل حتة</li>
+</ul>
+<p>حسّ بالتقل قبل ما يعمل الحاجة اللي جاي يعملها أصلاً. وهو وفريقه بقوا يتجنبوا البرنامج كل ما يقدروا.</p>
+<blockquote>
+<p>🔗 لاحظ: Avoidance (التجنب) اللي Barry Schwartz اتكلم عنه، حصل هنا بالظبط.</p>
+</blockquote>
+<h4 id="طب-التعقيد-وحش-دايما">طب التعقيد وحش دايماً؟</h4>
+<p>لأ. الكاتب بيقول التعقيد مش دايماً وحش. المشكلة لما المنتج يفضل يرمي القرارات على المستخدم، حتى بعد ما المهمة الأساسية بقت واضحة.</p>
+<h4 id="linear-الاتجاه-العكسي">Linear: الاتجاه العكسي</h4>
+<p>Linear برنامج منافس لـ Jira بيعمل نفس الشغلانة تقريباً. جزء من نجاحه إنه راح الاتجاه العكسي:</p>
+<ul>
+<li>قرارات مخصصة أقل (Fewer Custom Decisions)</li>
+<li>Defaults أكتر (إعدادات افتراضية جاهزة)</li>
+<li>أسئلة أقل للمستخدم (Less Asking)</li>
+</ul>
+<h4 id="الدرس-الأهم-من-jira">الدرس الأهم من Jira</h4>
+<blockquote>
+<p>الوجع مش بس إنه محتاج مجهود. الوجع إنه بيفضل يخلّي المستخدمين ياخدوا قرارات عمرهم ما جم عشان ياخدوها.</p>
+</blockquote>
+<hr />
+<h3 id="سادسا-فكرة-مهمة-العمق-مش-هو-العدو">سادساً: فكرة مهمة: العمق مش هو العدو</h3>
+<h4 id="مش-كل-أداة-لازم-تكون-بسيطة">مش كل أداة لازم تكون بسيطة</h4>
+<p>الكاتب بيوضح إن ده مش معناه إن كل أداة احترافية لازم تكون بسيطة زي تطبيقات المستخدم العادي. فيه منتجات محتاجة عمق (Depth) فعلاً، زي برامج التصميم أو المونتاج.</p>
+<p>المشكلة بتبدأ لما المنتج يدّي اختيارات مستوى الخبراء (Expert-level Choice) لكل الناس افتراضياً، حتى اللي جاي يعمل حاجة واحدة بسيطة ويمشي.</p>
+<h4 id="الفرق-بين-depth-و-premature-depth">الفرق بين Depth و Premature Depth</h4>
+<blockquote>
+<p>العمق مش هو العدو. العمق "اللي جه بدري" هو العدو.
+(Depth is not the enemy. Premature depth is.)</p>
+</blockquote>
+<ul>
+<li>Premature = سابق لأوانه، جه قبل وقته.</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>أداة بتكبر مع المستخدم ✅</th>
+<th>أداة بترمي كل حاجة من أول يوم ❌</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>القدرات الزيادة بتيجي لما السياق يلحق</td>
+<td>بترمي شجرة القرارات كلها (Whole Decision Tree) من أول يوم</td>
+</tr>
+<tr>
+<td>المستخدم بيكتشفها لما يحتاجها</td>
+<td>المستخدم بيدفع تمن قوة لسه مش محتاجها</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="مثال-يوضح-كاميرا-الموبايل">مثال يوضح: كاميرا الموبايل 📸</h4>
+<blockquote>
+<p>💡 مثال من عندي: افتح كاميرا موبايلك. هتلاقيها بتفتح على وضع Auto (تلقائي): تصوّب وتدوس وخلاص. لكن لو إنت مصور ومحترف، فيه وضع Pro (احترافي) فيه تحكم في الإضاءة والفوكس والسرعة وحاجات كتير. الوضع ده موجود، بس مستخبي لحد ما تحتاجه. ده Depth من غير Premature Depth.</p>
+</blockquote>
+<h4 id="قوة-الـ-defaults-الإعدادات-الافتراضية">قوة الـ Defaults (الإعدادات الافتراضية)</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>✅ Good Defaults</th>
+<th>❌ Bad Defaults</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>بتخلّي المنتج ياخد القرار السهل بدل المستخدم</td>
+<td>بترمي الحِمل كله على المستخدم</td>
+</tr>
+<tr>
+<td></td>
+<td>وبتسمي ده "مرونة" (Flexibility)</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>💡 مثال من حياتنا: وجبة الكومبو في مطاعم الأكل السريع. بدل ما تختار السندوتش لوحده، وبعدين البطاطس وحجمها، وبعدين المشروب ونوعه وحجمه، بيقولولك "عايز كومبو رقم 2؟" وخلاص. ده Default حلو: المطعم أخد القرارات السهلة بدالك. واللي عايز يغيّر حاجة يقدر.</p>
+</blockquote>
+<hr />
+<h3 id="سابعا-الحل-العملي">سابعاً: الحل العملي</h3>
+<h4 id="1-اعمل-options-audit-مراجعة-الاختيارات">1. اعمل Options Audit (مراجعة الاختيارات) 🔍</h4>
+<p>عِد القرارات الفعلية اللي الشاشة بتطلبها من المستخدم:</p>
+<ul>
+<li>Nav Items (عناصر التنقل)</li>
+<li>Secondary Actions (أفعال ثانوية، زي أزرار مش أساسية)</li>
+<li>Filters (فلاتر)</li>
+<li>Tabs (تبويبات)</li>
+<li>Modes (أوضاع)</li>
+<li>Nested Settings (إعدادات جوه إعدادات)</li>
+<li>حاجات ممكن تتظبط بس نادراً ما حد بيحتاج يظبطها</li>
+</ul>
+<p>وبعدين اسأل عن كل واحدة:</p>
+<blockquote>
+<p>هل دي بتساعد في المهمة الأساسية (Main Task)، لمعظم المستخدمين (Most Users)، معظم الوقت (Most of the Time)؟</p>
+</blockquote>
+<h4 id="2-القرار-بعد-الإجابة">2. القرار بعد الإجابة</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>الإجابة</th>
+<th>تعمل إيه</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>لأ</td>
+<td>شيلها (Cut it)</td>
+</tr>
+<tr>
+<td>لأ، بس الـ Advanced Users محتاجينها فعلاً</td>
+<td>خبّيها بره المسار الأساسي (Main Path) لحد ما المستخدم يحتاجها فعلاً</td>
+</tr>
+<tr>
+<td>أيوه</td>
+<td>سيبها</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="مثال-تطبيقي-من-عندي-للتوضيح">مثال تطبيقي (من عندي للتوضيح)</h4>
+<p>تخيل شاشة "إرسال فلوس" في تطبيق محفظة:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>العنصر</th>
+<th>بيساعد المهمة الأساسية لمعظم الناس؟</th>
+<th>القرار</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>خانة رقم المستلم</td>
+<td>✅ أيوه</td>
+<td>سيبها</td>
+</tr>
+<tr>
+<td>خانة المبلغ</td>
+<td>✅ أيوه</td>
+<td>سيبها</td>
+</tr>
+<tr>
+<td>زرار "إرسال"</td>
+<td>✅ أيوه</td>
+<td>سيبه</td>
+</tr>
+<tr>
+<td>اختيار العملة (جنيه / دولار / يورو)</td>
+<td>❌ معظم الناس بتبعت جنيه</td>
+<td>Default جنيه وخبّي الباقي</td>
+</tr>
+<tr>
+<td>جدولة التحويل لميعاد لاحق</td>
+<td>⚠️ ناس قليلة محتاجاه</td>
+<td>خبّيه تحت "خيارات إضافية"</td>
+</tr>
+<tr>
+<td>إضافة ملاحظة</td>
+<td>⚠️ اختياري</td>
+<td>خانة صغيرة اختيارية</td>
+</tr>
+<tr>
+<td>اختيار شكل الإيصال</td>
+<td>❌ نادراً</td>
+<td>شيله</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="3-progressive-disclosure-الكشف-التدريجي">3. Progressive Disclosure (الكشف التدريجي) ⭐</h4>
+<p>ده مفهوم مهم جداً في الـ UX، والكاتب بيقول إنه هنا بيثبت قيمته (Earns Its Keep):</p>
+<ol>
+<li>Default واحد واضح (One Obvious Default)</li>
+<li>مجموعة اختيارات أولى أصغر (A Smaller Set of First Choices)</li>
+<li>تحكم إضافي لما المستخدم يطلبه أو يكبر عليه</li>
+</ol>
+<p>وده مش "تغبية" للمنتج (Not Dumbing It Down). ده نقل للتعقيد لبعدين (Moving Complexity Later)، لما يكون مربوط باحتياج حقيقي، بدل ما يترمي على الكل من الأول.</p>
+<blockquote>
+<p>💡 أمثلة هتشوفها كتير (إضافة من خارج الكتاب):
+- لينك "إعدادات متقدمة" (Advanced Settings) في آخر الصفحة
+- زرار "عرض المزيد" (Show More)
+- Google: صفحة البحث فيها خانة واحدة بس، و Advanced Search موجود لكن مستخبي
+- وضع Pro في الكاميرا</p>
+</blockquote>
+<h4 id="الترتيب-الصح">الترتيب الصح</h4>
+<blockquote>
+<p>المسار الأساسي بيتحرك. المسار المتقدم بيستنى.
+(The main path moves. The advanced path waits.)</p>
+<p>اسأل أقل في الأول. اسأل أكتر لما المستخدم يكون عنده سبب يهتم.
+(Ask less first. Ask more when the user has a reason to care.)</p>
+</blockquote>
+<h4 id="الجملة-الختامية">الجملة الختامية</h4>
+<blockquote>
+<p>كل اختيار بتضيفه = لحظة جديدة ممكن المستخدم يبطّأ فيها، أو يتردد، أو يسيب المنتج.</p>
+</blockquote>
+<hr />
+<h3 id="سؤال-ممكن-ييجي-في-بالك-ده-مش-عكس-الفصل-26">⚠️ سؤال ممكن ييجي في بالك: ده مش عكس الفصل 26؟</h3>
+<p>في الفصل 26 قلنا إن WeChat مليان حاجات، والناس في الصين بيحبوا الكثافة. وهنا بنقول إن الاختيارات الكتير وحشة. إزاي؟</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>الفصل 26</th>
+<th>الفصل 28</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>بيتكلم عن كمية المعلومات والعناصر المعروضة وإحساس "الكمال" اللي بيختلف حسب الثقافة</td>
+<td>بيتكلم عن عدد القرارات اللي بتجبر المستخدم ياخدها عشان يعمل مهمته الأساسية</td>
+</tr>
+<tr>
+<td>"الشاشة دي بتبان كاملة ولا ناقصة؟"</td>
+<td>"المستخدم لازم يقرر قد إيه عشان يخلّص؟"</td>
+</tr>
+</tbody>
+</table></div>
+<p>يعني الفكرتين مكملين لبعض: حتى لو جمهورك بيحب الشاشات الغنية بالمحتوى، المسار الأساسي لازم يفضل واضح، ومينفعش يتخبط في 15 قرار عشان يعمل حاجة واحدة.</p>
+<hr />
+<h3 id="الربط-بالفصول-اللي-فاتت">🔗 الربط بالفصول اللي فاتت</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>الفصل</th>
+<th>السؤال</th>
+<th>الرسالة</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>21</td>
+<td>المستخدم عايز إيه؟</td>
+<td>Outcome مش Task</td>
+</tr>
+<tr>
+<td>22</td>
+<td>لازم يحس بالقيمة إمتى؟</td>
+<td>دلوقتي مش بعدين</td>
+</tr>
+<tr>
+<td>23</td>
+<td>نصدّق كلامه ولا لأ؟</td>
+<td>السلوك أصدق من الكلام</td>
+</tr>
+<tr>
+<td>24</td>
+<td>إيه اللي بيحصل الأول؟</td>
+<td>الإحساس الأول، والتبرير بعدين</td>
+</tr>
+<tr>
+<td>25</td>
+<td>ليه بيكره التغيير في منتجك؟</td>
+<td>الخسارة أقوى من المكسب</td>
+</tr>
+<tr>
+<td>26</td>
+<td>هل كل الناس بتشوف زي بعض؟</td>
+<td>لأ، الثقافة بتغيّر اللي بيتحس واضح</td>
+</tr>
+<tr>
+<td>27</td>
+<td>ليه مش بيسيب القديم وييجي لك؟</td>
+<td>العادة بتكسب الجودة</td>
+</tr>
+<tr>
+<td>28</td>
+<td>هل أكتر = أحسن؟</td>
+<td>لأ، كل اختيار زيادة = قرار زيادة وتعب زيادة</td>
+</tr>
+</tbody>
+</table></div>
+<p>روابط مباشرة:</p>
+<ul>
+<li>الفصل 22: الـ Setup Weight والإعدادات الكتير بتأخر أول إحساس بالقيمة.</li>
+<li>الفصل 21: "اختبر كل خطوة: بتقرّب المستخدم من هدفه ولا بتخدم المنتج؟" هو نفس سؤال الـ Options Audit.</li>
+</ul>
+<hr />
+<h3 id="لو-حد-سألك-في-الامتحان-الفصل-بيقول-إيه">📝 لو حد سألك في الامتحان: الفصل بيقول إيه؟</h3>
+<ol>
+<li>The Feature Trap: إنك تدّي المستخدمين أكتر فتخلّي المنتج أوحش.</li>
+<li>Feature Fatigue: المميزات بتغري قبل الشراء وبتتعب بعده.</li>
+<li>Barry Schwartz: اختيارات أكتر = ندم وتجنّب مش رضا.</li>
+<li>Hick’s Law: اختيارات أكتر = قرار أبطأ.</li>
+<li>Pendo: 80% من المميزات نادراً أو عمرها ما اتستخدمت، ومع ذلك بتزحم الواجهة.</li>
+<li>Jira: مثال لمنتج بيفضل يرمي قرارات على المستخدم. Linear عمل العكس بـ Defaults أكتر.</li>
+<li>Depth مش العدو، Premature Depth هو العدو.</li>
+<li>الحل: Options Audit + Good Defaults + Progressive Disclosure.</li>
+</ol>
+<hr />
+<h3 id="اختبر-نفسك-بسرعة">✅ اختبر نفسك بسرعة</h3>
+<p>س1: يعني إيه Feature Fatigue؟
+إن المميزات الكتير بتخلّي المنتج يبان قوي قبل الشراء، لكن بعد الشراء بتتحول لحاجات المستخدم لازم يختار حواليها ويتعب منها.</p>
+<p>س2: اشرح Hick’s Law في جملة.
+كل ما عدد الاختيارات يزيد، الوقت اللي الشخص بياخده عشان يقرر بيزيد.</p>
+<p>س3: الفريق بيقول "الـ Features اللي محدش بيستخدمها مش بتضر". إيه رد الكاتب؟
+بتضر، لأنها بتظهر في القوايم والإعدادات والتنقل، وبتخلّي المستخدم يفرز المهم من غير المهم، وبتدّي إحساس إن المنتج تقيل ومعقد حتى قبل ما يستخدمه.</p>
+<p>س4: إيه الفرق بين Depth و Premature Depth؟
+Depth إن المنتج فيه قدرات متقدمة لما المستخدم يحتاجها. Premature Depth إن المنتج يرمي كل القدرات المتقدمة على المستخدم من أول يوم، حتى لو مش محتاجها.</p>
+<p>س5: يعني إيه Progressive Disclosure، وهل ده معناه إننا بنغبّي المنتج؟
+إنك تبدأ بـ Default واضح واختيارات قليلة، وتكشف التحكم الإضافي لما المستخدم يطلبه أو يحتاجه. وده مش تغبية، ده تأجيل للتعقيد لحد ما يبقى ليه احتياج حقيقي.</p></section>
+<section id="people" class="prose"><h2>العلماء والتجارب ودراسات الحالة</h2><div class="table-wrap"><table><thead><tr><th>الاسم</th><th>السنة</th><th>التجربة / الإسهام</th></tr></thead><tbody><tr><td>Thompson, Hamilton &amp; Rust</td><td class="yr">2005</td><td>سمّوا ظاهرة Feature Fatigue</td></tr><tr><td>Barry Schwartz</td><td class="yr">—</td><td>اختيارات أكتر = ندم وتجنّب أكتر</td></tr><tr><td>William Hick</td><td class="yr">—</td><td>صاحب Hick’s Law</td></tr><tr><td>Pendo</td><td class="yr">2019</td><td>615 منتج: 80% من المميزات نادراً أو عمرها ما اتستخدمت</td></tr><tr><td>Jira</td><td class="yr">—</td><td>برنامج إدارة مهام بدأ بسيط وبقى مليان قرارات</td></tr><tr><td>Linear</td><td class="yr">—</td><td>منافس لـ Jira بيعتمد على Defaults أكتر وقرارات أقل</td></tr><tr><td>Degreed</td><td class="yr">—</td><td>الشركة اللي الكاتب كان شغال فيها لما نقلوا لـ Jira</td></tr></tbody></table></div></section>
+<section id="case" class="prose"><h2>مثال / دراسة حالة</h2><p>Jira: بدأ بسيط وبقى مليان Custom Fields وWorkflows وPermissions، فبقى تقيل على الفرق. Linear نافسه بفلسفة عكسية: Defaults أكتر وقرارات أقل.</p></section>
+<section id="terms" class="prose"><h2>أهم المصطلحات</h2><div class="table-wrap"><table class="terms"><thead><tr><th>المصطلح</th><th>المعنى</th></tr></thead><tbody><tr><td lang="en" dir="ltr" class="term">Feature Fatigue</td><td>إرهاق المستخدم من كتر المميزات</td></tr><tr><td lang="en" dir="ltr" class="term">Hick’s Law</td><td>قانون هيك: اختيارات أكتر = قرار أبطأ</td></tr><tr><td lang="en" dir="ltr" class="term">Hick-Hyman Law</td><td>الاسم الكامل لقانون هيك (إضافة)</td></tr><tr><td lang="en" dir="ltr" class="term">Choice</td><td>الاختيار</td></tr><tr><td lang="en" dir="ltr" class="term">Decision</td><td>القرار</td></tr><tr><td lang="en" dir="ltr" class="term">Burden</td><td>الحِمل أو العبء</td></tr><tr><td lang="en" dir="ltr" class="term">Regret</td><td>الندم</td></tr><tr><td lang="en" dir="ltr" class="term">Avoidance</td><td>التجنّب</td></tr><tr><td lang="en" dir="ltr" class="term">Satisfaction</td><td>الرضا</td></tr><tr><td lang="en" dir="ltr" class="term">Second-guess</td><td>يشك في اختياره ويراجعه</td></tr><tr><td lang="en" dir="ltr" class="term">Doubt</td><td>الشك والتردد</td></tr><tr><td lang="en" dir="ltr" class="term">Overbuy Complexity</td><td>شراء تعقيد أكتر من المطلوب</td></tr><tr><td lang="en" dir="ltr" class="term">The Paradox of Choice</td><td>مفارقة الاختيار (كتاب Barry Schwartz) (إضافة)</td></tr><tr><td lang="en" dir="ltr" class="term">Jam Study</td><td>تجربة المربى الشهيرة عن كتر الاختيارات (إضافة)</td></tr><tr><td lang="en" dir="ltr" class="term">Options</td><td>الاختيارات</td></tr><tr><td lang="en" dir="ltr" class="term">Features</td><td>المميزات أو الخصائص</td></tr></tbody></table></div><p class="muted">كل المصطلحات في <a href="../glossary.html">القاموس</a>.</p></section>
+<section id="summary" class="summary prose"><h2>ملخص سريع للمراجعة</h2><ul><li>فخ المميزات (The Feature Trap): المميزات بتجذب قبل الشراء، وبتتعب بعد الاستخدام.</li><li>Hick&#x27;s Law: وقت القرار بيزيد مع عدد الاختيارات.</li><li>Choice Overload: اختيارات أكتر ممكن تعني ندم أكتر وتجنّب للقرار.</li><li>أغلب المميزات اللي بتتضاف محدش بيستخدمها تقريباً.</li><li>العمق مش هو العدو: Defaults قوية، Progressive Disclosure، وإعدادات متقدمة مستخبية للي محتاجها.</li></ul></section>
+<section id="apply" class="apply"><h2>طبّقها في شغلك</h2><ul class="checks"><li><label><input type="checkbox" data-key="28-0"><span>اعمل Options Audit: كل اختيار بيقرّب المستخدم من هدفه ولا بيخدم المنتج؟</span></label></li><li><label><input type="checkbox" data-key="28-1"><span>ابدأ بـ Default ذكي، واخفي المتقدم ورا «Advanced».</span></label></li></ul></section>
+<section id="takeaway" class="takeaway"><h2>الخلاصة</h2><p><mark>كل اختيار بتضيفه هو قرار بتطلب من المستخدم ياخده.</mark></p></section>
+<div class="done-row"><button type="button" class="done-btn" data-ch="28" aria-pressed="false">خلّصت مذاكرة الفصل ده</button></div>
+</article>
+<nav class="pager" aria-label="التنقل بين الفصول"><a class="prev" href="27-old-habits-beat-better-products.html"><span>اللي فات</span>العادات القديمة بتكسب المنتجات الأحسن</a><a class="next" href="29-users-will-ignore-you.html"><span>اللي جاي</span>المستخدمين هيتجاهلوك</a></nav>
+</main>
+<nav class="onpage" aria-label="في الصفحة دي"><p>في الصفحة دي</p><ol><li class="l2"><a href="#idea" dir="auto">الفكرة في جملة</a></li><li class="l2"><a href="#full" dir="auto">الشرح الكامل</a></li><li class="l3"><a href="#الفصل-كله-في-جملة-واحدة" dir="auto">الفصل كله في جملة واحدة</a></li><li class="l3"><a href="#الفكرة-الأساسية-tldr" dir="auto">الفكرة الأساسية (TL;DR)</a></li><li class="l3"><a href="#أولا-نفهم-الفكرة-من-الحياة-العادية" dir="auto">أولاً: نفهم الفكرة من الحياة العادية</a></li><li class="l3"><a href="#ثانيا-فخ-المميزات-the-feature-trap" dir="auto">ثانياً: فخ المميزات (The Feature Trap)</a></li><li class="l3"><a href="#ثالثا-العلم-ورا-الكلام-ده" dir="auto">ثالثاً: العلم ورا الكلام ده</a></li><li class="l3"><a href="#رابعا-معظم-اللي-ضفته-محدش-بيستخدمه" dir="auto">رابعاً: معظم اللي ضفته محدش بيستخدمه</a></li><li class="l3"><a href="#خامسا-دراسة-حالة-jira" dir="auto">خامساً: دراسة حالة: Jira</a></li><li class="l3"><a href="#سادسا-فكرة-مهمة-العمق-مش-هو-العدو" dir="auto">سادساً: فكرة مهمة: العمق مش هو العدو</a></li><li class="l3"><a href="#سابعا-الحل-العملي" dir="auto">سابعاً: الحل العملي</a></li><li class="l3"><a href="#سؤال-ممكن-ييجي-في-بالك-ده-مش-عكس-الفصل-26" dir="auto">⚠️ سؤال ممكن ييجي في بالك: ده مش عكس الفصل 26؟</a></li><li class="l3"><a href="#الربط-بالفصول-اللي-فاتت" dir="auto">🔗 الربط بالفصول اللي فاتت</a></li><li class="l3"><a href="#لو-حد-سألك-في-الامتحان-الفصل-بيقول-إيه" dir="auto">📝 لو حد سألك في الامتحان: الفصل بيقول إيه؟</a></li><li class="l3"><a href="#اختبر-نفسك-بسرعة" dir="auto">✅ اختبر نفسك بسرعة</a></li><li class="l2"><a href="#people" dir="auto">العلماء والتجارب</a></li><li class="l2"><a href="#case" dir="auto">مثال / دراسة حالة</a></li><li class="l2"><a href="#terms" dir="auto">أهم المصطلحات</a></li><li class="l2"><a href="#summary" dir="auto">ملخص سريع للمراجعة</a></li><li class="l2"><a href="#apply" dir="auto">طبّقها في شغلك</a></li></ol></nav>
+</div>
+<footer class="foot">
+  <p>الأفكار الأصلية والصور ملك <a href="https://productdesignpsychology.com/">Wouter de Bres</a> وكتاب Product Design Psychology، والصور معروضة من موقع الكتاب نفسه. الشرح هنا ملاحظات مذاكرة بالعربي لغرض تعليمي وغير تجاري، ومش ترجمة للكتاب ولا تابع له رسميًا. لو الشرح عجبك، اقرا الكتاب الأصلي وادعم الكاتب.</p>
+  <p>اتعمل بواسطة <a href="https://github.com/OSA98">Osama Abdelnaser</a>، Product Designer. الكود والملفات على <a href="https://github.com/OSA98/product-design-psychology-arabic">GitHub</a>.</p>
+</footer>
+<script src="../assets/app.js"></script>
+</body>
+</html>

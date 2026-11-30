@@ -4,6 +4,8 @@
 
 ملخص بالعربي (عامية مصرية) لكل الـ 40 فصل من كتاب **[Product Design Psychology](https://productdesignpsychology.com/)** لـ **Wouter de Bres**، مع المصطلحات الإنجليزية جوه الشرح. معمول عشان تذاكر منه، أو تراجع بيه قبل Interview، أو تشاركه مع فريقك.
 
+**اقرا الملخص كموقع:** https://osa98.github.io/product-design-psychology-arabic/
+
 ![Product Design Psychology](https://productdesignpsychology.com/assets/images/cover-art.png)
 
 ## في كل فصل هتلاقي

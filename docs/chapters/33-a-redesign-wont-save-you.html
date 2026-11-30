@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الفصل 33: الـ Redesign مش هينقذك | Product Design Psychology بالعربي</title>
+<meta name="description" content="إنك تبدأ من الأول بيبان قرار ذكي وشجاع، لكن غالباً هتقابل نفس المشاكل تاني لأن الأسباب اللي عملت الكركبة لسه موجودة. الـ Planning Fallacy والـ Not-Invented-Here Bias بيخلّوا الـ Redesign يبان أحسن من حقيقته.">
+<meta property="og:title" content="الفصل 33: الـ Redesign مش هينقذك | Product Design Psychology بالعربي">
+<meta property="og:description" content="إنك تبدأ من الأول بيبان قرار ذكي وشجاع، لكن غالباً هتقابل نفس المشاكل تاني لأن الأسباب اللي عملت الكركبة لسه موجودة. الـ Planning Fallacy والـ Not-Invented-Here Bias بيخلّوا الـ Redesign يبان أحسن من حقيقته.">
+<meta property="og:image" content="https://productdesignpsychology.com/assets/images/cover-art.png">
+<meta name="theme-color" content="#2741E6">
+<script>try{var t=localStorage.getItem('pdp-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600;700&family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body class="chapter-page">
+<a class="skip" href="#content">انتقل للمحتوى</a>
+<header class="top">
+  <a class="brand" href="../index.html"><span class="brand-ar">علم نفس تصميم المنتجات</span><span class="brand-en">Product Design Psychology بالعربي</span></a>
+  <nav class="nav" aria-label="الأقسام">
+    <a href="../index.html#toc">الفهرس</a>
+    <a href="../glossary.html">القاموس</a>
+    <a href="../people.html">العلماء والتجارب</a>
+    <a href="../cheatsheet.html">ملخص الملخص</a>
+    <a href="https://github.com/OSA98/product-design-psychology-arabic">GitHub</a>
+  </nav>
+  <button class="theme" type="button" aria-label="تغيير الوضع الفاتح والغامق" title="فاتح / غامق"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z" fill="currentColor"/></svg></button>
+</header>
+<div class="progress" aria-hidden="true"><span></span></div>
+<button class="side-toggle" type="button" aria-controls="side" aria-expanded="false">الفصول</button>
+<div class="layout">
+<aside class="side" id="side" aria-label="الفصول"><div class="side-inner">
+<p class="side-part">المقدمة</p><ol class="side-list">
+<li data-ch="0"><a href="../chapters/00-introduction.html"><span class="num">0</span><span>المقدمة: التصميم = علم نفس</span></a></li>
+</ol>
+<p class="side-part">الجزء الأول: عقل المصمم</p><ol class="side-list">
+<li data-ch="1"><a href="../chapters/01-nobody-thinks-like-you.html"><span class="num">1</span><span>محدش بيفكر زيك</span></a></li>
+<li data-ch="2"><a href="../chapters/02-you-ruin-your-own-designs.html"><span class="num">2</span><span>إنت اللي بتبوّظ تصميماتك</span></a></li>
+<li data-ch="3"><a href="../chapters/03-design-for-your-ego.html"><span class="num">3</span><span>بتصمم عشان الـ Ego بتاعك</span></a></li>
+<li data-ch="4"><a href="../chapters/04-your-mind-lies-to-you.html"><span class="num">4</span><span>عقلك بيكدب عليك</span></a></li>
+<li data-ch="5"><a href="../chapters/05-taste-isnt-talent.html"><span class="num">5</span><span>الذوق مش موهبة</span></a></li>
+<li data-ch="6"><a href="../chapters/06-creativity-isnt-magic.html"><span class="num">6</span><span>الإبداع مش سحر</span></a></li>
+<li data-ch="7"><a href="../chapters/07-deadlines-make-you-dumb.html"><span class="num">7</span><span>الـ Deadlines بتخليك أغبى</span></a></li>
+<li data-ch="8"><a href="../chapters/08-love-at-first-sketch.html"><span class="num">8</span><span>حب من أول Sketch</span></a></li>
+<li data-ch="9"><a href="../chapters/09-your-knowledge-is-the-problem.html"><span class="num">9</span><span>معرفتك هي المشكلة</span></a></li>
+<li data-ch="10"><a href="../chapters/10-you-are-not-listening.html"><span class="num">10</span><span>إنت مش بتسمع</span></a></li>
+</ol>
+<p class="side-part">الجزء التاني: الواجهة وعقل المستخدم</p><ol class="side-list">
+<li data-ch="11"><a href="../chapters/11-pass-the-vibe-check-first.html"><span class="num">11</span><span>عدّي اختبار الانطباع الأول</span></a></li>
+<li data-ch="12"><a href="../chapters/12-your-design-is-rigged.html"><span class="num">12</span><span>تصميمك متحيّز مسبقاً</span></a></li>
+<li data-ch="13"><a href="../chapters/13-stop-hiding-whats-clickable.html"><span class="num">13</span><span>بطّل تخبّي اللي بيتضغط عليه</span></a></li>
+<li data-ch="14"><a href="../chapters/14-intuitive-design-is-a-lie.html"><span class="num">14</span><span>التصميم «البديهي» كذبة</span></a></li>
+<li data-ch="15"><a href="../chapters/15-your-ui-is-exhausting.html"><span class="num">15</span><span>الـ UI بتاعك مُرهِق</span></a></li>
+<li data-ch="16"><a href="../chapters/16-stop-breaking-the-pattern.html"><span class="num">16</span><span>بطّل تكسر النمط</span></a></li>
+<li data-ch="17"><a href="../chapters/17-nobody-remembers-your-ui.html"><span class="num">17</span><span>محدش بيفتكر الـ UI بتاعك</span></a></li>
+<li data-ch="18"><a href="../chapters/18-design-the-last-moment-first.html"><span class="num">18</span><span>صمّم آخر لحظة الأول</span></a></li>
+<li data-ch="19"><a href="../chapters/19-fake-progress-is-real-motivation.html"><span class="num">19</span><span>التقدّم الوهمي بيخلق دافع حقيقي</span></a></li>
+<li data-ch="20"><a href="../chapters/20-layout-speaks-before-you-do.html"><span class="num">20</span><span>الـ Layout بيتكلم قبلك</span></a></li>
+</ol>
+<p class="side-part">الجزء التالت: عقل المستخدم</p><ol class="side-list">
+<li data-ch="21"><a href="../chapters/21-users-dont-think-in-tasks.html"><span class="num">21</span><span>المستخدم مش بيفكر في مهام</span></a></li>
+<li data-ch="22"><a href="../chapters/22-users-want-now-not-later.html"><span class="num">22</span><span>المستخدم عايز دلوقتي، مش بعدين</span></a></li>
+<li data-ch="23"><a href="../chapters/23-your-users-are-lying-to-you.html"><span class="num">23</span><span>المستخدمين بيكدبوا عليك</span></a></li>
+<li data-ch="24"><a href="../chapters/24-users-react-then-rationalize.html"><span class="num">24</span><span>المستخدم بيتفاعل الأول، وبعدين يبرر</span></a></li>
+<li data-ch="25"><a href="../chapters/25-users-will-hate-your-new-design.html"><span class="num">25</span><span>المستخدمين هيكرهوا التصميم الجديد بتاعك</span></a></li>
+<li data-ch="26"><a href="../chapters/26-your-design-doesnt-translate.html"><span class="num">26</span><span>التصميم بتاعك مش بيتترجم</span></a></li>
+<li data-ch="27"><a href="../chapters/27-old-habits-beat-better-products.html"><span class="num">27</span><span>العادات القديمة بتكسب المنتجات الأحسن</span></a></li>
+<li data-ch="28"><a href="../chapters/28-more-options-make-users-quit.html"><span class="num">28</span><span>اختيارات أكتر = مستخدمين بيسيبوا</span></a></li>
+<li data-ch="29"><a href="../chapters/29-users-will-ignore-you.html"><span class="num">29</span><span>المستخدمين هيتجاهلوك</span></a></li>
+<li data-ch="30"><a href="../chapters/30-your-design-made-them-quit.html"><span class="num">30</span><span>التصميم بتاعك خلّاهم يستسلموا</span></a></li>
+</ol>
+<p class="side-part">الجزء الرابع: عقل المؤسسة</p><ol class="side-list">
+<li data-ch="31"><a href="../chapters/31-you-ship-what-your-boss-likes.html"><span class="num">31</span><span>بتطلّع اللي مديرك بيحبه</span></a></li>
+<li data-ch="32"><a href="../chapters/32-good-design-dies-in-meetings.html"><span class="num">32</span><span>التصميم الكويس بيموت في الاجتماعات</span></a></li>
+<li data-ch="33"><a href="../chapters/33-a-redesign-wont-save-you.html" aria-current="page"><span class="num">33</span><span>الـ Redesign مش هينقذك</span></a></li>
+<li data-ch="34"><a href="../chapters/34-the-metric-is-not-the-user.html"><span class="num">34</span><span>الرقم مش هو المستخدم</span></a></li>
+<li data-ch="35"><a href="../chapters/35-the-roadmap-ate-the-user.html"><span class="num">35</span><span>الـ Roadmap أكل المستخدم</span></a></li>
+<li data-ch="36"><a href="../chapters/36-better-ship-it-than-admit-it.html"><span class="num">36</span><span>نطلّعه أحسن ما نعترف</span></a></li>
+<li data-ch="37"><a href="../chapters/37-you-design-the-same-mistakes.html"><span class="num">37</span><span>بتصمم نفس الأخطاء</span></a></li>
+<li data-ch="38"><a href="../chapters/38-you-solved-the-wrong-problem.html"><span class="num">38</span><span>حليت المشكلة الغلط</span></a></li>
+<li data-ch="39"><a href="../chapters/39-research-as-alibi.html"><span class="num">39</span><span>البحث كحجة غياب</span></a></li>
+<li data-ch="40"><a href="../chapters/40-now-you-know-too-much.html"><span class="num">40</span><span>دلوقتي إنت بقيت تعرف كتير</span></a></li>
+</ol>
+</div></aside>
+<main id="content" class="page">
+<article class="chapter">
+<header class="ch-head">
+  <p class="ch-part"><a href="../index.html#part-4">الجزء الرابع: عقل المؤسسة</a></p>
+  <p class="ch-num">الفصل 33</p>
+  <h1>الـ Redesign مش هينقذك</h1>
+  <p class="ch-en" lang="en" dir="ltr">A Redesign Won&#x27;t Save You</p>
+  <figure class="plate"><img src="https://productdesignpsychology.com/assets/images/chapter-33.png" alt="رسمة الفصل من كتاب Product Design Psychology" loading="eager" onerror="this.closest('figure').remove()"><figcaption>الرسمة من <a href="https://productdesignpsychology.com/33-a-redesign-wont-save-you/">صفحة الفصل في الكتاب</a></figcaption></figure>
+</header>
+<section id="idea" class="idea"><h2>الفكرة في جملة</h2><p><mark>إنك تبدأ من الأول بيبان قرار ذكي وشجاع، لكن غالباً هتقابل نفس المشاكل تاني لأن الأسباب اللي عملت الكركبة لسه موجودة. الـ Planning Fallacy والـ Not-Invented-Here Bias بيخلّوا الـ Redesign يبان أحسن من حقيقته.</mark></p></section>
+<section id="full" class="full prose"><h2>الشرح الكامل</h2><p>العنوان الفرعي: ليه الـ Redesign (إعادة التصميم من الأول) غالباً بيكون الإجابة الغلط.</p>
+<h3 id="الفصل-كله-في-جملة-واحدة">الفصل كله في جملة واحدة</h3>
+<blockquote>
+<p>إنك تبدأ من الأول بيبان قرار ذكي وشجاع، لكن غالباً هتقابل نفس المشاكل تاني من البداية، لأن الأسباب اللي عملت الكركبة لسه موجودة.</p>
+</blockquote>
+<hr />
+<h3 id="الفكرة-الأساسية-tldr">الفكرة الأساسية (TL;DR)</h3>
+<p>فيه انحيازين بيخلّوا الـ Redesign يبان أحسن من حقيقته:</p>
+<ol>
+<li>Planning Fallacy (مغالطة التخطيط): بتخلّي الـ Redesign يبان أسهل من حقيقته.</li>
+<li>Not-Invented-Here Bias (انحياز "مش من اختراعنا"): بيخلّي النظام القديم يبان أوحش من حقيقته.</li>
+</ol>
+<p>وعشان كده البداية من جديد بتتحس إنها قرار ذكي، حتى لو في الآخر بتعيد عمل نفس المشاكل.</p>
+<hr />
+<h3 id="الأول-الفرق-بين-الفصل-ده-والفصل-25">⚠️ الأول: الفرق بين الفصل ده والفصل 25</h3>
+<p>ممكن تحس إن الفصلين شبه بعض لأن الاتنين عن الـ Redesign، بس كل واحد من زاوية:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>الفصل 25 (Users Will Hate Your New Design)</th>
+<th>الفصل 33 (A Redesign Won’t Save You)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>من القسم بتاع عقل المستخدم</td>
+<td>من القسم بتاع عقل المؤسسة</td>
+</tr>
+<tr>
+<td>ليه المستخدمين بيكرهوا الـ Redesign؟</td>
+<td>ليه الفريق بيتحمس للـ Redesign أصلاً؟</td>
+</tr>
+<tr>
+<td>السبب: Loss Aversion عند المستخدم</td>
+<td>السبب: Planning Fallacy و NIH عند الفريق</td>
+</tr>
+<tr>
+<td>بيحصل بعد الإطلاق</td>
+<td>بيحصل قبل ما تبدأ أصلاً</td>
+</tr>
+</tbody>
+</table></div>
+<p>يعني الفصل 25 بيقولك "المستخدمين هيزعلوا"، والفصل ده بيقولك “إنت نفسك غالباً بتغلط في قرار إنك تبدأ من الأول”.</p>
+<hr />
+<h3 id="أولا-نفهم-الفكرة-من-الحياة-العادية">أولاً: نفهم الفكرة من الحياة العادية</h3>
+<h4 id="مثال-تشطيب-الشقة">مثال: تشطيب الشقة 🏠</h4>
+<p>شقتك بقالها 15 سنة. فيها حنفية بتنقط، وحتة سيراميك مكسورة في المطبخ، ولمبة في الصالة بتفصل، والدهان بقى قديم.</p>
+<p>بتقعد تقول لنفسك: "لأ، الشقة دي محتاجة تتكسّر كلها وتتشطّب من الأول! هتبقى تحفة!"</p>
+<p>وتروح للمقاول، ويقولك: "شهرين وتبقى جاهزة."</p>
+<p>اللي بيحصل في الحقيقة:</p>
+<ul>
+<li>الشهرين بقوا 6 شهور 😅</li>
+<li>لما كسّرتوا الحيطة، لقيتوا مواسير قديمة لازم تتغير كلها</li>
+<li>الميزانية اتضاعفت</li>
+<li>وفي الآخر، نفس الحنفية لسه بتنقط، لأن المشكلة كانت في ضغط الميه في العمارة مش في الحنفية!</li>
+</ul>
+<p>كان ممكن تصلّح الحنفية، وتغيّر السيراميك المكسور، وتصلح اللمبة، في أسبوع.</p>
+<p>ده بالظبط اللي الفصل بيتكلم عنه.</p>
+<hr />
+<h3 id="ثانيا-الـ-pitch-المشهور-للـ-redesign">ثانياً: "الـ Pitch" المشهور للـ Redesign</h3>
+<h4 id="الكلام-اللي-بيتقال">الكلام اللي بيتقال</h4>
+<p>الكاتب بيقول إن الـ Pitch (العرض اللي بيقنع بيه حد بفكرة) للـ Redesign بيبقى شكله كده:</p>
+<ul>
+<li>المنتج بقى مكركب (Messy).</li>
+<li>الـ Flows حاسس إنها متلزّقة في بعض بمسامير (Bolted Together)، مش متصممة مع بعض.</li>
+<li>الـ Codebase (الكود) كابوس (Nightmare).</li>
+<li>Redesign صح هينضّف كل ده مرة واحدة (In One Go)، ببداية جديدة (Fresh Start) وArchitecture (بنية أساسية) صح من الأول.</li>
+</ul>
+<p>وبيبان إزاي؟</p>
+<ul>
+<li>حاسم (Decisive)</li>
+<li>بيبان زي القرار اللي المصمم الجاد بياخده لما الأمور توصل لمرحلة وحشة.</li>
+</ul>
+<p>والكاتب بيقول إنه سمع الـ Pitch ده كتير جداً.</p>
+<h4 id="رأي-الكاتب-الصريح">رأي الكاتب الصريح</h4>
+<blockquote>
+<p>ده تقريباً عمره ما بيكون القرار الصح. والسبب اللي بيخلّيك تمد إيدك له، له علاقة بنفسيتك إنت، أكتر من حالة المنتج.</p>
+</blockquote>
+<hr />
+<h3 id="ثالثا-المنتجات-بتتكركب-إزاي">ثالثاً: المنتجات بتتكركب إزاي؟</h3>
+<h4 id="محدش-بيقصد-يكركبها">محدش بيقصد يكركبها</h4>
+<p>المنتجات مش بتتكركب لأن فريق قعد وقرر "يلا نكركبها". محدش بيخطط لطريق Checkout محيّر أو شاشة إعدادات محتاجة 4 ضغطات عشان توصلها.</p>
+<h4 id="الكركبة-بتحصل-طبقات-فوق-طبقات-in-layers">الكركبة بتحصل طبقات فوق طبقات (In Layers)</h4>
+<ol>
+<li>زرار اتضاف لأن Stakeholder طلبه.</li>
+<li>Modal ظهر لأن حد كان محتاج يظهر Edge Case (حالة نادرة).</li>
+<li>Feature جديدة نزلت على شاشة ماكانتش معمولة تشيلها.</li>
+<li>وبعدين حد يقول: "المنتج كله شكله قديم (Dated)"، ويبدأ يحلم ببداية نضيفة (Clean Slate).</li>
+</ol>
+<blockquote>
+<p>💡 معنى Stakeholder: أي حد ليه مصلحة أو رأي في المنتج: مدير، قسم المبيعات، قسم التسويق، العميل الكبير... إلخ.</p>
+</blockquote>
+<h4 id="المشكلة-الحقيقية">المشكلة الحقيقية</h4>
+<ul>
+<li>كل قرار كان صغير.</li>
+<li>كل واحد كان منطقي في وقته.</li>
+<li>لكن محدش رجع لورا خطوة وسأل: كل القرارات الصغيرة دي بتتجمع لإيه؟</li>
+</ul>
+<blockquote>
+<p>🔗 ربط بالفصل 28: ده فخ المميزات بالظبط: كل Feature لوحدها شكلها مفيد، لكن مع بعض بيعملوا كركبة.</p>
+</blockquote>
+<h4 id="parkinson-1958-الخناقة-على-اسم-الزرار">Parkinson (1958): الخناقة على اسم الزرار 🚲</h4>
+<p>C. Northcote Parkinson وصف الظاهرة دي سنة 1958:</p>
+<blockquote>
+<p>الفرق بتقضي ساعتين تتخانق على اسم زرار، ومحدش بيسأل عن الـ Architecture اللي الزرار ده قاعد عليه.</p>
+</blockquote>
+<p>ليه؟</p>
+<ul>
+<li>الحاجات الصغيرة بتتناقش لأنها سهل تشوفها وسهل يبقى ليك رأي فيها.</li>
+<li>الحاجات الكبيرة بتكبر في الخلفية، لأن محدش يقدر يمسك كل تفاصيلها في دماغه مرة واحدة.</li>
+</ul>
+<p>مثال مصري 100%: اجتماع اتحاد ملاك العمارة: ساعة كاملة خناق على لون باب العمارة، وخمس دقايق بس على صيانة الأسانسير والمواسير اللي بتهرّب. ليه؟ لأن كل الناس عندها رأي في الألوان، لكن محدش فاهم في المواسير.</p>
+<blockquote>
+<p>💡 إضافة من خارج الكتاب: الظاهرة دي مشهورة باسم Bikeshedding أو Parkinson’s Law of Triviality (قانون التفاهة). المثال الأصلي بتاع Parkinson كان عن لجنة بتوافق على محطة نووية بسرعة لأنها معقدة ومحدش فاهمها، وبتقضي وقت طويل جداً في النقاش على مكان ركن العجل (Bike Shed) بتاع الموظفين، لأن الكل فاهم فيه وعنده رأي.</p>
+</blockquote>
+<h4 id="ux-debt-الدين-في-تجربة-المستخدم">UX Debt (الدين في تجربة المستخدم) 💳</h4>
+<p>ده اسمه UX Debt:</p>
+<ul>
+<li>مش فشل كبير واحد تقدر تشاور عليه.</li>
+<li>ده التكلفة المتراكمة لألف اختصار صغير (The Accumulated Cost of a Thousand Small Shortcuts).</li>
+</ul>
+<p>Nielsen Norman Group وصفت النمط ده في فرق المنتجات: كل ما تستنى أكتر عشان تتعامل معاه، كل ما يبقى أصعب وأغلى.</p>
+<blockquote>
+<p>معظم الفرق عارفة ده، ومع ذلك بتتمنى إن الفاتورة تفضل صغيرة.</p>
+<p>💡 إضافة من خارج الكتاب: المصطلح ده جاي من مصطلح أشهر في البرمجة اسمه Technical Debt (الدين التقني). الفكرة زي القرض بالظبط: كل اختصار بتعمله النهارده عشان تخلّص بسرعة، هو "قرض". ولو ماسددتهوش بدري، الفوايد بتتراكم، وبعد سنتين هتلاقي نفسك بتدفع أضعاف.</p>
+</blockquote>
+<hr />
+<h3 id="رابعا-ليه-البداية-من-جديد-بتتحس-أسهل">رابعاً: ليه البداية من جديد بتتحس أسهل؟</h3>
+<h4 id="لما-الكركبة-توصل-لحد-معين">لما الكركبة توصل لحد معين</h4>
+<p>المصممين بيبدأوا يفكروا في الهروب (Escape). والـ Pitch بيكتب نفسه بنفسه:</p>
+<ul>
+<li>"المشاكل متشابكة جداً مينفعش نصلحها واحدة واحدة."</li>
+<li>“Redesign حقيقي هيخلّينا نعملها صح المرة دي.”</li>
+<li>"لو فضلنا في النظام القديم، إحنا بنحفر الحفرة أعمق."</li>
+</ul>
+<p>الـ Pitch ده ناقصه حاجة مهمة: الـ Planning Fallacy.</p>
+<h4 id="1-planning-fallacy-مغالطة-التخطيط">1. Planning Fallacy (مغالطة التخطيط) 📅</h4>
+<p>Daniel Kahneman و Amos Tversky اكتشفوها سنة 1979، و Buehler و Griffin و Ross أكدوها سنة 1994:</p>
+<blockquote>
+<p>الناس دايماً بيقللوا من تقدير الوقت اللي مشاريعهم الجاية هتاخده، حتى وهما عارفين إن مشاريعهم اللي فاتت أخدت أكتر من المتوقع.</p>
+</blockquote>
+<p>أمثلة من حياتك:</p>
+<ul>
+<li>"هذاكر الفصل ده في ساعة." ← أخد 4 ساعات. وتاني يوم برضه بتقول "ساعة" 😄</li>
+<li>"هخلّص المشروع في أسبوع." ← أخد شهر.</li>
+<li>النقاش اللي قال "أسبوعين" في مثال الشقة.</li>
+</ul>
+<blockquote>
+<p>💡 إضافة من خارج الكتاب: فيه قانون ظريف اسمه Hofstadter’s Law بيقول: "كل حاجة بتاخد وقت أطول من المتوقع، حتى لو إنت حاسب حساب قانون Hofstadter." 😄 يعني حتى لما تعرف إنك بتقلل التقدير وتحاول تزوّد، برضه هتطلع أقل.</p>
+</blockquote>
+<h4 id="ليه-الـ-redesign-بيبان-نضيف-في-التخطيط">ليه الـ Redesign بيبان نضيف في التخطيط؟</h4>
+<blockquote>
+<p>لأن مفيش حاجة فيه لسه خبطت في الواقع.
+(Because nothing in it has hit reality yet.)</p>
+</blockquote>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>المنتج الحالي 🏚️</th>
+<th>الـ Redesign 🏰</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>حقيقي</td>
+<td>موجود كفكرة (Concept) بس</td>
+</tr>
+<tr>
+<td>فيه قيود حقيقية (Real Constraints)</td>
+<td>مفيش قيود لسه</td>
+</tr>
+<tr>
+<td>فيه حالات غريبة (Oddball Cases) إنت عارفها وراسمها</td>
+<td>الحالات الغريبة لسه مظهرتش</td>
+</tr>
+<tr>
+<td>بتشوف كل عيوبه</td>
+<td>بتشوف مميزاته المتخيلة بس</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>المقارنة عمرها ما بتبقى عادلة.
+(The comparison is never fair.)</p>
+</blockquote>
+<p>زي إنك تقارن شقتك الحقيقية بمشاكلها، بصورة شقة في كتالوج. الكتالوج دايماً هيكسب، لأن مفيش فيه مواسير بتهرّب.</p>
+<blockquote>
+<p>💡 إضافة من خارج الكتاب: فيه مبدأ مشهور اسمه Chesterton’s Fence (سور تشسترتون): لو لقيت سور في نص الطريق ومش فاهم هو موجود ليه، ماتشيلوش غير لما تعرف ليه اتحط أصلاً. كتير من الحاجات "الغريبة" في المنتج القديم موجودة لسبب حقيقي (حالة نادرة، طلب قانوني، مشكلة حصلت زمان). لو بدأت من الأول من غير ما تفهمها، هتكتشفها تاني بالطريقة الصعبة.</p>
+</blockquote>
+<h4 id="2-not-invented-here-bias-انحياز-مش-من-اختراعنا">2. Not-Invented-Here Bias (انحياز "مش من اختراعنا") 🙅</h4>
+<p>Ralph Katz و Thomas Allen وثّقوا الظاهرة دي في أبحاث على فرق هندسية:</p>
+<blockquote>
+<p>المجموعات كانت بتقيّم الحلول اللي اتعملت جواها على إنها أحسن من البدائل اللي جاية من بره، مش لأنها كانت أحسن فعلاً.</p>
+</blockquote>
+<p>ومحادثات الـ Redesign كتير بتبدأ من هنا:</p>
+<ul>
+<li>النظام الحالي اتبنى بالفريق اللي كان قبلك.</li>
+<li>وفي الخلفية فيه إحساس بيقول: "أنا ماكنتش هعمله بالشكل ده."</li>
+</ul>
+<p>والكاتب بيعترف: "أنا عارف الفكرة دي مغرية قد إيه."</p>
+<blockquote>
+<p>💡 معنى الاسم: Not Invented Here يعني “مش متخترع هنا”. "هنا" معناها “إحنا”. يعني أي حاجة مش إحنا اللي عملناها بنشوفها أوحش.</p>
+</blockquote>
+<p>مثال من حياتنا: المدير الجديد اللي بييجي شركة ويبدأ يغيّر كل حاجة المدير اللي قبله عملها، حتى الحاجات اللي كانت شغالة كويس. أو مدرب كورة جديد بيغيّر طريقة لعب الفريق كله من أول أسبوع.</p>
+<h4 id="ملخص-الانحيازين">ملخص الانحيازين</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>الانحياز</th>
+<th>بيعمل إيه؟</th>
+<th>النتيجة</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Planning Fallacy</td>
+<td>بيخلّي الجديد يبان أسهل</td>
+<td>"هنخلّصه في 3 شهور!"</td>
+</tr>
+<tr>
+<td>Not-Invented-Here</td>
+<td>بيخلّي القديم يبان أوحش</td>
+<td>"النظام ده كارثة، إحنا هنعمل أحسن!"</td>
+</tr>
+</tbody>
+</table></div>
+<p>لما الاتنين يتجمعوا: القديم بيبان أوحش، والجديد بيبان أسهل، فالـ Redesign بيبان قرار عبقري. 🤦</p>
+<hr />
+<h3 id="خامسا-دراسة-حالة-digg-كسر-الحاجة-اللي-الناس-عارفاها">خامساً: دراسة حالة: Digg كسّر الحاجة اللي الناس عارفاها</h3>
+<h4 id="الأول-يعني-إيه-digg">الأول: يعني إيه Digg؟</h4>
+<p>Digg كان موقع مشهور جداً في الألفينات. الفكرة إن المستخدمين بيحطوا لينكات لأخبار ومقالات، والناس التانية بتصوّت عليها (اسم التصويت كان “Digg”). اللينكات اللي بتاخد أصوات أكتر بتطلع الصفحة الرئيسية. يعني شبه Reddit بالظبط.</p>
+<h4 id="القصة">القصة</h4>
+<ul>
+<li>سنة 2010، Digg طلّع النسخة الرابعة (Version 4).</li>
+<li>الشركة كانت بتعاني، والنمو كان واقف (Flat).</li>
+<li>الفريق كان عنده مشاكل حقيقية في الـ Architecture محتاجة تتصلح.</li>
+<li>قرروا إن التجديد الكامل (Complete Overhaul) هو الحل.</li>
+<li>Features جديدة، وInterface جديد، وشراكات جديدة مع ناشرين (Publisher Partnerships)، كل ده نزل في نفس الوقت.</li>
+</ul>
+<h4 id="المستخدمين-كانوا-فين">المستخدمين كانوا فين؟</h4>
+<p>المستخدمين قضّوا سنين بيبنوا عادات حوالين Digg:</p>
+<ul>
+<li>عارفين كل حاجة فين.</li>
+<li>اتعلموا النظام.</li>
+</ul>
+<h4 id="version-4-عملت-إيه">Version 4 عملت إيه؟</h4>
+<p>استبدلت كل ده بـ:</p>
+<ol>
+<li>Interface بيدّي أولوية لمحتوى الناشرين (الشركات والمواقع الكبيرة) على حساب اللينكات اللي المستخدمين بيحطوها، يعني الحاجة اللي كانت قلب الموقع.</li>
+<li>نقلت الـ Navigation اللي الناس حافظاها.</li>
+<li>نزلت بـ Bugs كتير لدرجة إن الوظايف الأساسية بقت مش مضمونة.</li>
+</ol>
+<h4 id="المستخدمين-عملوا-إيه">المستخدمين عملوا إيه؟</h4>
+<p>ماستنوش يشوفوا هيتحسن ولا لأ. مشيوا.</p>
+<h4 id="الأرقام">الأرقام</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>المؤشر</th>
+<th>الرقم</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>الـ Traffic (عدد الزيارات) الشهر اللي بعد الإطلاق</td>
+<td>وقع 26%</td>
+</tr>
+<tr>
+<td>المستخدمين راحوا فين؟</td>
+<td>كتير منهم راحوا Reddit وفضلوا هناك</td>
+</tr>
+<tr>
+<td>قيمة Digg في قمته</td>
+<td>200 مليون دولار</td>
+</tr>
+<tr>
+<td>Digg اتباع سنة 2012 بـ</td>
+<td>500 ألف دولار بس! 😳</td>
+</tr>
+</tbody>
+</table></div>
+<p>يعني القيمة نزلت لحاجة زي ربع في المية من قيمتها في القمة.</p>
+<h4 id="التحليل">التحليل</h4>
+<ul>
+<li>محدش في Digg كان عايز يدمّر المنتج. كانوا بيحاولوا يصلحوه.</li>
+<li>لكنهم حاولوا يصلحوا كل حاجة مرة واحدة:</li>
+<li>في إطلاق واحد علني (One Public Launch)</li>
+<li>من غير قدرة يرجعوا (No Ability to Roll Back) لحاجة المستخدمين كانوا بيثقوا فيها</li>
+</ul>
+<blockquote>
+<p>حجم الـ Redesign هو اللي كان الغلطة، مش النية اللي وراه.
+(The scale of the redesign was the mistake, not the intention behind it.)</p>
+<p>🔗 ربط بالفصل 25: Digg زي Snapchat: Redesign أخد من الناس حاجة كانوا معتمدين عليها. والكاتب في الفصل 25 قال: قسّم على مراحل، وسيب النسختين، وأخّر إزالة القديم. Digg عمل العكس تماماً.</p>
+<p>🔗 ربط بالفصل 27: المستخدمين كان عندهم عادات متبنية سنين. وكان فيه منافس (Reddit) جاهز يستقبلهم. لما كسرت العادة، سهّلت عليهم إنهم يحوّلوا.</p>
+<p>🔗 ربط بالفصل 30: الـ Bugs خلّت الوظايف الأساسية مش مضمونة، والمستخدمين قابلوا فشل ورا فشل، فمشيوا.</p>
+</blockquote>
+<hr />
+<h3 id="سادسا-الحل-العملي-سمي-5-مشاكل-حقيقية-الأول">سادساً: الحل العملي: سمّي 5 مشاكل حقيقية الأول</h3>
+<h4 id="اختبار-الـ-5-مشاكل">اختبار الـ 5 مشاكل</h4>
+<p>قبل ما أي كلام عن إعادة البناء (Rebuild) ياخد زخم، اعمل حاجة واحدة:</p>
+<blockquote>
+<p>اكتب 5 مشاكل ملموسة (Concrete Problems) المفروض الـ Redesign يحلها.</p>
+</blockquote>
+<ul>
+<li>❌ مش إحباطات عامة (Not General Frustrations)</li>
+<li>✅ مشاكل ليها اسم (Named Problems)</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>✅ مشكلة حقيقية</th>
+<th>❌ مش مشكلة حقيقية</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"المستخدمين بيسيبوا الـ Checkout عند خطوة التأكيد بنسبة 38%."</td>
+<td>"المنتج شكله قديم." (This feels dated)</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="مثال-تطبيقي-من-عندي-للتوضيح-فريق-تطبيق-توصيل-عايز-redesign">مثال تطبيقي (من عندي للتوضيح): فريق تطبيق توصيل عايز Redesign</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>المشكلة المقترحة</th>
+<th>حقيقية؟</th>
+<th>ليه؟</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>“40% من المستخدمين مش لاقيين زرار تتبع الأوردر (حسب 15 Usability Test)”</td>
+<td>✅</td>
+<td>فيها رقم ودليل</td>
+</tr>
+<tr>
+<td>“25% من الشكاوى عن إن العنوان بيتمسح لما يغيّروا الدفع”</td>
+<td>✅</td>
+<td>فيها رقم ومصدر</td>
+</tr>
+<tr>
+<td>"التطبيق مش Modern"</td>
+<td>❌</td>
+<td>إحساس، مفيش دليل</td>
+</tr>
+<tr>
+<td>“المنافس عامل تصميم أحلى”</td>
+<td>❌</td>
+<td>مقارنة، مش مشكلة مستخدم</td>
+</tr>
+<tr>
+<td>"الكود وحش وبيتعبنا"</td>
+<td>⚠️</td>
+<td>ممكن يكون حقيقي، بس المستخدم بيتأثر بيه إزاي؟</td>
+</tr>
+<tr>
+<td>"بحث المطاعم بياخد 8 ثواني في المتوسط"</td>
+<td>✅</td>
+<td>قابل للقياس</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>🔗 ربط بالفصل 21: هناك قال “سمّي الهدف قبل ما ترسم أول بوكس”. هنا بيقول “سمّي المشكلة قبل ما تقرر تهد كل حاجة”. ونفس روح الفصل 23: الإحساس ("شكله قديم") مش دليل.</p>
+</blockquote>
+<h4 id="طب-لو-لقيت-5-مشاكل">طب لو لقيت 5 مشاكل؟</h4>
+<p>لو قدرت تكتب 5 مشاكل مبنية على دليل، وكمان تثبت إن:</p>
+<ul>
+<li>كلهم ليهم نفس السبب العميق (Share the Same Deeper Cause)</li>
+<li>والسبب ده مينفعش يتصلح من غير إعادة بناء</li>
+</ul>
+<p>ساعتها النقاش يستاهل يتعمل.</p>
+<h4 id="ولو-مالقيتش-5">ولو مالقيتش 5؟</h4>
+<p>يبقى غالباً معندكش مشكلة Redesign. اللي عندك واحد من دول:</p>
+<ul>
+<li>إحباط (Frustration)</li>
+<li>كركبة ورثتها (Inherited Mess) من الفريق اللي قبلك (افتكر الـ NIH)</li>
+<li>نظام بيبان أوحش من إنه بايظ فعلاً (Uglier Than It Is Broken)</li>
+</ul>
+<h4 id="البديل-واحدة-واحدة">البديل: واحدة واحدة 🔁</h4>
+<p>البديل أقل إثارة وإنت بتعرضه في اجتماع:</p>
+<ol>
+<li>اختار أسوأ مشكلة في القايمة.</li>
+<li>صلّحها.</li>
+<li>قيس هل اتحسنت.</li>
+<li>اختار اللي بعدها.</li>
+<li>وكرر 🔄</li>
+</ol>
+<p>عيوبه (بصراحة الكاتب):</p>
+<ul>
+<li>أبطأ</li>
+<li>عمره ما بيتحس إنه كفاية</li>
+<li>مش بيعمل Slide حلوة للـ Stakeholders</li>
+</ul>
+<p>بس:</p>
+<blockquote>
+<p>الـ Redesigns تقريباً دايماً بتطلع أكبر من اللي الأوضة كانت بتتظاهر بيه.
+(Redesigns nearly always turn out larger than the room pretended they would be.)</p>
+<p>🔗 ربط بالفصل 32: "الأوضة" هنا بتعمل نفس اللي اتكلمنا عنه: بتتأكد أكتر من غير ما تبقى صح أكتر. الحماس للـ Redesign في الاجتماع ممكن يكون Group Polarization.</p>
+<p>💡 إضافة من خارج الكتاب: الأسلوب ده اسمه Iterative Design أو Incremental Improvement (التحسين التدريجي). واليابانيين عندهم فلسفة مشهورة اسمها Kaizen (التحسين المستمر): تحسينات صغيرة كل يوم بدل تغيير ضخم مرة واحدة. وفي البرمجة فيه مقالة مشهورة جداً لـ Joel Spolsky اسمها “Things You Should Never Do” بيقول فيها إن إعادة كتابة الكود من الصفر من أسوأ القرارات الاستراتيجية اللي شركة ممكن تاخدها.</p>
+</blockquote>
+<hr />
+<h3 id="سابعا-الرغبة-مش-غلط-الافتراض-هو-الغلط">سابعاً: الرغبة مش غلط، الافتراض هو الغلط</h3>
+<h4 id="الكاتب-منصف-هنا">الكاتب منصف هنا</h4>
+<blockquote>
+<p>الرغبة في الـ Redesign مش غير منطقية.
+(The instinct to redesign is not irrational.)</p>
+</blockquote>
+<p>لما النظام بيتكركب أكتر بقاله سنتين، إنك عايز تصلحه بجد دي رغبة مش غلط.</p>
+<h4 id="اللي-بيبوظ-فين">اللي بيبوظ فين؟</h4>
+<p>الافتراض إن البداية النضيفة متاحة أصلاً (The assumption that a clean start is available).</p>
+<p>كتير من القيود (Constraints) اللي زقّت المنتج الحالي للتعقيد هتفضل موجودة لما تبدأ من جديد:</p>
+<ul>
+<li>الـ Stakeholders هيطلبوا نفس الحاجات.</li>
+<li>الحالات الغريبة (Weird Cases) هتفضل موجودة.</li>
+<li>الـ Timeline (الجدول الزمني) هيفضل يتضغط.</li>
+</ul>
+<p>ارجع لمثال الشقة: حتى لو كسرت الشقة كلها وشطبتها من الأول، ضغط الميه في العمارة هيفضل ضعيف، والجيران هيفضلوا يعملوا دوشة، والميزانية هتفضل محدودة. الحاجات دي مش جوه الشقة، دي حواليها.</p>
+<h4 id="الجملة-الختامية">الجملة الختامية</h4>
+<blockquote>
+<p>البداية من جديد مش بتشيل الأجزاء الصعبة. هي غالباً بتطلب منك تقابلها تاني من الأول.</p>
+</blockquote>
+<hr />
+<h3 id="الربط-بالفصول-اللي-فاتت">🔗 الربط بالفصول اللي فاتت</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>الفصل</th>
+<th>الربط بالفصل 33</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>21</td>
+<td>سمّي الهدف الأول ↔ سمّي 5 مشاكل الأول</td>
+</tr>
+<tr>
+<td>23 و 24</td>
+<td>"شكله قديم" إحساس مش دليل</td>
+</tr>
+<tr>
+<td>25</td>
+<td>Digg زي Snapchat: Redesign كبير أخد من الناس عادتهم</td>
+</tr>
+<tr>
+<td>27</td>
+<td>مستخدمين Digg كان عندهم عادات، و Reddit كان جاهز</td>
+</tr>
+<tr>
+<td>28</td>
+<td>الكركبة جت من Features اتضافت واحدة ورا واحدة</td>
+</tr>
+<tr>
+<td>30</td>
+<td>الـ Bugs خلّت الوظايف الأساسية مش مضمونة، فالناس مشيت</td>
+</tr>
+<tr>
+<td>31 و 32</td>
+<td>الـ Redesign بيبان أسهل وأحلى في الأوضة وعلى الـ Slides</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="قسم-عقل-المؤسسة-لحد-دلوقتي">قسم "عقل المؤسسة" لحد دلوقتي</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>الفصل</th>
+<th>السؤال</th>
+<th>الرسالة</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>31</td>
+<td>ليه بنطلّع اللي المدير عايزه؟</td>
+<td>السلطة بتتفهم غلط على إنها دليل</td>
+</tr>
+<tr>
+<td>32</td>
+<td>ليه الاجتماعات بتطلّع قرارات باهتة؟</td>
+<td>المجموعة بتتكتم شكوكها وبتتأكد زيادة</td>
+</tr>
+<tr>
+<td>33</td>
+<td>ليه بنتحمس نبدأ من الأول؟</td>
+<td>الجديد بيبان أسهل والقديم بيبان أوحش</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h3 id="لو-حد-سألك-في-الامتحان-الفصل-بيقول-إيه">📝 لو حد سألك في الامتحان: الفصل بيقول إيه؟</h3>
+<ol>
+<li>الـ Redesign بيبان حاسم وذكي، لكنه تقريباً عمره ما بيكون القرار الصح.</li>
+<li>المنتجات بتتكركب طبقات فوق طبقات: كل قرار صغير ومنطقي، ومحدش بيبص على المجموع.</li>
+<li>Parkinson: الفرق بتتخانق على اسم الزرار وبتسيب الـ Architecture.</li>
+<li>UX Debt: التكلفة المتراكمة لألف اختصار صغير، وكل ما تستنى بتغلى.</li>
+<li>Planning Fallacy: بنقلل تقدير وقت مشاريعنا، والـ Redesign بيبان نضيف لأنه لسه ماخبطش في الواقع.</li>
+<li>Not-Invented-Here: بنشوف اللي عملناه أحسن، واللي عمله الفريق اللي قبلنا أوحش.</li>
+<li>Digg v4: غيّروا كل حاجة مرة واحدة من غير رجوع، الزيارات وقعت 26%، واتباع بـ 500 ألف بعد ما كان بـ 200 مليون.</li>
+<li>الحل: اكتب 5 مشاكل حقيقية بدليل. لو مالقيتش، صلّح واحدة واحدة وقيس.</li>
+<li>البداية من جديد مش بتشيل الأجزاء الصعبة.</li>
+</ol>
+<hr />
+<h3 id="اختبر-نفسك-بسرعة">✅ اختبر نفسك بسرعة</h3>
+<p>س1: إيه الفرق بين الفصل ده والفصل 25؟
+الفصل 25 عن ليه المستخدمين بيكرهوا الـ Redesign (Loss Aversion). الفصل 33 عن ليه الفريق بيتحمس للـ Redesign أصلاً (Planning Fallacy و NIH).</p>
+<p>س2: يعني إيه Planning Fallacy، وليه بيخلّي الـ Redesign يبان سهل؟
+إننا دايماً بنقلل تقدير الوقت اللي مشاريعنا هتاخده، حتى لو عارفين إن اللي فات أخد أكتر. والـ Redesign بيبان سهل لأنه لسه فكرة ماخبطتش في الواقع، والقيود والحالات الغريبة لسه ماظهرتش.</p>
+<p>س3: إزاي الـ Not-Invented-Here Bias بيأثر على قرار الـ Redesign؟
+بيخلّي الفريق يشوف النظام القديم (اللي عمله الفريق اللي قبله) أوحش من حقيقته، لمجرد إنهم "ماكانوش هيعملوه كده".</p>
+<p>س4: إيه الغلطة الأساسية في قصة Digg حسب الكاتب؟
+مش النية، لكن الحجم: غيّروا كل حاجة مرة واحدة في إطلاق واحد علني، من غير ما يقدروا يرجعوا لحاجة المستخدمين كانوا بيثقوا فيها.</p>
+<p>س5: "المنتج شكله قديم". هل دي مشكلة تنفع في اختبار الـ 5 مشاكل؟ وليه؟
+لأ. دي إحساس عام مش مشكلة ليها اسم ودليل. المشكلة الحقيقية تبقى زي: “38% من المستخدمين بيسيبوا الـ Checkout عند خطوة التأكيد”.</p>
+<p>س6: لو مالقيتش 5 مشاكل حقيقية، تعمل إيه؟
+غالباً معندكش مشكلة Redesign. اختار أسوأ مشكلة، صلّحها، قيس، وروح للي بعدها.</p></section>
+<section id="people" class="prose"><h2>العلماء والتجارب ودراسات الحالة</h2><div class="table-wrap"><table><thead><tr><th>الاسم</th><th>السنة</th><th>التجربة / الإسهام</th></tr></thead><tbody><tr><td>C. Northcote Parkinson</td><td class="yr">1958</td><td>الفرق بتتخانق على اسم الزرار وبتسيب الـ Architecture</td></tr><tr><td>Nielsen Norman Group</td><td class="yr">—</td><td>وصفت الـ UX Debt: كل ما تستنى، كل ما يغلى</td></tr><tr><td>Daniel Kahneman &amp; Amos Tversky</td><td class="yr">1979</td><td>اكتشفوا الـ Planning Fallacy</td></tr><tr><td>Buehler, Griffin &amp; Ross</td><td class="yr">1994</td><td>أكدوا الـ Planning Fallacy</td></tr><tr><td>Ralph Katz &amp; Thomas Allen</td><td class="yr">—</td><td>وثّقوا الـ Not-Invented-Here في فرق هندسية</td></tr><tr><td>Digg</td><td class="yr">Version 4, 2010</td><td>Redesign كامل، الزيارات وقعت 26%، واتباع بـ 500 ألف دولار سنة 2012</td></tr><tr><td>Reddit</td><td class="yr">—</td><td>المنافس اللي مستخدمين Digg راحوا له</td></tr><tr><td>Joel Spolsky</td><td class="yr">—</td><td>مقالة “Things You Should Never Do” عن إعادة كتابة الكود من الصفر (إضافة)</td></tr></tbody></table></div></section>
+<section id="case" class="prose"><h2>مثال / دراسة حالة</h2><p>Digg (Version 4، سنة 2010): Redesign كامل غيّر الحاجات اللي المستخدمين متعودين عليها، فالزيارات وقعت 26% والناس راحت لـ Reddit، والموقع اتباع بحوالي 500 ألف دولار سنة 2012.</p></section>
+<section id="terms" class="prose"><h2>أهم المصطلحات</h2><div class="table-wrap"><table class="terms"><thead><tr><th>المصطلح</th><th>المعنى</th></tr></thead><tbody><tr><td lang="en" dir="ltr" class="term">Planning Fallacy</td><td>مغالطة التخطيط: بنقلل تقدير وقت مشاريعنا</td></tr><tr><td lang="en" dir="ltr" class="term">Not-Invented-Here (NIH) Bias</td><td>انحياز &quot;مش من اختراعنا&quot;: اللي عملناه أحسن من اللي جاي من بره</td></tr><tr><td lang="en" dir="ltr" class="term">Underestimate</td><td>يقلل من التقدير</td></tr><tr><td lang="en" dir="ltr" class="term">Instinct</td><td>غريزة أو رغبة تلقائية</td></tr><tr><td lang="en" dir="ltr" class="term">Irrational</td><td>غير منطقي</td></tr><tr><td lang="en" dir="ltr" class="term">Frustration</td><td>إحباط</td></tr><tr><td lang="en" dir="ltr" class="term">Escape</td><td>هروب</td></tr><tr><td lang="en" dir="ltr" class="term">Tempting</td><td>مغري</td></tr><tr><td lang="en" dir="ltr" class="term">Hofstadter’s Law</td><td>كل حاجة بتاخد وقت أطول من المتوقع، حتى لو حسبت حسابه (إضافة)</td></tr><tr><td lang="en" dir="ltr" class="term">Chesterton’s Fence</td><td>ماتشيلش حاجة غير لما تفهم ليه اتحطت (إضافة)</td></tr><tr><td lang="en" dir="ltr" class="term">Redesign</td><td>إعادة التصميم</td></tr><tr><td lang="en" dir="ltr" class="term">Rebuild</td><td>إعادة البناء من الأول</td></tr><tr><td lang="en" dir="ltr" class="term">Complete Overhaul</td><td>تجديد كامل</td></tr><tr><td lang="en" dir="ltr" class="term">Clean Slate / Fresh Start</td><td>بداية نضيفة من الصفر</td></tr><tr><td lang="en" dir="ltr" class="term">Messy</td><td>مكركب</td></tr><tr><td lang="en" dir="ltr" class="term">Bolted Together</td><td>متلزّق في بعض بمسامير، مش متصمم مع بعض</td></tr></tbody></table></div><p class="muted">كل المصطلحات في <a href="../glossary.html">القاموس</a>.</p></section>
+<section id="summary" class="summary prose"><h2>ملخص سريع للمراجعة</h2><ul><li>الفرق عن الفصل 25: هناك المشكلة رد فعل المستخدم، هنا المشكلة إن الفريق بيصدّق إن البداية من الصفر هتحل كل حاجة.</li><li>Planning Fallacy: بنقلل من الوقت والمجهود اللي هياخدهم المشروع.</li><li>Not-Invented-Here: النظام القديم بيبان أوحش من حقيقته لأنه مش «بتاعنا».</li><li>المنتجات بتتكركب بسبب قرارات وظروف وضغوط (UX Debt)، ودي هتفضل موجودة بعد الـ Redesign.</li><li>الحل: سمّي 5 مشاكل حقيقية للمستخدم الأول، واعرف سبب كل واحدة، وحلّها تدريجياً قبل ما تقرر تهد كل حاجة.</li></ul></section>
+<section id="apply" class="apply"><h2>طبّقها في شغلك</h2><ul class="checks"><li><label><input type="checkbox" data-key="33-0"><span>اكتب قبل أي Redesign: إيه المشاكل بالظبط؟ وإيه اللي سببها؟</span></label></li><li><label><input type="checkbox" data-key="33-1"><span>فكّر في Iterative Improvement بدل Big Bang Redesign.</span></label></li></ul></section>
+<section id="takeaway" class="takeaway"><h2>الخلاصة</h2><p><mark>الرغبة في البداية من جديد مش غلط، الغلط هو افتراض إنها هتحل الأسباب.</mark></p></section>
+<div class="done-row"><button type="button" class="done-btn" data-ch="33" aria-pressed="false">خلّصت مذاكرة الفصل ده</button></div>
+</article>
+<nav class="pager" aria-label="التنقل بين الفصول"><a class="prev" href="32-good-design-dies-in-meetings.html"><span>اللي فات</span>التصميم الكويس بيموت في الاجتماعات</a><a class="next" href="34-the-metric-is-not-the-user.html"><span>اللي جاي</span>الرقم مش هو المستخدم</a></nav>
+</main>
+<nav class="onpage" aria-label="في الصفحة دي"><p>في الصفحة دي</p><ol><li class="l2"><a href="#idea" dir="auto">الفكرة في جملة</a></li><li class="l2"><a href="#full" dir="auto">الشرح الكامل</a></li><li class="l3"><a href="#الفصل-كله-في-جملة-واحدة" dir="auto">الفصل كله في جملة واحدة</a></li><li class="l3"><a href="#الفكرة-الأساسية-tldr" dir="auto">الفكرة الأساسية (TL;DR)</a></li><li class="l3"><a href="#الأول-الفرق-بين-الفصل-ده-والفصل-25" dir="auto">⚠️ الأول: الفرق بين الفصل ده والفصل 25</a></li><li class="l3"><a href="#أولا-نفهم-الفكرة-من-الحياة-العادية" dir="auto">أولاً: نفهم الفكرة من الحياة العادية</a></li><li class="l3"><a href="#ثانيا-الـ-pitch-المشهور-للـ-redesign" dir="auto">ثانياً: &quot;الـ Pitch&quot; المشهور للـ Redesign</a></li><li class="l3"><a href="#ثالثا-المنتجات-بتتكركب-إزاي" dir="auto">ثالثاً: المنتجات بتتكركب إزاي؟</a></li><li class="l3"><a href="#رابعا-ليه-البداية-من-جديد-بتتحس-أسهل" dir="auto">رابعاً: ليه البداية من جديد بتتحس أسهل؟</a></li><li class="l3"><a href="#خامسا-دراسة-حالة-digg-كسر-الحاجة-اللي-الناس-عارفاها" dir="auto">خامساً: دراسة حالة: Digg كسّر الحاجة اللي الناس عارفاها</a></li><li class="l3"><a href="#سادسا-الحل-العملي-سمي-5-مشاكل-حقيقية-الأول" dir="auto">سادساً: الحل العملي: سمّي 5 مشاكل حقيقية الأول</a></li><li class="l3"><a href="#سابعا-الرغبة-مش-غلط-الافتراض-هو-الغلط" dir="auto">سابعاً: الرغبة مش غلط، الافتراض هو الغلط</a></li><li class="l3"><a href="#الربط-بالفصول-اللي-فاتت" dir="auto">🔗 الربط بالفصول اللي فاتت</a></li><li class="l3"><a href="#لو-حد-سألك-في-الامتحان-الفصل-بيقول-إيه" dir="auto">📝 لو حد سألك في الامتحان: الفصل بيقول إيه؟</a></li><li class="l3"><a href="#اختبر-نفسك-بسرعة" dir="auto">✅ اختبر نفسك بسرعة</a></li><li class="l2"><a href="#people" dir="auto">العلماء والتجارب</a></li><li class="l2"><a href="#case" dir="auto">مثال / دراسة حالة</a></li><li class="l2"><a href="#terms" dir="auto">أهم المصطلحات</a></li><li class="l2"><a href="#summary" dir="auto">ملخص سريع للمراجعة</a></li><li class="l2"><a href="#apply" dir="auto">طبّقها في شغلك</a></li></ol></nav>
+</div>
+<footer class="foot">
+  <p>الأفكار الأصلية والصور ملك <a href="https://productdesignpsychology.com/">Wouter de Bres</a> وكتاب Product Design Psychology، والصور معروضة من موقع الكتاب نفسه. الشرح هنا ملاحظات مذاكرة بالعربي لغرض تعليمي وغير تجاري، ومش ترجمة للكتاب ولا تابع له رسميًا. لو الشرح عجبك، اقرا الكتاب الأصلي وادعم الكاتب.</p>
+  <p>اتعمل بواسطة <a href="https://github.com/OSA98">Osama Abdelnaser</a>، Product Designer. الكود والملفات على <a href="https://github.com/OSA98/product-design-psychology-arabic">GitHub</a>.</p>
+</footer>
+<script src="../assets/app.js"></script>
+</body>
+</html>

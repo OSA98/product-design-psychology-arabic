@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الفصل 15: الـ UI بتاعك مُرهِق | Product Design Psychology بالعربي</title>
+<meta name="description" content="الحِمل المعرفي (Cognitive Load) بيتراكم أسرع من ما الفرق متوقعة. كل Label زيادة، وكل قرار، وكل خطوة مش ضرورية بتاخد من الـ Working Memory، وفي لحظة المستخدم بيسيب المنتج لأنه حاسه مجهود كبير.">
+<meta property="og:title" content="الفصل 15: الـ UI بتاعك مُرهِق | Product Design Psychology بالعربي">
+<meta property="og:description" content="الحِمل المعرفي (Cognitive Load) بيتراكم أسرع من ما الفرق متوقعة. كل Label زيادة، وكل قرار، وكل خطوة مش ضرورية بتاخد من الـ Working Memory، وفي لحظة المستخدم بيسيب المنتج لأنه حاسه مجهود كبير.">
+<meta property="og:image" content="https://productdesignpsychology.com/assets/images/cover-art.png">
+<meta name="theme-color" content="#2741E6">
+<script>try{var t=localStorage.getItem('pdp-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600;700&family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body class="chapter-page">
+<a class="skip" href="#content">انتقل للمحتوى</a>
+<header class="top">
+  <a class="brand" href="../index.html"><span class="brand-ar">علم نفس تصميم المنتجات</span><span class="brand-en">Product Design Psychology بالعربي</span></a>
+  <nav class="nav" aria-label="الأقسام">
+    <a href="../index.html#toc">الفهرس</a>
+    <a href="../glossary.html">القاموس</a>
+    <a href="../people.html">العلماء والتجارب</a>
+    <a href="../cheatsheet.html">ملخص الملخص</a>
+    <a href="https://github.com/OSA98/product-design-psychology-arabic">GitHub</a>
+  </nav>
+  <button class="theme" type="button" aria-label="تغيير الوضع الفاتح والغامق" title="فاتح / غامق"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z" fill="currentColor"/></svg></button>
+</header>
+<div class="progress" aria-hidden="true"><span></span></div>
+<button class="side-toggle" type="button" aria-controls="side" aria-expanded="false">الفصول</button>
+<div class="layout">
+<aside class="side" id="side" aria-label="الفصول"><div class="side-inner">
+<p class="side-part">المقدمة</p><ol class="side-list">
+<li data-ch="0"><a href="../chapters/00-introduction.html"><span class="num">0</span><span>المقدمة: التصميم = علم نفس</span></a></li>
+</ol>
+<p class="side-part">الجزء الأول: عقل المصمم</p><ol class="side-list">
+<li data-ch="1"><a href="../chapters/01-nobody-thinks-like-you.html"><span class="num">1</span><span>محدش بيفكر زيك</span></a></li>
+<li data-ch="2"><a href="../chapters/02-you-ruin-your-own-designs.html"><span class="num">2</span><span>إنت اللي بتبوّظ تصميماتك</span></a></li>
+<li data-ch="3"><a href="../chapters/03-design-for-your-ego.html"><span class="num">3</span><span>بتصمم عشان الـ Ego بتاعك</span></a></li>
+<li data-ch="4"><a href="../chapters/04-your-mind-lies-to-you.html"><span class="num">4</span><span>عقلك بيكدب عليك</span></a></li>
+<li data-ch="5"><a href="../chapters/05-taste-isnt-talent.html"><span class="num">5</span><span>الذوق مش موهبة</span></a></li>
+<li data-ch="6"><a href="../chapters/06-creativity-isnt-magic.html"><span class="num">6</span><span>الإبداع مش سحر</span></a></li>
+<li data-ch="7"><a href="../chapters/07-deadlines-make-you-dumb.html"><span class="num">7</span><span>الـ Deadlines بتخليك أغبى</span></a></li>
+<li data-ch="8"><a href="../chapters/08-love-at-first-sketch.html"><span class="num">8</span><span>حب من أول Sketch</span></a></li>
+<li data-ch="9"><a href="../chapters/09-your-knowledge-is-the-problem.html"><span class="num">9</span><span>معرفتك هي المشكلة</span></a></li>
+<li data-ch="10"><a href="../chapters/10-you-are-not-listening.html"><span class="num">10</span><span>إنت مش بتسمع</span></a></li>
+</ol>
+<p class="side-part">الجزء التاني: الواجهة وعقل المستخدم</p><ol class="side-list">
+<li data-ch="11"><a href="../chapters/11-pass-the-vibe-check-first.html"><span class="num">11</span><span>عدّي اختبار الانطباع الأول</span></a></li>
+<li data-ch="12"><a href="../chapters/12-your-design-is-rigged.html"><span class="num">12</span><span>تصميمك متحيّز مسبقاً</span></a></li>
+<li data-ch="13"><a href="../chapters/13-stop-hiding-whats-clickable.html"><span class="num">13</span><span>بطّل تخبّي اللي بيتضغط عليه</span></a></li>
+<li data-ch="14"><a href="../chapters/14-intuitive-design-is-a-lie.html"><span class="num">14</span><span>التصميم «البديهي» كذبة</span></a></li>
+<li data-ch="15"><a href="../chapters/15-your-ui-is-exhausting.html" aria-current="page"><span class="num">15</span><span>الـ UI بتاعك مُرهِق</span></a></li>
+<li data-ch="16"><a href="../chapters/16-stop-breaking-the-pattern.html"><span class="num">16</span><span>بطّل تكسر النمط</span></a></li>
+<li data-ch="17"><a href="../chapters/17-nobody-remembers-your-ui.html"><span class="num">17</span><span>محدش بيفتكر الـ UI بتاعك</span></a></li>
+<li data-ch="18"><a href="../chapters/18-design-the-last-moment-first.html"><span class="num">18</span><span>صمّم آخر لحظة الأول</span></a></li>
+<li data-ch="19"><a href="../chapters/19-fake-progress-is-real-motivation.html"><span class="num">19</span><span>التقدّم الوهمي بيخلق دافع حقيقي</span></a></li>
+<li data-ch="20"><a href="../chapters/20-layout-speaks-before-you-do.html"><span class="num">20</span><span>الـ Layout بيتكلم قبلك</span></a></li>
+</ol>
+<p class="side-part">الجزء التالت: عقل المستخدم</p><ol class="side-list">
+<li data-ch="21"><a href="../chapters/21-users-dont-think-in-tasks.html"><span class="num">21</span><span>المستخدم مش بيفكر في مهام</span></a></li>
+<li data-ch="22"><a href="../chapters/22-users-want-now-not-later.html"><span class="num">22</span><span>المستخدم عايز دلوقتي، مش بعدين</span></a></li>
+<li data-ch="23"><a href="../chapters/23-your-users-are-lying-to-you.html"><span class="num">23</span><span>المستخدمين بيكدبوا عليك</span></a></li>
+<li data-ch="24"><a href="../chapters/24-users-react-then-rationalize.html"><span class="num">24</span><span>المستخدم بيتفاعل الأول، وبعدين يبرر</span></a></li>
+<li data-ch="25"><a href="../chapters/25-users-will-hate-your-new-design.html"><span class="num">25</span><span>المستخدمين هيكرهوا التصميم الجديد بتاعك</span></a></li>
+<li data-ch="26"><a href="../chapters/26-your-design-doesnt-translate.html"><span class="num">26</span><span>التصميم بتاعك مش بيتترجم</span></a></li>
+<li data-ch="27"><a href="../chapters/27-old-habits-beat-better-products.html"><span class="num">27</span><span>العادات القديمة بتكسب المنتجات الأحسن</span></a></li>
+<li data-ch="28"><a href="../chapters/28-more-options-make-users-quit.html"><span class="num">28</span><span>اختيارات أكتر = مستخدمين بيسيبوا</span></a></li>
+<li data-ch="29"><a href="../chapters/29-users-will-ignore-you.html"><span class="num">29</span><span>المستخدمين هيتجاهلوك</span></a></li>
+<li data-ch="30"><a href="../chapters/30-your-design-made-them-quit.html"><span class="num">30</span><span>التصميم بتاعك خلّاهم يستسلموا</span></a></li>
+</ol>
+<p class="side-part">الجزء الرابع: عقل المؤسسة</p><ol class="side-list">
+<li data-ch="31"><a href="../chapters/31-you-ship-what-your-boss-likes.html"><span class="num">31</span><span>بتطلّع اللي مديرك بيحبه</span></a></li>
+<li data-ch="32"><a href="../chapters/32-good-design-dies-in-meetings.html"><span class="num">32</span><span>التصميم الكويس بيموت في الاجتماعات</span></a></li>
+<li data-ch="33"><a href="../chapters/33-a-redesign-wont-save-you.html"><span class="num">33</span><span>الـ Redesign مش هينقذك</span></a></li>
+<li data-ch="34"><a href="../chapters/34-the-metric-is-not-the-user.html"><span class="num">34</span><span>الرقم مش هو المستخدم</span></a></li>
+<li data-ch="35"><a href="../chapters/35-the-roadmap-ate-the-user.html"><span class="num">35</span><span>الـ Roadmap أكل المستخدم</span></a></li>
+<li data-ch="36"><a href="../chapters/36-better-ship-it-than-admit-it.html"><span class="num">36</span><span>نطلّعه أحسن ما نعترف</span></a></li>
+<li data-ch="37"><a href="../chapters/37-you-design-the-same-mistakes.html"><span class="num">37</span><span>بتصمم نفس الأخطاء</span></a></li>
+<li data-ch="38"><a href="../chapters/38-you-solved-the-wrong-problem.html"><span class="num">38</span><span>حليت المشكلة الغلط</span></a></li>
+<li data-ch="39"><a href="../chapters/39-research-as-alibi.html"><span class="num">39</span><span>البحث كحجة غياب</span></a></li>
+<li data-ch="40"><a href="../chapters/40-now-you-know-too-much.html"><span class="num">40</span><span>دلوقتي إنت بقيت تعرف كتير</span></a></li>
+</ol>
+</div></aside>
+<main id="content" class="page">
+<article class="chapter">
+<header class="ch-head">
+  <p class="ch-part"><a href="../index.html#part-2">الجزء التاني: الواجهة وعقل المستخدم</a></p>
+  <p class="ch-num">الفصل 15</p>
+  <h1>الـ UI بتاعك مُرهِق</h1>
+  <p class="ch-en" lang="en" dir="ltr">Your UI Is Exhausting</p>
+  <figure class="plate"><img src="https://productdesignpsychology.com/assets/images/chapter-15.png" alt="رسمة الفصل من كتاب Product Design Psychology" loading="eager" onerror="this.closest('figure').remove()"><figcaption>الرسمة من <a href="https://productdesignpsychology.com/15-your-ui-is-exhausting/">صفحة الفصل في الكتاب</a></figcaption></figure>
+</header>
+<section id="idea" class="idea"><h2>الفكرة في جملة</h2><p><mark>الحِمل المعرفي (Cognitive Load) بيتراكم أسرع من ما الفرق متوقعة. كل Label زيادة، وكل قرار، وكل خطوة مش ضرورية بتاخد من الـ Working Memory، وفي لحظة المستخدم بيسيب المنتج لأنه حاسه مجهود كبير.</mark></p></section>
+<section id="full" class="full prose"><h2>الشرح الكامل</h2><p><strong>ليه كل حاجة زيادة على الشاشة بتكلّف المستخدم حاجة؟</strong></p>
+<p>الفصل ده مهم جدًا لأنه بيصحح مفهوم شائع:</p>
+<blockquote>
+<p><strong>المشكلة مش لازم تكون إن الـ UI صعب أو Broken.</strong></p>
+</blockquote>
+<p>ممكن الـ UI يكون شغال 100%، وكل الـ Buttons واضحة، وكل الـ Features موجودة، ومع ذلك المستخدم يخرج منه وهو <strong>مُرهَق</strong>.</p>
+<p>وده هو <strong>Cognitive Load (الحمل المعرفي)</strong>.</p>
+<hr />
+<h3 id="1-الفكرة-الأساسية">1. الفكرة الأساسية</h3>
+<p>تخيل إن المستخدم داخل يعمل مهمة بسيطة:</p>
+<blockquote>
+<p>"أريد أضيف منتج."</p>
+</blockquote>
+<p>أنت ممكن تعمل له:</p>
+<pre dir="ltr"><code class="language-text">Product Name
+Description
+Category
+Subcategory
+SKU
+Brand
+Tags
+SEO Title
+SEO Description
+Images
+Inventory
+Pricing
+Discount
+Shipping
+Tax
+Visibility
+...
+</code></pre>
+<p>ولا يوجد شيء "مكسور".</p>
+<p>لكن المستخدم بدأ يفكر:</p>
+<blockquote>
+<p>"أبدأ منين؟"</p>
+<p>"إيه المطلوب دلوقتي؟"</p>
+<p>"هل لازم أملأ كل ده؟"</p>
+<p>"إيه الفرق بين Category و Collection؟"</p>
+<p>"لو سبت ده فاضي هيحصل إيه؟"</p>
+</blockquote>
+<p>كل سؤال من دول صغير.</p>
+<p>لكن مجموعهم:</p>
+<h3 id="cognitive-load">Cognitive Load</h3>
+<hr />
+<h3 id="2-العقل-عنده-capacity-محدودة">2. العقل عنده Capacity محدودة</h3>
+<p>الفصل يبدأ بتصحيح فكرة مشهورة جدًا:</p>
+<h4 id="the-magic-number-7">"The Magic Number 7"</h4>
+<p>زمان كان المصممون يكرروا:</p>
+<blockquote>
+<p>الإنسان يستطيع الاحتفاظ بـ 7 ± 2 عناصر في الذاكرة.</p>
+</blockquote>
+<p>وده مرتبط بأبحاث <strong>George Miller</strong>.</p>
+<p>لكن أبحاث لاحقة، ومنها أعمال <strong>Nelson Cowan</strong>، أشارت إلى أن القدرة الفعلية في كثير من الظروف أقرب إلى:</p>
+<blockquote>
+<p><strong>حوالي 4 chunks</strong></p>
+</blockquote>
+<p>يعني تقريبًا 4 وحدات معلومات في الـ Working Memory في اللحظة نفسها.</p>
+<p>والأهم من الرقم نفسه:</p>
+<blockquote>
+<p><strong>Working Memory محدودة.</strong></p>
+</blockquote>
+<p>فما ينفعش تتعامل معها كأنها مساحة لا نهائية.</p>
+<hr />
+<h3 id="3-والأهم-المهمة-نفسها-تستهلك-جزءا-من-الـ-budget">3. والأهم: المهمة نفسها تستهلك جزءًا من الـ Budget</h3>
+<p>ودي نقطة ممتازة جدًا في الفصل.</p>
+<p>افترض إن المستخدم يريد:</p>
+<blockquote>
+<p>حساب تكلفة الشحن.</p>
+</blockquote>
+<p>دي المهمة نفسها تحتاج تفكير:</p>
+<pre dir="ltr"><code class="language-text">Weight
++
+Destination
++
+Shipping method
+=
+Cost
+</code></pre>
+<p>إذن جزء من الـ Cognitive Capacity مستخدم أصلًا في <strong>Intrinsic Task Complexity</strong>.</p>
+<p>لو أنت فوق ده عملت Interface مربكة:</p>
+<pre dir="ltr"><code class="language-text">Which region?
+Choose zone
+Select service
+What's zone code?
+Why is this disabled?
+Do I need insurance?
+What's &quot;priority routing&quot;?
+</code></pre>
+<p>أنت أضفت حملًا فوق الحمل الأصلي.</p>
+<hr />
+<h3 id="4-sweller-وتقسيم-cognitive-load">4. Sweller وتقسيم Cognitive Load</h3>
+<p>هنا ندخل على <strong>John Sweller</strong> و <strong>Cognitive Load Theory</strong>.</p>
+<p>بشكل مبسط، عندنا 3 أنواع مهمة:</p>
+<h5 id="①-intrinsic-load">① Intrinsic Load</h5>
+<p><strong>الحمل الناتج عن طبيعة المهمة نفسها.</strong></p>
+<p>مثلاً:</p>
+<blockquote>
+<p>حساب الضرائب.</p>
+</blockquote>
+<p>الموضوع بطبيعته معقد.</p>
+<hr />
+<h5 id="②-germane-load">② Germane Load</h5>
+<p><strong>الجهد الذي يساعد المستخدم على التعلم وبناء فهم.</strong></p>
+<p>مثلاً:</p>
+<p>أنت تشرح للمستخدم لماذا يحتاج هذه المعلومة.</p>
+<p>ده جهد له قيمة.</p>
+<hr />
+<h5 id="③-extraneous-load">③ Extraneous Load</h5>
+<p><strong>الحمل الزائد الذي يسببه التصميم نفسه بدون فائدة.</strong></p>
+<p>وده هو العدو الأساسي للفصل.</p>
+<p>مثلاً:</p>
+<ul>
+<li>Label غامض.</li>
+<li>Navigation معقد.</li>
+<li>ترتيب سيئ.</li>
+<li>معلومات غير ضرورية الآن.</li>
+<li>خطوة موجودة بدون داعي.</li>
+<li>مصطلحات داخلية للشركة.</li>
+<li>خيارات كثيرة بلا داعٍ.</li>
+</ul>
+<hr />
+<h3 id="5-أهم-تمييز-في-الفصل">5. أهم تمييز في الفصل</h3>
+<p>احفظها كده:</p>
+<blockquote>
+<p><strong>Some difficulty belongs to the task.</strong></p>
+</blockquote>
+<p>لكن:</p>
+<blockquote>
+<p><strong>Some difficulty belongs to the interface.</strong></p>
+</blockquote>
+<p>أنت كمصمم مش مطلوب منك دائمًا تخلي المهمة نفسها سهلة.</p>
+<p>لكن مطلوب منك:</p>
+<h3 id="ما-تزودش-عليها-صعوبة-من-عندك">ما تزودش عليها صعوبة من عندك.</h3>
+<hr />
+<h3 id="6-مثال-tax-turbotax">6. مثال Tax / TurboTax</h3>
+<p>الفصل يستخدم <strong>TurboTax</strong> كمثال ممتاز.</p>
+<p>مشكلة الضرائب نفسها:</p>
+<blockquote>
+<p>Complex.</p>
+</blockquote>
+<p>الـ Product Designer لا يستطيع تغيير قوانين الضرائب.</p>
+<p>لكن يستطيع تقليل:</p>
+<blockquote>
+<p><strong>Extraneous Load</strong></p>
+</blockquote>
+<p>بدل ما تعرض للمستخدم:</p>
+<pre dir="ltr"><code class="language-text">Tax category
+Tax classification
+Deduction eligibility
+Adjusted gross income
+Depreciation
+...
+</code></pre>
+<p>ممكن تسأله سؤالًا واحدًا في كل مرة بلغة يفهمها.</p>
+<p>مثلاً:</p>
+<pre dir="ltr"><code class="language-text">Did you own a home this year?
+
+○ Yes
+○ No
+</code></pre>
+<p>ثم بناءً على إجابته:</p>
+<pre dir="ltr"><code class="language-text">Tell us about your mortgage.
+</code></pre>
+<hr />
+<h3 id="7-وهنا-نفهم-قيمة-one-question-at-a-time">7. وهنا نفهم قيمة "One Question at a Time"</h3>
+<p>مش معناها إن:</p>
+<blockquote>
+<p><strong>One question per screen = دائمًا أفضل.</strong></p>
+</blockquote>
+<p>لأ.</p>
+<p>لكن عندما تكون المهمة معقدة، تقسيمها يمكن أن يقلل كمية المعلومات التي يجب على المستخدم معالجتها في نفس اللحظة.</p>
+<p>بدل:</p>
+<pre dir="ltr"><code class="language-text">20 questions
++
+10 explanations
++
+5 choices
+</code></pre>
+<p>مرة واحدة.</p>
+<p>تعمل:</p>
+<pre dir="ltr"><code class="language-text">Question 1
+↓
+Answer
+↓
+Question 2
+↓
+Answer
+↓
+Question 3
+</code></pre>
+<p>فتصبح الـ <strong>Cognitive Task</strong> أكثر قابلية للإدارة.</p>
+<hr />
+<h3 id="8-ui-ممكن-تكون-exhausting-حتى-لو-فيها-3-buttons-فقط">8. UI ممكن تكون Exhausting حتى لو فيها 3 Buttons فقط</h3>
+<p>ودي نقطة مهمة جدًا.</p>
+<p>ممكن Screen فيها:</p>
+<pre dir="ltr"><code class="language-text">[ Save ]
+
+[ Cancel ]
+
+[ Delete ]
+</code></pre>
+<p>وتكون مرهقة.</p>
+<p>ليه؟</p>
+<p>لو الـ Labels غامضة.</p>
+<p>مثلاً:</p>
+<pre dir="ltr"><code class="language-text">[ Process ]
+
+[ Continue ]
+
+[ Confirm ]
+</code></pre>
+<p>المستخدم يبدأ يسأل:</p>
+<blockquote>
+<p>Process إيه؟</p>
+<p>Continue لإيه؟</p>
+<p>Confirm على إيه؟</p>
+</blockquote>
+<p>إذن:</p>
+<h3 id="عدد-العناصر-cognitive-load-بالكامل">عدد العناصر ≠ Cognitive Load بالكامل.</h3>
+<p>المشكلة أيضًا في:</p>
+<ul>
+<li>Uncertainty</li>
+<li>Interpretation</li>
+<li>Memory</li>
+<li>Dependencies</li>
+<li>Ambiguity</li>
+</ul>
+<hr />
+<h3 id="9-كل-علامة-استفهام-بتكلف-المستخدم">9. كل "علامة استفهام" بتكلف المستخدم</h3>
+<p>Steve Krug عنده فكرة مهمة جدًا هنا:</p>
+<blockquote>
+<p><strong>Every question mark adds to our cognitive workload.</strong></p>
+</blockquote>
+<p>مش المقصود حرفيًا علامة <code>?</code>.</p>
+<p>المقصود:</p>
+<p>كل لحظة تقول فيها:</p>
+<blockquote>
+<p>"يعني إيه؟"</p>
+<p>"أعمل إيه؟"</p>
+<p>"هل ده مطلوب؟"</p>
+<p>"إيه اللي هيحصل لو ضغطت؟"</p>
+</blockquote>
+<p>هي <strong>Mental Cost</strong>.</p>
+<hr />
+<h3 id="10-مثال-بسيط-جدا">10. مثال بسيط جدًا</h3>
+<h5 id="ui-a">UI A</h5>
+<pre dir="ltr"><code class="language-text">Shipping method
+
+○ Standard — 3–5 days
+○ Express — 1–2 days
+
+[Continue]
+</code></pre>
+<p>المستخدم يفهم بسرعة.</p>
+<hr />
+<h5 id="ui-b">UI B</h5>
+<pre dir="ltr"><code class="language-text">Fulfillment Mode
+
+○ Mode A
+○ Mode B
+
+[Proceed]
+</code></pre>
+<p>نفس عدد العناصر تقريبًا.</p>
+<p>لكن B تحتاج:</p>
+<blockquote>
+<p>Interpretation.</p>
+</blockquote>
+<p>إذن B عندها <strong>Extraneous Cognitive Load</strong> أعلى.</p>
+<hr />
+<h3 id="11-المشكلة-إن-الـ-domain-معقد">11. "المشكلة إن الـ Domain معقد"</h3>
+<p>دي حجة المصممين أحيانًا:</p>
+<blockquote>
+<p>"بس المنتج B2B."</p>
+<p>"Healthcare معقد."</p>
+<p>"Finance معقد."</p>
+<p>"الـ Operations معقدة."</p>
+</blockquote>
+<p>صحيح.</p>
+<p>لكن:</p>
+<h3 id="complexity-of-the-domain-permission-to-create-a-complex-ui">Complexity of the domain ≠ Permission to create a complex UI.</h3>
+<p>لو الـ Domain معقد، ده سبب أكبر إنك تقلل <strong>Extraneous Load</strong>.</p>
+<hr />
+<h3 id="12-مثال-من-شغلك-في-saas">12. مثال من شغلك في SaaS</h3>
+<p>تخيل Admin Dashboard لإدارة متجر.</p>
+<p>عند إنشاء Promotion، عندك:</p>
+<pre dir="ltr"><code class="language-text">Promotion Type
+Discount Type
+Discount Value
+Minimum Cart Value
+Maximum Discount
+Eligible Products
+Excluded Products
+Customer Segments
+Usage Limit
+Start Date
+End Date
+Stacking Rules
+Channels
+...
+</code></pre>
+<p>لو حطيت كل ده في Screen واحدة:</p>
+<p>المستخدم ممكن يكون قادر يعمل المهمة.</p>
+<p>لكن <strong>Cognitive Load</strong> عالي.</p>
+<hr />
+<h4 id="ممكن-تعمل-progressive-disclosure">ممكن تعمل Progressive Disclosure</h4>
+<p>تبدأ بـ:</p>
+<pre dir="ltr"><code class="language-text">Create Promotion
+
+What do you want to offer?
+
+○ Percentage discount
+○ Fixed amount
+
+[Continue]
+</code></pre>
+<p>بعد الاختيار:</p>
+<pre dir="ltr"><code class="language-text">How much?
+
+[ 20 ] %
+</code></pre>
+<p>ثم:</p>
+<pre dir="ltr"><code class="language-text">Who can use it?
+
+○ Everyone
+○ Selected customers
+</code></pre>
+<p>ثم التفاصيل المتقدمة:</p>
+<pre dir="ltr"><code class="language-text">Advanced settings
+▾
+</code></pre>
+<hr />
+<h3 id="13-progressive-disclosure">13. Progressive Disclosure</h3>
+<p>دي من أهم أدوات الفصل.</p>
+<h4 id="progressive-disclosure">Progressive Disclosure</h4>
+<h5 id="الإفصاح-التدريجي">الإفصاح التدريجي</h5>
+<p>معناه:</p>
+<blockquote>
+<p><strong>ما تعرضش كل شيء مرة واحدة. اعرض للمستخدم ما يحتاجه الآن، وخلي التفاصيل تظهر عندما تصبح مفيدة.</strong></p>
+</blockquote>
+<p>مش:</p>
+<blockquote>
+<p>"نخبي Features."</p>
+</blockquote>
+<p>لكن:</p>
+<blockquote>
+<p><strong>نرتب ظهور المعلومات حسب الحاجة.</strong></p>
+</blockquote>
+<hr />
+<h3 id="14-what-does-the-user-need-right-now">14. "What does the user need right now?"</h3>
+<p>ده السؤال الأساسي.</p>
+<p>بدل:</p>
+<blockquote>
+<p>"إيه كل المعلومات اللي ممكن يحتاجها المستخدم؟"</p>
+</blockquote>
+<p>اسأل:</p>
+<h3 id="إيه-اللي-يحتاجه-الآن">"إيه اللي يحتاجه الآن؟"</h3>
+<p>مثلاً:</p>
+<p>في Checkout:</p>
+<p>الآن يحتاج:</p>
+<pre dir="ltr"><code class="language-text">Address
+</code></pre>
+<p>مش محتاج يشوف:</p>
+<pre dir="ltr"><code class="language-text">Order analytics
+Customer lifetime value
+Marketing attribution
+</code></pre>
+<p>حتى لو المعلومات دي مفيدة في مكان آخر.</p>
+<hr />
+<h3 id="15-the-cost-of-showing-something-too-early">15. The Cost of Showing Something Too Early</h3>
+<p>دي فكرة قوية جدًا.</p>
+<p>ممكن المعلومة تكون:</p>
+<blockquote>
+<p><strong>Useful</strong></p>
+</blockquote>
+<p>لكن:</p>
+<blockquote>
+<p><strong>Not useful yet.</strong></p>
+</blockquote>
+<p>وظهورها بدري يضر.</p>
+<p>مثلاً:</p>
+<p>أنت في onboarding.</p>
+<p>بدل:</p>
+<pre dir="ltr"><code class="language-text">Welcome!
+
+Workspace
+Permissions
+Integrations
+API Keys
+Webhooks
+Billing
+SSO
+Roles
+Audit Logs
+...
+</code></pre>
+<p>ابدأ:</p>
+<pre dir="ltr"><code class="language-text">Welcome!
+
+Let's set up your workspace.
+
+[Create Workspace]
+</code></pre>
+<p>وبعدين تظهر التفاصيل وقت الحاجة.</p>
+<hr />
+<h3 id="16-if-you-spend-all-the-attention-up-front">16. "If you spend all the attention up front..."</h3>
+<p>الفصل يقول فكرة جميلة جدًا:</p>
+<blockquote>
+<p>لو صرفت كل انتباه المستخدم في البداية، بقية الـ Flow سيعمل بالـ scraps المتبقية.</p>
+</blockquote>
+<p>يعني تخيل الـ Cognitive Budget:</p>
+<pre dir="ltr"><code class="language-text">100% Attention
+│
+├── Navigation       - 15%
+├── Understanding    - 20%
+├── Labels           - 10%
+├── Unnecessary info - 20%
+├── Decisions        - 15%
+│
+└── Actual task      - 20%
+</code></pre>
+<p>المشكلة هنا إن المستخدم استخدم معظم طاقته في:</p>
+<blockquote>
+<p><strong>فهم الـ UI</strong></p>
+</blockquote>
+<p>بدل:</p>
+<blockquote>
+<p><strong>إنجاز المهمة.</strong></p>
+</blockquote>
+<hr />
+<h3 id="17-وده-فرق-مهم-جدا">17. وده فرق مهم جدًا</h3>
+<p>الـ User جاء عشان:</p>
+<blockquote>
+<p><strong>Do the job</strong></p>
+</blockquote>
+<p>مش:</p>
+<blockquote>
+<p><strong>Understand your interface.</strong></p>
+</blockquote>
+<p>مثلاً في Banking App:</p>
+<p>المستخدم يريد:</p>
+<blockquote>
+<p>تحويل 5,000 جنيه.</p>
+</blockquote>
+<p>مش عايز يقضي 3 دقائق يفهم:</p>
+<blockquote>
+<p>لماذا زر التحويل هنا؟</p>
+<p>الفرق بين Transfer وSend؟</p>
+<p>لماذا Beneficiary منفصل؟</p>
+<p>لماذا Confirmation في صفحة أخرى؟</p>
+</blockquote>
+<p>كل ثانية تفسيرية إضافية هي تكلفة.</p>
+<hr />
+<h3 id="18-cognitive-load-audit">18. Cognitive Load Audit</h3>
+<p>الفصل يقترح تمرين ممتاز:</p>
+<p>خذ أهم Screen في المنتج.</p>
+<p>ثم اعمل <strong>Load Audit</strong>.</p>
+<p>ما تعدش فقط:</p>
+<blockquote>
+<p>"كام Button؟"</p>
+</blockquote>
+<p>عد كل شيء يحتاج المستخدم يحتفظ به أو يفسره.</p>
+<hr />
+<h4 id="عد">عد:</h4>
+<h5 id="decisions">Decisions</h5>
+<blockquote>
+<p>كام قرار لازم يأخذه؟</p>
+</blockquote>
+<h5 id="terms">Terms</h5>
+<blockquote>
+<p>كام مصطلح لازم يفهمه؟</p>
+</blockquote>
+<h5 id="steps">Steps</h5>
+<blockquote>
+<p>كام خطوة؟</p>
+</blockquote>
+<h5 id="dependencies">Dependencies</h5>
+<blockquote>
+<p>كام معلومة لازم يفتكرها من خطوة سابقة؟</p>
+</blockquote>
+<h5 id="interpretations">Interpretations</h5>
+<blockquote>
+<p>كام مرة لازم يسأل نفسه "يعني إيه؟"</p>
+</blockquote>
+<h5 id="uncertainty">Uncertainty</h5>
+<blockquote>
+<p>كام مرة مش عارف النتيجة هتكون إيه؟</p>
+</blockquote>
+<hr />
+<h3 id="19-ثم-اسأل-السؤال-القاتل">19. ثم اسأل السؤال القاتل</h3>
+<p>لكل عنصر:</p>
+<blockquote>
+<p><strong>Does this help the user do the task?</strong></p>
+</blockquote>
+<p>لو:</p>
+<h5 id="yes">Yes</h5>
+<p>احتفظ به.</p>
+<p>لو:</p>
+<h5 id="no">No</h5>
+<p>اسأل:</p>
+<blockquote>
+<p><strong>Can I remove it?</strong></p>
+</blockquote>
+<p>لو لا:</p>
+<blockquote>
+<p><strong>Can I move it later?</strong></p>
+</blockquote>
+<p>ودي نقطة مهمة جدًا.</p>
+<hr />
+<h3 id="20-مش-لازم-كل-حاجة-تتشال">20. مش لازم كل حاجة تتشال</h3>
+<p>بعض المعلومات مهمة.</p>
+<p>لكن ممكن تكون:</p>
+<blockquote>
+<p><strong>Later</strong></p>
+</blockquote>
+<p>بدل:</p>
+<blockquote>
+<p><strong>Now</strong></p>
+</blockquote>
+<p>مثلاً:</p>
+<pre dir="ltr"><code class="language-text">Basic settings
+</code></pre>
+<p>وبعدها:</p>
+<pre dir="ltr"><code class="language-text">Advanced settings
+▾
+</code></pre>
+<p>هنا أنت لم تحذف الـ Advanced Features.</p>
+<p>أنت فقط قلت:</p>
+<blockquote>
+<p>"مش هخليها تستهلك انتباهك قبل ما تحتاجها."</p>
+</blockquote>
+<hr />
+<h3 id="21-chapter-15-وعلاقته-بـ-chapter-14">21. Chapter 15 وعلاقته بـ Chapter 14</h3>
+<p>دي علاقة قوية جدًا.</p>
+<p><strong>Intuitive Design</strong></p>
+<p>المستخدم يعتمد على <strong>Schemas</strong>.</p>
+<p><strong>Cognitive Load</strong></p>
+<p>كل Pattern جديد يحتاج Processing.</p>
+<p>إذن:</p>
+<blockquote>
+<p>لو أنت تستخدم Familiar Patterns، أنت تقلل الحمل المعرفي.</p>
+</blockquote>
+<p>لكن لو عملت:</p>
+<pre dir="ltr"><code class="language-text">New terminology
++
+New navigation
++
+New interaction
++
+New icons
++
+New flow
+</code></pre>
+<p>أنت تجبر المستخدم على التعلم في كل خطوة.</p>
+<hr />
+<h3 id="22-علاقته-بـ-chapter-13">22. علاقته بـ Chapter 13</h3>
+<blockquote>
+<p>المستخدم يحتاج Signifiers لمعرفة أين يتفاعل.</p>
+</blockquote>
+<p>لكن لا تضع Signifiers ومعلومات وControls بشكل عشوائي.</p>
+<p>لأن:</p>
+<blockquote>
+<p><strong>More information ≠ More clarity.</strong></p>
+</blockquote>
+<p>لازم تكون الإشارات:</p>
+<blockquote>
+<p><strong>Relevant + Hierarchical + Timely</strong></p>
+</blockquote>
+<hr />
+<h3 id="23-علاقته-بـ-chapter-12">23. علاقته بـ Chapter 12</h3>
+<p>Chapter 12:</p>
+<blockquote>
+<p>الـ Defaults توجه المستخدم.</p>
+</blockquote>
+<p>Chapter 15:</p>
+<blockquote>
+<p>كل قرار إضافي يكلف Cognitive Load.</p>
+</blockquote>
+<p>لذلك <strong>Good Defaults</strong> ممكن تقلل الحمل.</p>
+<p>مثلاً:</p>
+<p>بدل ما تسأل المستخدم:</p>
+<pre dir="ltr"><code class="language-text">Language
+Currency
+Country
+Timezone
+Date format
+Measurement
+</code></pre>
+<p>ممكن تستنتج بعضها أو تستخدم Defaults مناسبة.</p>
+<p>لكن:</p>
+<blockquote>
+<p>لازم تكون Defaults في مصلحة المستخدم، كما تعلمنا في Chapter 12.</p>
+</blockquote>
+<hr />
+<h3 id="24-علاقته-بـ-chapter-11">24. علاقته بـ Chapter 11</h3>
+<p>Chapter 11:</p>
+<blockquote>
+<p>المستخدم يأخذ First Impression بسرعة.</p>
+</blockquote>
+<p>Chapter 15:</p>
+<blockquote>
+<p>لو أول Impression عنده هو:</p>
+<p>"ياااه، الشاشة دي مليانة."</p>
+</blockquote>
+<p>فأنت خسرت جزءًا من الـ Cognitive Budget قبل أن يبدأ.</p>
+<hr />
+<h3 id="25-أهم-فرق-complexity-vs-cognitive-load">25. أهم فرق: Complexity vs Cognitive Load</h3>
+<p>مهم جدًا تحفظ الفرق.</p>
+<h5 id="complex-task">Complex Task</h5>
+<p>المهمة نفسها صعبة.</p>
+<p>مثلاً:</p>
+<blockquote>
+<p>إدارة Taxes.</p>
+</blockquote>
+<h5 id="complex-ui">Complex UI</h5>
+<p>الواجهة نفسها صعبة.</p>
+<p>مثلاً:</p>
+<blockquote>
+<p>Labels غامضة + خطوات كثيرة + معلومات غير منظمة.</p>
+</blockquote>
+<p>ممكن يكون عندك:</p>
+<p><strong>Complex Task + Simple UI</strong></p>
+<p>وده ممتاز.</p>
+<p>لكن:</p>
+<p><strong>Simple Task + Complex UI</strong></p>
+<p>وده UX سيئ جدًا.</p>
+<hr />
+<h3 id="26-مثال-ممتاز">26. مثال ممتاز</h3>
+<h5 id="simple-task">Simple Task</h5>
+<blockquote>
+<p>تغيير البريد الإلكتروني.</p>
+</blockquote>
+<p>لكن UI:</p>
+<pre dir="ltr"><code class="language-text">Account
+↓
+Profile
+↓
+Security
+↓
+Identity
+↓
+Personal Details
+↓
+Edit Contact Information
+↓
+Email
+↓
+Change
+</code></pre>
+<p>المهمة بسيطة.</p>
+<p>لكن الـ Interface أضافت:</p>
+<blockquote>
+<p><strong>Extraneous Load</strong></p>
+</blockquote>
+<hr />
+<h5 id="complex-task_1">Complex Task</h5>
+<blockquote>
+<p>إعداد نظام صلاحيات لشركة.</p>
+</blockquote>
+<p>لكن UI منظمة:</p>
+<pre dir="ltr"><code class="language-text">Choose Role
+↓
+Select Permissions
+↓
+Review
+↓
+Save
+</code></pre>
+<p>المهمة معقدة.</p>
+<p>لكن الـ Interface لا تزيد عليها تعقيدًا غير ضروري.</p>
+<hr />
+<h3 id="27-framework-سريع-جدا-لك-كمصمم">27. Framework سريع جدًا لك كمصمم</h3>
+<p>قبل تسليم Screen اسأل:</p>
+<h5 id="1-what-is-the-users-actual-task">1. What is the user's actual task?</h5>
+<p>إيه الـ Job الحقيقي؟</p>
+<h5 id="2-what-must-they-know-now">2. What must they know now?</h5>
+<p>إيه المعلومات الضرورية <strong>الآن</strong>؟</p>
+<h5 id="3-what-must-they-decide-now">3. What must they decide now?</h5>
+<p>إيه القرارات الضرورية الآن؟</p>
+<h5 id="4-what-can-wait">4. What can wait?</h5>
+<p>إيه اللي ممكن يظهر بعدين؟</p>
+<h5 id="5-what-makes-them-stop-and-interpret">5. What makes them stop and interpret?</h5>
+<p>فين هيقول:</p>
+<blockquote>
+<p>"يعني إيه؟"</p>
+</blockquote>
+<h5 id="6-what-can-i-remove">6. What can I remove?</h5>
+<p>إيه اللي مش ضروري؟</p>
+<h5 id="7-what-can-i-defer">7. What can I defer?</h5>
+<p>إيه اللي ممكن أأجله؟</p>
+<hr />
+<h3 id="28-mental-model-مهم-جدا">28. Mental Model مهم جدًا</h3>
+<p>احفظ المعادلة:</p>
+<blockquote>
+<p><strong>User Attention = Limited Budget</strong></p>
+</blockquote>
+<p>وكل حاجة على الشاشة بتسحب من الـ Budget:</p>
+<p><strong>Text</strong><br />
+<strong>Choices</strong><br />
+<strong>Icons</strong><br />
+<strong>Decisions</strong><br />
+<strong>Steps</strong><br />
+<strong>Uncertainty</strong><br />
+<strong>Memory</strong></p>
+<p>فالمصمم الشاطر مش بس بيسأل:</p>
+<blockquote>
+<p>"ماذا أضيف؟"</p>
+</blockquote>
+<p>لكن يسأل:</p>
+<h3 id="ماذا-أستطيع-أن-أزيل"><strong>"ماذا أستطيع أن أزيل؟"</strong></h3>
+<hr />
+<h3 id="29-أهم-فكرة-في-الفصل">29. أهم فكرة في الفصل</h3>
+<p>مش كل User Drop-off سببه:</p>
+<blockquote>
+<p>"المستخدم مش عارف يعمل."</p>
+</blockquote>
+<p>أحيانًا السبب:</p>
+<blockquote>
+<p><strong>"المستخدم عارف يعمل، لكنه مش عايز يبذل المجهود المطلوب."</strong></p>
+</blockquote>
+<p>ودي نقطة مهمة جدًا.</p>
+<p>يعني:</p>
+<pre dir="ltr"><code class="language-text">Blocked User
+↓
+Can't continue
+</code></pre>
+<p>دي واضحة.</p>
+<p>لكن:</p>
+<pre dir="ltr"><code class="language-text">Tired User
+↓
+Can continue
+↓
+Doesn't want to
+↓
+Leaves
+</code></pre>
+<p>دي أصعب في الاكتشاف.</p>
+<hr />
+<h3 id="30-الخلاصة">30. الخلاصة</h3>
+<p>الفصل ده في رأيي ممكن تلخصه في جملة:</p>
+<blockquote>
+<p><strong>Don't make the user pay cognitive tax for problems the interface created.</strong></p>
+</blockquote>
+<p>بالعربي:</p>
+<h3 id="ما-تخليش-المستخدم-يدفع-cognitive-tax-بسبب-مشاكل-أنت-اللي-ضفتها-في-الـ-ui"><strong>ما تخليش المستخدم يدفع Cognitive Tax بسبب مشاكل أنت اللي ضفتها في الـ UI.</strong></h3>
+<p>المهمة نفسها ممكن تكون:</p>
+<blockquote>
+<p>صعبة.</p>
+</blockquote>
+<p>وده طبيعي.</p>
+<p>لكن الـ Interface لازم تعمل العكس:</p>
+<blockquote>
+<p><strong>تشيل التعقيد غير الضروري بدل ما تزوده.</strong></p>
+</blockquote>
+<p>وأفضل سؤال تسأله لنفسك وأنت بتصمم:</p>
+<blockquote>
+<p><strong>"هل المستخدم بيصرف طاقته على إنجاز المهمة، ولا بيصرفها على فهم الـ Interface؟"</strong></p>
+</blockquote>
+<p>لو معظم الطاقة رايحة في فهم الـ Interface، فغالبًا عندك <strong>Cognitive Load زائد</strong>.</p>
+<h5 id="والـ-mental-model-النهائي-للفصل">والـ Mental Model النهائي للفصل:</h5>
+<p><strong>Intrinsic Complexity</strong><br />
+→ صعوبة المهمة نفسها، حاول تساعد فيها.</p>
+<p><strong>Extraneous Complexity</strong><br />
+→ صعوبة أضافها التصميم، <strong>اقطعها أو أخّرها.</strong></p>
+<p><strong>Progressive Disclosure</strong><br />
+→ <strong>"مش كل حاجة دلوقتي."</strong></p></section>
+<section id="people" class="prose"><h2>العلماء والتجارب ودراسات الحالة</h2><div class="table-wrap"><table><thead><tr><th>الاسم</th><th>السنة</th><th>التجربة / الإسهام</th></tr></thead><tbody><tr><td>George Miller</td><td class="yr">1956</td><td>«The Magical Number Seven»: حدود الذاكرة قصيرة المدى</td></tr><tr><td>Nelson Cowan</td><td class="yr">2001</td><td>الرقم الواقعي أقرب لـ 4 عناصر</td></tr><tr><td>John Sweller</td><td class="yr">1988</td><td>Cognitive Load Theory وتقسيم أنواع الحمل</td></tr><tr><td>Steve Krug</td><td class="yr">2000</td><td>كتاب Don&#x27;t Make Me Think</td></tr></tbody></table></div></section>
+<section id="case" class="prose"><h2>مثال / دراسة حالة</h2><p>TurboTax: الضرايب مهمة صعبة أصلاً (Intrinsic Load عالي). TurboTax نجح لأنه شال الشغل الزيادة: أسئلة بسيطة واحدة ورا التانية بدل استمارات حكومية مزحومة.</p></section>
+<section id="terms" class="prose"><h2>أهم المصطلحات</h2><div class="table-wrap"><table class="terms"><thead><tr><th>المصطلح</th><th>المعنى</th></tr></thead><tbody><tr><td lang="en" dir="ltr" class="term">Cognitive Load</td><td>الحمل المعرفي — مقدار الجهد العقلي المطلوب لفهم واستخدام الواجهة</td></tr><tr><td lang="en" dir="ltr" class="term">Working Memory</td><td>الذاكرة العاملة — المساحة العقلية المحدودة التي يحتفظ فيها المستخدم بالمعلومات مؤقتًا</td></tr><tr><td lang="en" dir="ltr" class="term">Cognitive Capacity</td><td>القدرة المعرفية — مقدار المعالجة الذهنية المتاحة للمستخدم</td></tr><tr><td lang="en" dir="ltr" class="term">Chunk</td><td>وحدة/كتلة معلومات — مجموعة معلومات يعالجها العقل كوحدة واحدة</td></tr><tr><td lang="en" dir="ltr" class="term">Intrinsic Load</td><td>الحمل الجوهري — الجهد الناتج عن صعوبة المهمة نفسها</td></tr><tr><td lang="en" dir="ltr" class="term">Germane Load</td><td>الحمل البنّاء — جهد يساعد المستخدم على التعلم وبناء الفهم</td></tr><tr><td lang="en" dir="ltr" class="term">Extraneous Load</td><td>الحمل الزائد/الدخيل — جهد تسببه الواجهة بدون فائدة حقيقية للمهمة</td></tr><tr><td lang="en" dir="ltr" class="term">Cognitive Tax</td><td>الضريبة المعرفية — الجهد الإضافي الذي تفرضه الواجهة على المستخدم</td></tr><tr><td lang="en" dir="ltr" class="term">Uncertainty</td><td>عدم اليقين — عدم معرفة المستخدم ما الذي يعنيه شيء أو ماذا سيحدث</td></tr><tr><td lang="en" dir="ltr" class="term">Interpretation</td><td>التفسير — الجهد المطلوب لفهم معنى شيء في الواجهة</td></tr><tr><td lang="en" dir="ltr" class="term">Hierarchy</td><td>التسلسل الهرمي — تنظيم المعلومات حسب الأهمية</td></tr><tr><td lang="en" dir="ltr" class="term">Clarity</td><td>الوضوح — مدى سهولة فهم المحتوى أو الخطوة</td></tr><tr><td lang="en" dir="ltr" class="term">Jargon</td><td>المصطلحات المتخصصة — كلمات داخلية/تقنية قد لا يفهمها المستخدم</td></tr><tr><td lang="en" dir="ltr" class="term">Decision</td><td>قرار — اختيار يحتاجه المستخدم للمتابعة</td></tr><tr><td lang="en" dir="ltr" class="term">Dependency</td><td>اعتماد/ترابط — شيء يعتمد على معلومة أو خطوة أخرى</td></tr><tr><td lang="en" dir="ltr" class="term">Progressive Disclosure</td><td>الإفصاح التدريجي — إظهار المعلومات عند الحاجة بدل عرض كل شيء مرة واحدة</td></tr></tbody></table></div><p class="muted">كل المصطلحات في <a href="../glossary.html">القاموس</a>.</p></section>
+<section id="summary" class="summary prose"><h2>ملخص سريع للمراجعة</h2><ul><li>العقل عنده Capacity محدودة: الـ Working Memory بتشيل عدد قليل جداً من العناصر في نفس الوقت.</li><li>المهمة نفسها بتستهلك جزء من الميزانية، فأي حاجة زيادة من عندك بتاكل من الباقي.</li><li>Intrinsic Load: صعوبة المهمة نفسها. Extraneous Load: صعوبة بييجي من التصميم. Germane Load: مجهود التعلم المفيد.</li><li>شغلك إنك تقلل الـ Extraneous Load، ماتزوّدش صعوبة من عندك.</li><li>الحمل مش بس في الاختيارات: الـ Jargon، الأخطاء، التنقل، والتذكّر كلهم حمل.</li></ul></section>
+<section id="apply" class="apply"><h2>طبّقها في شغلك</h2><ul class="checks"><li><label><input type="checkbox" data-key="15-0"><span>اعمل Load Audit: عدّ القرارات والحقول والمصطلحات في كل شاشة.</span></label></li><li><label><input type="checkbox" data-key="15-1"><span>شيل، بسّط، رتّب، استخدم Defaults، و Progressive Disclosure.</span></label></li></ul></section>
+<section id="takeaway" class="takeaway"><h2>الخلاصة</h2><p><mark>اسأل: المستخدم بيفكر في إيه هنا كان المنتج المفروض يتعامل معاه بداله؟</mark></p></section>
+<div class="done-row"><button type="button" class="done-btn" data-ch="15" aria-pressed="false">خلّصت مذاكرة الفصل ده</button></div>
+</article>
+<nav class="pager" aria-label="التنقل بين الفصول"><a class="prev" href="14-intuitive-design-is-a-lie.html"><span>اللي فات</span>التصميم «البديهي» كذبة</a><a class="next" href="16-stop-breaking-the-pattern.html"><span>اللي جاي</span>بطّل تكسر النمط</a></nav>
+</main>
+<nav class="onpage" aria-label="في الصفحة دي"><p>في الصفحة دي</p><ol><li class="l2"><a href="#idea" dir="auto">الفكرة في جملة</a></li><li class="l2"><a href="#full" dir="auto">الشرح الكامل</a></li><li class="l3"><a href="#1-الفكرة-الأساسية" dir="auto">1. الفكرة الأساسية</a></li><li class="l3"><a href="#cognitive-load" dir="auto">Cognitive Load</a></li><li class="l3"><a href="#2-العقل-عنده-capacity-محدودة" dir="auto">2. العقل عنده Capacity محدودة</a></li><li class="l3"><a href="#3-والأهم-المهمة-نفسها-تستهلك-جزءا-من-الـ-budget" dir="auto">3. والأهم: المهمة نفسها تستهلك جزءًا من الـ Budget</a></li><li class="l3"><a href="#4-sweller-وتقسيم-cognitive-load" dir="auto">4. Sweller وتقسيم Cognitive Load</a></li><li class="l3"><a href="#5-أهم-تمييز-في-الفصل" dir="auto">5. أهم تمييز في الفصل</a></li><li class="l3"><a href="#ما-تزودش-عليها-صعوبة-من-عندك" dir="auto">ما تزودش عليها صعوبة من عندك.</a></li><li class="l3"><a href="#6-مثال-tax-turbotax" dir="auto">6. مثال Tax / TurboTax</a></li><li class="l3"><a href="#7-وهنا-نفهم-قيمة-one-question-at-a-time" dir="auto">7. وهنا نفهم قيمة &quot;One Question at a Time&quot;</a></li><li class="l3"><a href="#8-ui-ممكن-تكون-exhausting-حتى-لو-فيها-3-buttons-فقط" dir="auto">8. UI ممكن تكون Exhausting حتى لو فيها 3 Buttons فقط</a></li><li class="l3"><a href="#عدد-العناصر-cognitive-load-بالكامل" dir="auto">عدد العناصر ≠ Cognitive Load بالكامل.</a></li><li class="l3"><a href="#9-كل-علامة-استفهام-بتكلف-المستخدم" dir="auto">9. كل &quot;علامة استفهام&quot; بتكلف المستخدم</a></li><li class="l3"><a href="#10-مثال-بسيط-جدا" dir="auto">10. مثال بسيط جدًا</a></li><li class="l3"><a href="#11-المشكلة-إن-الـ-domain-معقد" dir="auto">11. &quot;المشكلة إن الـ Domain معقد&quot;</a></li><li class="l3"><a href="#complexity-of-the-domain-permission-to-create-a-complex-ui" dir="auto">Complexity of the domain ≠ Permission to create a complex UI.</a></li><li class="l3"><a href="#12-مثال-من-شغلك-في-saas" dir="auto">12. مثال من شغلك في SaaS</a></li><li class="l3"><a href="#13-progressive-disclosure" dir="auto">13. Progressive Disclosure</a></li><li class="l3"><a href="#14-what-does-the-user-need-right-now" dir="auto">14. &quot;What does the user need right now?&quot;</a></li><li class="l3"><a href="#إيه-اللي-يحتاجه-الآن" dir="auto">&quot;إيه اللي يحتاجه الآن؟&quot;</a></li><li class="l3"><a href="#15-the-cost-of-showing-something-too-early" dir="auto">15. The Cost of Showing Something Too Early</a></li><li class="l3"><a href="#16-if-you-spend-all-the-attention-up-front" dir="auto">16. &quot;If you spend all the attention up front...&quot;</a></li><li class="l3"><a href="#17-وده-فرق-مهم-جدا" dir="auto">17. وده فرق مهم جدًا</a></li><li class="l3"><a href="#18-cognitive-load-audit" dir="auto">18. Cognitive Load Audit</a></li><li class="l3"><a href="#19-ثم-اسأل-السؤال-القاتل" dir="auto">19. ثم اسأل السؤال القاتل</a></li><li class="l3"><a href="#20-مش-لازم-كل-حاجة-تتشال" dir="auto">20. مش لازم كل حاجة تتشال</a></li><li class="l3"><a href="#21-chapter-15-وعلاقته-بـ-chapter-14" dir="auto">21. Chapter 15 وعلاقته بـ Chapter 14</a></li><li class="l3"><a href="#22-علاقته-بـ-chapter-13" dir="auto">22. علاقته بـ Chapter 13</a></li><li class="l3"><a href="#23-علاقته-بـ-chapter-12" dir="auto">23. علاقته بـ Chapter 12</a></li><li class="l3"><a href="#24-علاقته-بـ-chapter-11" dir="auto">24. علاقته بـ Chapter 11</a></li><li class="l3"><a href="#25-أهم-فرق-complexity-vs-cognitive-load" dir="auto">25. أهم فرق: Complexity vs Cognitive Load</a></li><li class="l3"><a href="#26-مثال-ممتاز" dir="auto">26. مثال ممتاز</a></li><li class="l3"><a href="#27-framework-سريع-جدا-لك-كمصمم" dir="auto">27. Framework سريع جدًا لك كمصمم</a></li><li class="l3"><a href="#28-mental-model-مهم-جدا" dir="auto">28. Mental Model مهم جدًا</a></li><li class="l3"><a href="#ماذا-أستطيع-أن-أزيل" dir="auto">&quot;ماذا أستطيع أن أزيل؟&quot;</a></li><li class="l3"><a href="#29-أهم-فكرة-في-الفصل" dir="auto">29. أهم فكرة في الفصل</a></li><li class="l3"><a href="#30-الخلاصة" dir="auto">30. الخلاصة</a></li><li class="l3"><a href="#ما-تخليش-المستخدم-يدفع-cognitive-tax-بسبب-مشاكل-أنت-اللي-ضفتها-في-الـ-ui" dir="auto">ما تخليش المستخدم يدفع Cognitive Tax بسبب مشاكل أنت اللي ضفتها في الـ UI.</a></li><li class="l2"><a href="#people" dir="auto">العلماء والتجارب</a></li><li class="l2"><a href="#case" dir="auto">مثال / دراسة حالة</a></li><li class="l2"><a href="#terms" dir="auto">أهم المصطلحات</a></li><li class="l2"><a href="#summary" dir="auto">ملخص سريع للمراجعة</a></li><li class="l2"><a href="#apply" dir="auto">طبّقها في شغلك</a></li></ol></nav>
+</div>
+<footer class="foot">
+  <p>الأفكار الأصلية والصور ملك <a href="https://productdesignpsychology.com/">Wouter de Bres</a> وكتاب Product Design Psychology، والصور معروضة من موقع الكتاب نفسه. الشرح هنا ملاحظات مذاكرة بالعربي لغرض تعليمي وغير تجاري، ومش ترجمة للكتاب ولا تابع له رسميًا. لو الشرح عجبك، اقرا الكتاب الأصلي وادعم الكاتب.</p>
+  <p>اتعمل بواسطة <a href="https://github.com/OSA98">Osama Abdelnaser</a>، Product Designer. الكود والملفات على <a href="https://github.com/OSA98/product-design-psychology-arabic">GitHub</a>.</p>
+</footer>
+<script src="../assets/app.js"></script>
+</body>
+</html>

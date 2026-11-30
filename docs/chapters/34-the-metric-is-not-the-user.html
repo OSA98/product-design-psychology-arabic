@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الفصل 34: الرقم مش هو المستخدم | Product Design Psychology بالعربي</title>
+<meta name="description" content="قانون Goodhart وقانون Campbell بيوضحوا إزاي الأرقام بتبعد عن الواقع. لما الفريق يطارد الرقم بقوة، الإشارة بتبطّل تمثّل المستخدم وتبدأ تكافئ أي حاجة بتحرّك الـ Dashboard.">
+<meta property="og:title" content="الفصل 34: الرقم مش هو المستخدم | Product Design Psychology بالعربي">
+<meta property="og:description" content="قانون Goodhart وقانون Campbell بيوضحوا إزاي الأرقام بتبعد عن الواقع. لما الفريق يطارد الرقم بقوة، الإشارة بتبطّل تمثّل المستخدم وتبدأ تكافئ أي حاجة بتحرّك الـ Dashboard.">
+<meta property="og:image" content="https://productdesignpsychology.com/assets/images/cover-art.png">
+<meta name="theme-color" content="#2741E6">
+<script>try{var t=localStorage.getItem('pdp-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600;700&family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body class="chapter-page">
+<a class="skip" href="#content">انتقل للمحتوى</a>
+<header class="top">
+  <a class="brand" href="../index.html"><span class="brand-ar">علم نفس تصميم المنتجات</span><span class="brand-en">Product Design Psychology بالعربي</span></a>
+  <nav class="nav" aria-label="الأقسام">
+    <a href="../index.html#toc">الفهرس</a>
+    <a href="../glossary.html">القاموس</a>
+    <a href="../people.html">العلماء والتجارب</a>
+    <a href="../cheatsheet.html">ملخص الملخص</a>
+    <a href="https://github.com/OSA98/product-design-psychology-arabic">GitHub</a>
+  </nav>
+  <button class="theme" type="button" aria-label="تغيير الوضع الفاتح والغامق" title="فاتح / غامق"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z" fill="currentColor"/></svg></button>
+</header>
+<div class="progress" aria-hidden="true"><span></span></div>
+<button class="side-toggle" type="button" aria-controls="side" aria-expanded="false">الفصول</button>
+<div class="layout">
+<aside class="side" id="side" aria-label="الفصول"><div class="side-inner">
+<p class="side-part">المقدمة</p><ol class="side-list">
+<li data-ch="0"><a href="../chapters/00-introduction.html"><span class="num">0</span><span>المقدمة: التصميم = علم نفس</span></a></li>
+</ol>
+<p class="side-part">الجزء الأول: عقل المصمم</p><ol class="side-list">
+<li data-ch="1"><a href="../chapters/01-nobody-thinks-like-you.html"><span class="num">1</span><span>محدش بيفكر زيك</span></a></li>
+<li data-ch="2"><a href="../chapters/02-you-ruin-your-own-designs.html"><span class="num">2</span><span>إنت اللي بتبوّظ تصميماتك</span></a></li>
+<li data-ch="3"><a href="../chapters/03-design-for-your-ego.html"><span class="num">3</span><span>بتصمم عشان الـ Ego بتاعك</span></a></li>
+<li data-ch="4"><a href="../chapters/04-your-mind-lies-to-you.html"><span class="num">4</span><span>عقلك بيكدب عليك</span></a></li>
+<li data-ch="5"><a href="../chapters/05-taste-isnt-talent.html"><span class="num">5</span><span>الذوق مش موهبة</span></a></li>
+<li data-ch="6"><a href="../chapters/06-creativity-isnt-magic.html"><span class="num">6</span><span>الإبداع مش سحر</span></a></li>
+<li data-ch="7"><a href="../chapters/07-deadlines-make-you-dumb.html"><span class="num">7</span><span>الـ Deadlines بتخليك أغبى</span></a></li>
+<li data-ch="8"><a href="../chapters/08-love-at-first-sketch.html"><span class="num">8</span><span>حب من أول Sketch</span></a></li>
+<li data-ch="9"><a href="../chapters/09-your-knowledge-is-the-problem.html"><span class="num">9</span><span>معرفتك هي المشكلة</span></a></li>
+<li data-ch="10"><a href="../chapters/10-you-are-not-listening.html"><span class="num">10</span><span>إنت مش بتسمع</span></a></li>
+</ol>
+<p class="side-part">الجزء التاني: الواجهة وعقل المستخدم</p><ol class="side-list">
+<li data-ch="11"><a href="../chapters/11-pass-the-vibe-check-first.html"><span class="num">11</span><span>عدّي اختبار الانطباع الأول</span></a></li>
+<li data-ch="12"><a href="../chapters/12-your-design-is-rigged.html"><span class="num">12</span><span>تصميمك متحيّز مسبقاً</span></a></li>
+<li data-ch="13"><a href="../chapters/13-stop-hiding-whats-clickable.html"><span class="num">13</span><span>بطّل تخبّي اللي بيتضغط عليه</span></a></li>
+<li data-ch="14"><a href="../chapters/14-intuitive-design-is-a-lie.html"><span class="num">14</span><span>التصميم «البديهي» كذبة</span></a></li>
+<li data-ch="15"><a href="../chapters/15-your-ui-is-exhausting.html"><span class="num">15</span><span>الـ UI بتاعك مُرهِق</span></a></li>
+<li data-ch="16"><a href="../chapters/16-stop-breaking-the-pattern.html"><span class="num">16</span><span>بطّل تكسر النمط</span></a></li>
+<li data-ch="17"><a href="../chapters/17-nobody-remembers-your-ui.html"><span class="num">17</span><span>محدش بيفتكر الـ UI بتاعك</span></a></li>
+<li data-ch="18"><a href="../chapters/18-design-the-last-moment-first.html"><span class="num">18</span><span>صمّم آخر لحظة الأول</span></a></li>
+<li data-ch="19"><a href="../chapters/19-fake-progress-is-real-motivation.html"><span class="num">19</span><span>التقدّم الوهمي بيخلق دافع حقيقي</span></a></li>
+<li data-ch="20"><a href="../chapters/20-layout-speaks-before-you-do.html"><span class="num">20</span><span>الـ Layout بيتكلم قبلك</span></a></li>
+</ol>
+<p class="side-part">الجزء التالت: عقل المستخدم</p><ol class="side-list">
+<li data-ch="21"><a href="../chapters/21-users-dont-think-in-tasks.html"><span class="num">21</span><span>المستخدم مش بيفكر في مهام</span></a></li>
+<li data-ch="22"><a href="../chapters/22-users-want-now-not-later.html"><span class="num">22</span><span>المستخدم عايز دلوقتي، مش بعدين</span></a></li>
+<li data-ch="23"><a href="../chapters/23-your-users-are-lying-to-you.html"><span class="num">23</span><span>المستخدمين بيكدبوا عليك</span></a></li>
+<li data-ch="24"><a href="../chapters/24-users-react-then-rationalize.html"><span class="num">24</span><span>المستخدم بيتفاعل الأول، وبعدين يبرر</span></a></li>
+<li data-ch="25"><a href="../chapters/25-users-will-hate-your-new-design.html"><span class="num">25</span><span>المستخدمين هيكرهوا التصميم الجديد بتاعك</span></a></li>
+<li data-ch="26"><a href="../chapters/26-your-design-doesnt-translate.html"><span class="num">26</span><span>التصميم بتاعك مش بيتترجم</span></a></li>
+<li data-ch="27"><a href="../chapters/27-old-habits-beat-better-products.html"><span class="num">27</span><span>العادات القديمة بتكسب المنتجات الأحسن</span></a></li>
+<li data-ch="28"><a href="../chapters/28-more-options-make-users-quit.html"><span class="num">28</span><span>اختيارات أكتر = مستخدمين بيسيبوا</span></a></li>
+<li data-ch="29"><a href="../chapters/29-users-will-ignore-you.html"><span class="num">29</span><span>المستخدمين هيتجاهلوك</span></a></li>
+<li data-ch="30"><a href="../chapters/30-your-design-made-them-quit.html"><span class="num">30</span><span>التصميم بتاعك خلّاهم يستسلموا</span></a></li>
+</ol>
+<p class="side-part">الجزء الرابع: عقل المؤسسة</p><ol class="side-list">
+<li data-ch="31"><a href="../chapters/31-you-ship-what-your-boss-likes.html"><span class="num">31</span><span>بتطلّع اللي مديرك بيحبه</span></a></li>
+<li data-ch="32"><a href="../chapters/32-good-design-dies-in-meetings.html"><span class="num">32</span><span>التصميم الكويس بيموت في الاجتماعات</span></a></li>
+<li data-ch="33"><a href="../chapters/33-a-redesign-wont-save-you.html"><span class="num">33</span><span>الـ Redesign مش هينقذك</span></a></li>
+<li data-ch="34"><a href="../chapters/34-the-metric-is-not-the-user.html" aria-current="page"><span class="num">34</span><span>الرقم مش هو المستخدم</span></a></li>
+<li data-ch="35"><a href="../chapters/35-the-roadmap-ate-the-user.html"><span class="num">35</span><span>الـ Roadmap أكل المستخدم</span></a></li>
+<li data-ch="36"><a href="../chapters/36-better-ship-it-than-admit-it.html"><span class="num">36</span><span>نطلّعه أحسن ما نعترف</span></a></li>
+<li data-ch="37"><a href="../chapters/37-you-design-the-same-mistakes.html"><span class="num">37</span><span>بتصمم نفس الأخطاء</span></a></li>
+<li data-ch="38"><a href="../chapters/38-you-solved-the-wrong-problem.html"><span class="num">38</span><span>حليت المشكلة الغلط</span></a></li>
+<li data-ch="39"><a href="../chapters/39-research-as-alibi.html"><span class="num">39</span><span>البحث كحجة غياب</span></a></li>
+<li data-ch="40"><a href="../chapters/40-now-you-know-too-much.html"><span class="num">40</span><span>دلوقتي إنت بقيت تعرف كتير</span></a></li>
+</ol>
+</div></aside>
+<main id="content" class="page">
+<article class="chapter">
+<header class="ch-head">
+  <p class="ch-part"><a href="../index.html#part-4">الجزء الرابع: عقل المؤسسة</a></p>
+  <p class="ch-num">الفصل 34</p>
+  <h1>الرقم مش هو المستخدم</h1>
+  <p class="ch-en" lang="en" dir="ltr">The Metric Is Not the User</p>
+  <figure class="plate"><img src="https://productdesignpsychology.com/assets/images/chapter-34.png" alt="رسمة الفصل من كتاب Product Design Psychology" loading="eager" onerror="this.closest('figure').remove()"><figcaption>الرسمة من <a href="https://productdesignpsychology.com/34-the-metric-is-not-the-user/">صفحة الفصل في الكتاب</a></figcaption></figure>
+</header>
+<section id="idea" class="idea"><h2>الفكرة في جملة</h2><p><mark>قانون Goodhart وقانون Campbell بيوضحوا إزاي الأرقام بتبعد عن الواقع. لما الفريق يطارد الرقم بقوة، الإشارة بتبطّل تمثّل المستخدم وتبدأ تكافئ أي حاجة بتحرّك الـ Dashboard.</mark></p></section>
+<section id="full" class="full prose"><h2>الشرح الكامل</h2><p>العنوان الفرعي: ليه إنك تجري ورا الرقم بيخلّيك ماتشوفش المستخدم.</p>
+<h3 id="الفصل-كله-في-جملة-واحدة">الفصل كله في جملة واحدة</h3>
+<blockquote>
+<p>الرقم بيبدأ كمؤشر بيوريك حال المستخدم، لكن لما الفريق يجري وراه بزيادة، الرقم بيبقى هو الهدف، والمستخدم بيختفي من الصورة.</p>
+</blockquote>
+<hr />
+<h3 id="الفكرة-الأساسية-tldr">الفكرة الأساسية (TL;DR)</h3>
+<p>فيه قانونين اسمهم Goodhart’s Law و Campbell’s Law بيوضحوا إزاي الأرقام (Metrics) بتبعد عن الواقع (Reality). لما الفرق تطارد الرقم بقوة كفاية، الإشارة (Signal) بتبطّل تمثّل المستخدم، وتبدأ تكافئ أي حاجة بتحرّك الـ Dashboard.</p>
+<blockquote>
+<p>💡 معنى Dashboard: لوحة فيها الأرقام والرسومات البيانية اللي الفريق بيتابع بيها أداء المنتج، زي عداد العربية بالظبط: سرعة، بنزين، حرارة.</p>
+</blockquote>
+<hr />
+<h3 id="أولا-الفكرة-الأهم-في-الفصل-الترمومتر">أولاً: الفكرة الأهم في الفصل: الترمومتر 🌡️</h3>
+<p>قبل أي حاجة، خلينا نفهم الفكرة دي، لأن الفصل كله مبني عليها.</p>
+<p>لما حد عيان، بنحط له ترمومتر عشان نعرف حرارته. الترمومتر مش هو الصحة، هو مؤشر على الصحة.</p>
+<p>تخيل إن الدكتور قال للممرضة: "لازم حرارة المريض تبقى 37 وإلا هتتجازي."</p>
+<p>الممرضة ممكن تعمل حاجتين:</p>
+<ol>
+<li>✅ تعالج المريض فعلاً، فالحرارة تنزل.</li>
+<li>❌ تحط الترمومتر في كوباية ميه ساقعة قبل ما تقرا الرقم 😅</li>
+</ol>
+<p>في الحالة التانية، الرقم بقى 37 بالظبط، والدكتور مبسوط، والـ Dashboard أخضر. بس المريض لسه سخن وتعبان.</p>
+<p>ده الفصل كله:</p>
+<ul>
+<li>الترمومتر = الـ Metric (الرقم)</li>
+<li>صحة المريض = تجربة المستخدم الحقيقية</li>
+<li>الممرضة = الفريق</li>
+</ul>
+<blockquote>
+<p>💡 إضافة من خارج الكتاب: الرقم اللي بنقيس بيه حاجة مش بنقدر نقيسها مباشرة اسمه Proxy Metric (مؤشر بديل). زي ما الحرارة مؤشر على الصحة، عدد المستخدمين النشطين مؤشر على إن المنتج مفيد. بس المؤشر مش هو الحاجة نفسها.</p>
+</blockquote>
+<hr />
+<h3 id="ثانيا-أمثلة-من-الحياة-العادية">ثانياً: أمثلة من الحياة العادية</h3>
+<h4 id="مثال-1-الثانوية-العامة">مثال 1: الثانوية العامة 📚</h4>
+<p>الهدف الحقيقي من المدرسة: إن الطالب يتعلم ويفهم.
+الرقم اللي بنقيس بيه: الدرجات.</p>
+<p>لما الدرجات بقت هي كل حاجة، حصل إيه؟ الطلبة بقوا يحفظوا عشان الامتحان، مش يفهموا. الدرجات بقت عالية جداً، بس كتير منهم نسوا كل حاجة بعد الامتحان بأسبوع.</p>
+<p>الرقم اتحسّن. الهدف ماتحققش.</p>
+<h4 id="مثال-2-مندوب-التوصيل">مثال 2: مندوب التوصيل 🛵</h4>
+<p>شركة توصيل قالت للمندوبين: "لازم توصّل الأوردر في أقل من 30 دقيقة."</p>
+<p>بعض المندوبين بقوا يدوسوا "تم التوصيل" في الأبلكيشن قبل ما يوصلوا، عشان الوقت يتحسب أقل. الرقم بقى ممتاز، والعميل لسه مستني الأكل.</p>
+<h4 id="مثال-3-خدمة-العملاء">مثال 3: خدمة العملاء ☎️</h4>
+<p>شركة قاست موظفين خدمة العملاء بـ عدد المكالمات اللي بيخلّصوها في اليوم.</p>
+<p>النتيجة؟ الموظفين بقوا يقفلوا المكالمة بسرعة من غير ما يحلّوا المشكلة، والعميل يتصل تاني. عدد المكالمات زاد (وده شكله إنجاز!)، والمشاكل ماتحلتش.</p>
+<h4 id="مثال-4-حكاية-مصنع-المسامير">مثال 4: حكاية مصنع المسامير 🔩</h4>
+<blockquote>
+<p>💡 إضافة من خارج الكتاب (حكاية مشهورة): بيقولوا إن مصنع مسامير اتقاله: "إنتاجكم هيتقاس بعدد المسامير". فبقوا يعملوا ملايين المسامير الصغيرة جداً اللي مالهاش أي فايدة. فغيّروا القاعدة: "هيتقاس بالوزن". فبقوا يعملوا كام مسمار ضخم جداً تقيل محدش يقدر يستخدمه! 😄 في الحالتين الرقم كسب، والناس اللي محتاجة مسامير خسرت.</p>
+</blockquote>
+<p>ده بالظبط اللي بيحصل في المنتجات الرقمية.</p>
+<hr />
+<h3 id="ثالثا-المشكلة-الرقم-بيبقى-هو-الشغل">ثالثاً: المشكلة: الرقم بيبقى هو الشغل</h3>
+<h4 id="القصة-المعتادة">القصة المعتادة</h4>
+<p>في لحظة معينة، الفريق بتاعك قرر إن رقم معين هيقوله المنتج شغال ولا لأ. ممكن يكون:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>الرقم (Metric)</th>
+<th>معناه</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Daily Active Users (DAU)</td>
+<td>عدد المستخدمين النشطين كل يوم</td>
+</tr>
+<tr>
+<td>Retention</td>
+<td>نسبة المستخدمين اللي بيرجعوا للمنتج بعد فترة</td>
+</tr>
+<tr>
+<td>NPS (Net Promoter Score)</td>
+<td>قد إيه المستخدمين ممكن يرشحوا المنتج لغيرهم</td>
+</tr>
+<tr>
+<td>Session Length</td>
+<td>المستخدم بيقعد قد إيه في المنتج في المرة الواحدة</td>
+</tr>
+<tr>
+<td>Engagement Score</td>
+<td>مقياس لقد إيه المستخدمين بيتفاعلوا (لايكات، كومنتات، ضغطات...)</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>💡 NPS بالتفصيل: هو السؤال اللي بيظهرلك أحياناً: “من 0 لـ 10، قد إيه ممكن ترشحنا لصاحبك؟”</p>
+</blockquote>
+<h4 id="إزاي-بيحصل">إزاي بيحصل؟</h4>
+<ol>
+<li>الاختيار كان منطقي. الرقم كان باين قريب كفاية من حاجة الفريق فعلاً مهتم بيها.</li>
+<li>وبعدين بقى هو الهدف (Target).</li>
+<li>الناس بدأت تشتغل عشانه.</li>
+</ol>
+<p>والكاتب بيقول حاجة مهمة:</p>
+<blockquote>
+<p>شفت ده بيحصل في اجتماعات هادية ومنطقية، وده جزء من المشكلة.</p>
+</blockquote>
+<p>يعني ماكانش فيه حد شرير بيخطط يأذي المستخدمين. ده حصل بهدوء.</p>
+<blockquote>
+<p>وفي وسط العملية دي، من غير ما حد يعلن، الرقم بطّل يكون إشارة، وبدأ يسوق الشغل.
+(The number stopped being a signal and started driving the work.)</p>
+</blockquote>
+<h4 id="مفيش-لحظة-فشل-واضحة">مفيش لحظة فشل واضحة</h4>
+<p>مفيش نقطة فشل واحدة تقدر تحط عليها دايرة بعدين. ده بيحصل في:</p>
+<ul>
+<li>Sprint Reviews (مراجعات الشغل كل أسبوعين تقريباً)</li>
+<li>Roadmap Calls (اجتماعات خطة المنتج المستقبلية)</li>
+<li>A/B Test Readouts (اجتماعات قراءة نتايج اختبارات المقارنة)</li>
+</ul>
+<p>محدش بيقول "أنا عايز أبطّل أهتم بالمستخدمين". لكن:</p>
+<ul>
+<li>المقياس بيبقى هو "الحاجة" نفسها (The measure slowly becomes the thing).</li>
+<li>والناس اللي ورا الرقم بيبدأوا يختفوا من النقاش.</li>
+</ul>
+<blockquote>
+<p>الـ Dashboard شكله صحي. المنتج ممكن مايكونش كده.
+(The dashboard looks healthy. The product may not be.)</p>
+<p>💡 معنى A/B Test: تعرض نسختين من حاجة (A و B) على مجموعتين مختلفتين من المستخدمين، وتشوف أنهي نسخة بتجيب رقم أحسن.</p>
+</blockquote>
+<hr />
+<h3 id="رابعا-العلم-ورا-الكلام-ده">رابعاً: العلم ورا الكلام ده</h3>
+<h4 id="1-goodharts-law-قانون-جودهارت">1. Goodhart’s Law (قانون جودهارت) 📏</h4>
+<p>الاقتصاد عنده اسم واضح للظاهرة دي:</p>
+<blockquote>
+<p>لما المقياس يبقى هدف، بيبطّل يكون مقياس كويس.
+(When a measure becomes a target, it stops being a good measure.)</p>
+</blockquote>
+<ul>
+<li>الاقتصادي Charles Goodhart حدد الفكرة دي سنة 1975 وهو بيدرس السياسة النقدية (Monetary Policy) (إزاي البنوك المركزية بتتحكم في الفلوس والفايدة).</li>
+<li>أول ما المقياس يتستخدم عشان يوجّه القرارات، الناس بتبدأ تشتغل على المقياس نفسه.</li>
+<li>وبتبطّل تشتغل على الحاجة اللي كان بيشاور عليها.</li>
+<li>العلاقة بتسيّب، وبعدين بتتقطع (The link loosens, then breaks).</li>
+</ul>
+<p>ارجع للترمومتر: في الأول، الترمومتر والحرارة مربوطين ببعض. لما الممرضة بدأت "تشتغل على الترمومتر"، الربط اتقطع.</p>
+<blockquote>
+<p>💡 إضافة من خارج الكتاب (معلومة دقيقة): الجملة المشهورة “When a measure becomes a target...” مش هي كلام Goodhart بالحرف. دي صياغة مبسطة لفكرته كتبتها عالمة الأنثروبولوجيا Marilyn Strathern بعدين، وهي اللي انتشرت. الفكرة نفسها بتاعته هو.</p>
+</blockquote>
+<h4 id="2-campbells-law-قانون-كامبل">2. Campbell’s Law (قانون كامبل) ⚖️</h4>
+<p>عالم الاجتماع Donald Campbell قالها بشكل أحدّ:</p>
+<blockquote>
+<p>يعني: "كل ما أي مؤشر رقمي بيتستخدم أكتر في اتخاذ القرارات، كل ما بيتعرض أكتر لضغوط إنه يتفسد."</p>
+</blockquote>
+<p>نفك الكلمات:</p>
+<ul>
+<li>Quantitative Indicator = مؤشر رقمي (حاجة بتتقاس بأرقام)</li>
+<li>Decision-making = اتخاذ القرارات</li>
+<li>Corruption Pressures = ضغوط إنه يتفسد أو يتلاعب بيه</li>
+</ul>
+<p>Campbell كان بيكتب عن البرامج الحكومية وسياسات التعليم. والكاتب بيقول بسخرية:</p>
+<blockquote>
+<p>وبرضه بيوصف مراجعات ربع سنوية (Quarterly Reviews) كتير. 😄</p>
+</blockquote>
+<p>مثال الثانوية العامة اللي في الأول ده Campbell’s Law بالظبط: الدرجات بقت أهم مؤشر في القرارات (دخول الكليات)، فبقت أكتر حاجة بتتعرض لضغط (دروس خصوصية للامتحان، حفظ من غير فهم، غش أحياناً).</p>
+<h4 id="3-cobra-effect-تأثير-الكوبرا">3. Cobra Effect (تأثير الكوبرا) 🐍</h4>
+<p>الكاتب بيقول إن النمط ده أقدم من البرمجيات.</p>
+<p>القصة:</p>
+<ol>
+<li>أيام الاحتلال البريطاني للهند، السلطات كان عندها مشكلة: ثعابين كوبرا كتير.</li>
+<li>الحل: مكافأة (Bounty) لكل واحد يجيب كوبرا ميتة.</li>
+<li>الناس الشاطرين (Entrepreneurs) بدأوا يربّوا كوبرا عشان يقتلوها وياخدوا المكافأة! 😅</li>
+<li>الحكومة اكتشفت ده، ولغت البرنامج.</li>
+<li>المربيين بقى عندهم كوبرا مالهاش قيمة، فـ سابوها في الشارع.</li>
+<li>النتيجة: عدد الكوبرا بقى أكتر من الأول!</li>
+</ol>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>الرقم (Metric)</th>
+<th>الهدف (Goal)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>عدد الكوبرا الميتة اللي بتتسلم</td>
+<td>تقليل الكوبرا في البلد</td>
+</tr>
+<tr>
+<td>✅ اتحقق بشكل مثالي</td>
+<td>❌ بقى أوحش</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>الرقم اتظبط بشكل مثالي. الهدف بقى أوحش.
+(The metric had been optimized perfectly. The goal got worse.)</p>
+<p>💡 إضافة من خارج الكتاب: مصطلح Cobra Effect بقى بيتستخدم لأي حل بيعمل عكس الهدف منه. وللأمانة، فيه مؤرخين بيشككوا في تفاصيل قصة الكوبرا نفسها، بس فيه قصة موثّقة أكتر شبهها بالظبط: في هانوي (فيتنام) أيام الاحتلال الفرنسي سنة 1902، الحكومة دفعت مكافأة على كل ديل فار. الناس بقت تقطع ديل الفار وتسيبه عايش عشان يخلّف فيران تانية، وفيه اللي عمل مزارع فيران!</p>
+</blockquote>
+<h4 id="الأخطر-مش-محتاج-غش">الأخطر: مش محتاج غش 😐</h4>
+<blockquote>
+<p>الانحراف ده مش محتاج غش. ده بيشتغل بالشغل العادي.
+(This drift does not need cheating. It runs on normal work.)</p>
+</blockquote>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>مين</th>
+<th>بيعمل إيه</th>
+<th>ليه</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>المصممين</td>
+<td>بيزقّوا الشاشات ناحية الضغطات (Clicks)</td>
+<td>لأن الضغطات بتتقاس</td>
+</tr>
+<tr>
+<td>المهندسين</td>
+<td>بيطلّعوا حاجات بتطوّل الـ Session Length</td>
+<td>لأن الخط ده على الـ Dashboard</td>
+</tr>
+<tr>
+<td>مديري المنتج (PMs)</td>
+<td>بيأجّلوا شغل بيساعد الناس لكن مش بيحرك الرقم</td>
+<td>لأن الرقم هو إزاي التقدم بيتحكم عليه</td>
+</tr>
+</tbody>
+</table></div>
+<p>كل واحد بيعمل الشغل اللي قدامه. ولا حد فيهم شرير. وبعد كام Sprint:</p>
+<ul>
+<li>الشخص اللي بيستخدم المنتج بالكاد بقى موجود في النقاش.</li>
+<li>والـ Dashboard لسه أخضر. 🟢</li>
+</ul>
+<h4 id="4-jerry-muller-طغيان-الأرقام">4. Jerry Muller: طغيان الأرقام 📖</h4>
+<p>Jerry Muller كتب كتاب كامل عن الموضوع ده اسمه The Tyranny of Metrics (طغيان الأرقام). بيوثّق نفس النمط في:</p>
+<ul>
+<li>المستشفيات 🏥</li>
+<li>المدارس 🏫</li>
+<li>أقسام الشرطة 🚓</li>
+<li>الجامعات 🎓</li>
+</ul>
+<p>الرقم بياخد مكان الحاجة اللي كان بيتابعها. ومعظم الناس مش بتلاحظ غير لما الفجوة تبقى كبيرة لدرجة مينفعش تتخبى.</p>
+<blockquote>
+<p>💡 إضافة من خارج الكتاب: فيه مفهوم قريب اسمه McNamara Fallacy (مغالطة ماكنمارا): إنك تركز على اللي سهل تقيسه وتتجاهل اللي صعب تقيسه، وبعدين تفترض إن اللي مش بيتقاس مش مهم أو مش موجود. في المنتجات: سهل تقيس الضغطات، صعب تقيس إحساس المستخدم بالراحة أو الإحباط.</p>
+</blockquote>
+<hr />
+<h3 id="خامسا-دراسة-حالة-facebook-لقى-المشكلة-دي-برضه">خامساً: دراسة حالة: Facebook لقى المشكلة دي برضه</h3>
+<blockquote>
+<p>🔗 فاكر الفصل 29؟ Facebook رجع تاني، بس المرة دي من زاوية الأرقام.</p>
+</blockquote>
+<h4 id="اللي-حصل">اللي حصل</h4>
+<ul>
+<li>سنة 2018، فريق البحث الداخلي في Facebook عمل Presentation بيحذّر إن الـ Algorithm بتاع الـ News Feed كان بيستغل حاجة سمّوها "انجذاب المخ البشري للانقسام" (The human brain’s attraction to divisiveness).</li>
+</ul>
+<blockquote>
+<p>💡 معنى Divisiveness: المحتوى اللي بيقسم الناس وبيخلّيهم يتخانقوا (سياسة، دين، كورة، مواضيع مستفزة).</p>
+</blockquote>
+<h4 id="إيه-اللي-حصل-بالظبط">إيه اللي حصل بالظبط؟</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>الخطوة</th>
+<th>التفاصيل</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>الهدف (Target)</td>
+<td>الـ Engagement: Reactions، Comments، Reshares</td>
+</tr>
+<tr>
+<td>النتيجة</td>
+<td>نجح! الـ Engagement زاد ✅</td>
+</tr>
+<tr>
+<td>بس كمان</td>
+<td>المحتوى الغاضب زاد، لأن الغضب بيجيب ردود فعل بسرعة 😡</td>
+</tr>
+<tr>
+<td>وكمان</td>
+<td>المعلومات الغلط (Misinformation) انتشرت لنفس السبب</td>
+</tr>
+<tr>
+<td>فريق البحث</td>
+<td>اقترح حلول</td>
+</tr>
+<tr>
+<td>الشركة</td>
+<td>ماطبقتش الحلول بشكل يحل المشكلة الأساسية، والـ Engagement فضل في قلب طريقة إدارة البيزنس</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="إزاي-عرفنا">إزاي عرفنا؟</h4>
+<p>سنة 2021، Frances Haugen شاركت المستندات الداخلية مع Wall Street Journal. والملفات دي وضّحت إن:</p>
+<ul>
+<li>باحثين Facebook فهموا المشكلة.</li>
+<li>وكتبوها بكلام واضح وصريح.</li>
+<li>والرقم فضل يكسب برضه. (The metric kept winning anyway.)</li>
+</ul>
+<h4 id="الدرس-الأعمق">الدرس الأعمق ⭐</h4>
+<blockquote>
+<p>Goodhart’s Law مش بس بيشوّه الرقم. ممكن كمان يشوّه حكم الناس اللي قضّوا وقت طويل بيتعاملوا معاه كدليل إن الأمور شغالة.</p>
+</blockquote>
+<p>يعني الموضوع مش بس إن الرقم بقى مضلل. الموضوع إن الناس نفسهم بقوا مش قادرين يشوفوا غيره، حتى لما فريقهم البحثي كتبلهم المشكلة بالحرف.</p>
+<blockquote>
+<p>🔗 ربط بالفصل 31 و 32: لما الرقم يبقى هو اللي الإدارة بتحكم بيه، والأوضة كلها متفقة عليه، صوت الباحثين اللي بيحذّروا بيتدفن، زي تحذير الـ Focus Groups في New Coke بالظبط.</p>
+</blockquote>
+<hr />
+<h3 id="سادسا-الحل-الأول-اسأل-سؤال-أسوأ-حالة">سادساً: الحل الأول: اسأل سؤال "أسوأ حالة"</h3>
+<h4 id="الأرقام-مفيدة">الأرقام مفيدة</h4>
+<p>الكاتب مش ضد الأرقام:</p>
+<blockquote>
+<p>الأرقام مفيدة. المشكلة بتبدأ لما الفريق يتعامل معاها كأنها المستخدم.
+(Trouble starts when the team treats them like the user.)</p>
+</blockquote>
+<h4 id="السؤال">السؤال</h4>
+<p>قبل ما أي رقم يتحط على الـ Dashboard كهدف، اسأل سؤال واحد:</p>
+<blockquote>
+<p>"إيه أسوأ طريقة ممكن حد يوصل بيها للرقم ده؟"
+(What is the worst way someone could hit this number?)
+"إيه اللي ممكن يزوّده، وفي نفس الوقت يخلّي المنتج أوحش لأي حد مش باصص على الشارت؟"</p>
+</blockquote>
+<h4 id="لو-عرفت-تجاوب">لو عرفت تجاوب...</h4>
+<blockquote>
+<p>لو تقدر تجاوب السؤال ده، تبقى لقيت طريقة الفشل اللي مستنياك (The Failure Mode Waiting for You).</p>
+</blockquote>
+<p>وهي هتظهر عاجلاً أو آجلاً لو الفريق فضل يجري ورا الرقم. الفكرة إنك تشوف الفجوة بدري، وإنت لسه تقدر تعمل حاجة.</p>
+<p>والكاتب بيحب السؤال ده لأنه:</p>
+<blockquote>
+<p>بيخلّي الفرق تقول النسخة الوحشة بصوت عالي قبل ما تطلّعها.</p>
+</blockquote>
+<h4 id="مثال-تطبيقي-من-عندي-للتوضيح-سؤال-أسوأ-حالة-على-أرقام-مشهورة">مثال تطبيقي (من عندي للتوضيح): سؤال أسوأ حالة على أرقام مشهورة</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>الرقم المستهدف</th>
+<th>أسوأ طريقة توصل بيه</th>
+<th>المستخدم بيحس بإيه</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Session Length ⬆️</td>
+<td>تخلّي الحاجات صعب تتلاقي، فالمستخدم يقعد يدوّر أكتر</td>
+<td>تايه ومتضايق</td>
+</tr>
+<tr>
+<td>DAU ⬆️</td>
+<td>تبعت إشعارات كتير تجيبه بالعافية كل يوم</td>
+<td>مزعوج (🔗 الفصل 29)</td>
+</tr>
+<tr>
+<td>Clicks ⬆️</td>
+<td>عناوين Clickbait وزراير في أماكن بتتداس بالغلط</td>
+<td>متخدوع</td>
+</tr>
+<tr>
+<td>Conversion Rate ⬆️</td>
+<td>خانة متعلّم عليها مسبقاً بتشترك في حاجة زيادة</td>
+<td>اتنصب عليه</td>
+</tr>
+<tr>
+<td>Retention ⬆️</td>
+<td>تخلّي إلغاء الاشتراك صعب جداً</td>
+<td>محبوس</td>
+</tr>
+<tr>
+<td>NPS ⬆️</td>
+<td>تسأل السؤال بس في أسعد لحظة، أو تقول "ادّينا 10 من فضلك 🙏"</td>
+<td>الرقم مالوش علاقة بالحقيقة</td>
+</tr>
+<tr>
+<td>Support Tickets ⬇️</td>
+<td>تخبّي زرار "تواصل معانا" 😱</td>
+<td>المشاكل موجودة، بس مش لاقي حد يشتكيله</td>
+</tr>
+</tbody>
+</table></div>
+<p>لاحظ المثال الأخير: الشكاوى قلّت، والـ Dashboard فرحان. بس ده مش لأن المشاكل قلّت، ده لأن المستخدم مش لاقي يشتكي فين!</p>
+<blockquote>
+<p>🔗 ربط بالفصل 24: كتير من الطرق دي هي Dark Patterns و Manipulative Nudges.</p>
+<p>💡 إضافة من خارج الكتاب (أسلوب عملي جداً): فرق كتير بتستخدم حاجة اسمها Counter-metric أو Guardrail Metric (رقم حارس): كل رقم بتحاول تزوّده، تحط جنبه رقم يمسك النسخة الوحشة.
+- بتزوّد Session Length؟ ← راقب كمان Task Success (المستخدم خلّص اللي جه عشانه؟).
+- بتزوّد DAU بالإشعارات؟ ← راقب كمان عدد اللي بيقفلوا الإشعارات أو بيمسحوا التطبيق.
+- بتقلل Support Tickets؟ ← راقب كمان التقييمات في الـ App Store.</p>
+</blockquote>
+<hr />
+<h3 id="سابعا-الحل-التاني-الرقم-مش-هو-المستخدم">سابعاً: الحل التاني: الرقم مش هو المستخدم</h3>
+<h4 id="الأرقام-بتبعد-عن-الواقع-أسرع-لما">الأرقام بتبعد عن الواقع أسرع لما...</h4>
+<blockquote>
+<p>الأرقام بتنحرف عن الواقع أسرع لما الفرق تبطّل تكلّم المستخدمين.</p>
+</blockquote>
+<ul>
+<li>لما الأرقام شكلها حلو، الناس بتحس بضغط أقل إنها تروح تتأكد.</li>
+<li>الـ Dashboard بيعمل نوع هادي من الثقة (A Quiet Kind of Confidence).</li>
+<li>الحاجات باينة تمام، فالناس بتفترض إنها تمام.</li>
+</ul>
+<h4 id="وفي-نفس-الوقت-المستخدمين">وفي نفس الوقت، المستخدمين...</h4>
+<ul>
+<li>بيتأقلموا (Adapting)</li>
+<li>بيعملوا حلول بديلة (Workarounds) 🔗 الفصل 27</li>
+<li>بيستحملوا Friction محدش صلّحه</li>
+<li>وبعضهم قرّب يمشي 🔗 الفصل 30</li>
+</ul>
+<p>الشارت ممكن يبان صحي، والـ Support Tickets بتتملي بـ نفس الشكوى.</p>
+<blockquote>
+<p>مش هتشوف ده على الشارت غير لما الانهيار يظهر متأخر جداً إنك تلحقه.</p>
+</blockquote>
+<p>زي الترمومتر في الميه الساقعة: هتفضل شايف 37 لحد ما المريض يتعب جداً فجأة.</p>
+<h4 id="الفرق-اللي-بتتجنب-ده-بتعمل-إيه">الفرق اللي بتتجنب ده بتعمل إيه؟</h4>
+<p>مش عندهم أرقام سحرية (Magic Metrics). هما بيعملوا حاجات بسيطة:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>لما...</th>
+<th>بيعملوا...</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>الأرقام شكلها حلو</td>
+<td>Usability Sessions (جلسات اختبار مع مستخدمين حقيقيين)</td>
+</tr>
+<tr>
+<td>الـ Retention شكله صحي</td>
+<td>بيقروا الـ Support Tickets</td>
+</tr>
+</tbody>
+</table></div>
+<p>ليه؟</p>
+<ul>
+<li>❌ مش لأنهم بيكرهوا البيانات</li>
+<li>✅ لأنهم عارفين إن الأرقام والتجربة الحقيقية اللي الناس عايشاها (Lived Experience) ممكن يبعدوا عن بعض لفترة طويلة</li>
+</ul>
+<p>والكاتب بيقول:</p>
+<blockquote>
+<p>أنا بثق في الفرق أكتر لما تفضل تبص، حتى بعد ما الـ Dashboard يقولها "ريّح".</p>
+<p>💡 إضافة من خارج الكتاب: فيه جملة مشهورة في الـ UX بتلخص الفكرة دي: "الأرقام بتقولك إيه اللي بيحصل (What)، والبحث مع المستخدمين بيقولك ليه (Why)." يعني محتاج الاتنين مع بعض: Quantitative Research (البحث الكمي: أرقام) و Qualitative Research (البحث النوعي: كلام وملاحظة). ولو حابب تقرا أكتر، فيه إطار من Google اسمه HEART Framework بيحاول يربط الأرقام بتجربة المستخدم: Happiness (السعادة)، Engagement (التفاعل)، Adoption (التبني)، Retention (الاستمرار)، Task Success (نجاح المهمة).</p>
+</blockquote>
+<h4 id="الجملة-الختامية">الجملة الختامية</h4>
+<blockquote>
+<p>الرقم بدأ كإشارة. وبعدين أخد مكان المستخدم.
+(The metric started as a signal. Then it took the user’s place.)</p>
+</blockquote>
+<hr />
+<h3 id="الربط-بالفصول-اللي-فاتت">🔗 الربط بالفصول اللي فاتت</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>الفصل</th>
+<th>الربط بالفصل 34</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>21</td>
+<td>هناك قال: “الـ 90% Completion Rate معناها إن المستخدمين أخدوا اللي جم عشانه؟” وقال إن المنتجات ممكن تفشل و"كل الأرقام كانت كويسة". الفصل ده بيشرح ليه</td>
+</tr>
+<tr>
+<td>24</td>
+<td>الـ Dashboard مش بيشوف الإحساس. والطرق الوحشة للوصول للرقم غالباً Dark Patterns</td>
+</tr>
+<tr>
+<td>27</td>
+<td>المستخدمين بيعملوا Workarounds والرقم مش بيوريها</td>
+</tr>
+<tr>
+<td>29</td>
+<td>Facebook نفسه: هناك من زاوية الانتباه، وهنا من زاوية الرقم</td>
+</tr>
+<tr>
+<td>30</td>
+<td>المستخدمين بيستسلموا بهدوء والـ Dashboard لسه أخضر</td>
+</tr>
+<tr>
+<td>31 و 32</td>
+<td>لما الرقم يبقى اللي الإدارة بتحكم بيه والأوضة متفقة عليه، التحذير بيتدفن</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="قسم-عقل-المؤسسة-لحد-دلوقتي">قسم "عقل المؤسسة" لحد دلوقتي</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>الفصل</th>
+<th>السؤال</th>
+<th>الرسالة</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>31</td>
+<td>ليه بنطلّع اللي المدير عايزه؟</td>
+<td>السلطة بتتفهم غلط على إنها دليل</td>
+</tr>
+<tr>
+<td>32</td>
+<td>ليه الاجتماعات بتطلّع قرارات باهتة؟</td>
+<td>المجموعة بتتكتم شكوكها وبتتأكد زيادة</td>
+</tr>
+<tr>
+<td>33</td>
+<td>ليه بنتحمس نبدأ من الأول؟</td>
+<td>الجديد بيبان أسهل والقديم بيبان أوحش</td>
+</tr>
+<tr>
+<td>34</td>
+<td>ليه الأرقام بتضللنا؟</td>
+<td>لما الرقم يبقى هدف، بيبطّل يمثّل المستخدم</td>
+</tr>
+</tbody>
+</table></div>
+<p>الخيط المشترك: في كل فصل من القسم ده، فيه حاجة بتاخد مكان المستخدم: رأي المدير (31)، رأي الأوضة (32)، حماس الفريق (33)، والرقم (34). والكتاب كل مرة بيرجّعك لنفس النقطة: ارجع للمستخدم الحقيقي.</p>
+<hr />
+<h3 id="لو-حد-سألك-في-الامتحان-الفصل-بيقول-إيه">📝 لو حد سألك في الامتحان: الفصل بيقول إيه؟</h3>
+<ol>
+<li>الفريق بيختار رقم منطقي يتابع بيه المنتج، وبعدين الرقم بيبقى هو الهدف وبيسوق الشغل.</li>
+<li>ده بيحصل بهدوء في اجتماعات عادية، ومفيش لحظة فشل واضحة.</li>
+<li>Goodhart’s Law (1975): لما المقياس يبقى هدف، بيبطّل يكون مقياس كويس.</li>
+<li>Campbell’s Law: كل ما المؤشر يتستخدم أكتر في القرارات، كل ما يتعرض لضغط إنه يتفسد.</li>
+<li>Cobra Effect: مكافأة الكوبرا الميتة خلّت الناس تربي كوبرا، والعدد زاد. الرقم اتظبط والهدف بقى أوحش.</li>
+<li>الانحراف مش محتاج غش، بيحصل بالشغل العادي لكل واحد في الفريق.</li>
+<li>Jerry Muller: كتاب The Tyranny of Metrics، نفس النمط في المستشفيات والمدارس والشرطة والجامعات.</li>
+<li>Facebook 2018: الباحثين حذّروا من استغلال الانقسام، والرقم فضل يكسب.</li>
+<li>الحل: اسأل "إيه أسوأ طريقة نوصل بيها للرقم ده؟" وفضّل كلّم المستخدمين حتى لما الأرقام حلوة.</li>
+</ol>
+<hr />
+<h3 id="اختبر-نفسك-بسرعة">✅ اختبر نفسك بسرعة</h3>
+<p>س1: اشرح Goodhart’s Law بمثال من حياتك.
+لما المقياس يبقى هدف، بيبطّل يكون مقياس كويس. زي الدرجات في المدرسة: لما بقت هي الهدف، الطلبة بقوا يحفظوا عشان الامتحان بدل ما يفهموا، فالدرجة بطّلت توضح الطالب فاهم ولا لأ.</p>
+<p>س2: إيه الفرق بين Goodhart’s Law و Campbell’s Law؟
+الاتنين قريبين. Goodhart بيقول إن المقياس بيفقد قيمته لما يبقى هدف. Campbell بيأكد بشكل أحدّ إن كل ما المؤشر يتستخدم في قرارات مهمة، كل ما بيتعرض لضغوط التلاعب والفساد.</p>
+<p>س3: إيه الدرس من قصة الكوبرا؟
+إن الرقم ممكن يتحقق بشكل مثالي (كوبرا ميتة كتير اتسلمت)، والهدف الحقيقي يبقى أوحش (كوبرا أكتر في البلد).</p>
+<p>س4: الكاتب بيقول إن الانحراف "مش محتاج غش". يعني إيه؟
+يعني محدش بيتلاعب عن قصد. كل واحد بيعمل شغله العادي: المصمم بيزوّد الضغطات، والمهندس بيطوّل الجلسة، والـ PM بيأجّل الحاجات اللي مش بتحرك الرقم. والنتيجة إن المستخدم بيختفي من النقاش.</p>
+<p>س5: إيه السؤال اللي لازم تسأله قبل ما رقم يتحط كهدف؟
+"إيه أسوأ طريقة ممكن حد يوصل بيها للرقم ده؟ إيه اللي ممكن يزوّده ويخلّي المنتج أوحش للمستخدم؟"</p>
+<p>س6: الـ Support Tickets قلّت 50% الشهر ده. هل ده خبر حلو أكيد؟
+مش أكيد. ممكن المشاكل قلّت فعلاً، وممكن المستخدمين مش لاقيين يشتكوا فين، أو استسلموا ومشيوا. لازم تتأكد بالكلام مع المستخدمين وقراية التقييمات.</p></section>
+<section id="people" class="prose"><h2>العلماء والتجارب ودراسات الحالة</h2><div class="table-wrap"><table><thead><tr><th>الاسم</th><th>السنة</th><th>التجربة / الإسهام</th></tr></thead><tbody><tr><td>Charles Goodhart</td><td class="yr">1975</td><td>اقتصادي، صاحب Goodhart’s Law</td></tr><tr><td>Donald T. Campbell</td><td class="yr">—</td><td>عالم اجتماع، صاحب Campbell’s Law</td></tr><tr><td>Jerry Muller</td><td class="yr">—</td><td>كاتب The Tyranny of Metrics</td></tr><tr><td>British Colonial India</td><td class="yr">—</td><td>قصة مكافأة الكوبرا الميتة</td></tr><tr><td>Facebook</td><td class="yr">2018</td><td>الباحثين حذّروا من استغلال الانقسام، والـ Engagement فضل يكسب</td></tr><tr><td>Frances Haugen</td><td class="yr">2021</td><td>سرّبت المستندات الداخلية لـ Wall Street Journal</td></tr><tr><td>Marilyn Strathern</td><td class="yr">—</td><td>صاحبة الصياغة المشهورة لقانون Goodhart (إضافة)</td></tr></tbody></table></div></section>
+<section id="case" class="prose"><h2>مثال / دراسة حالة</h2><p>Facebook (2018): الباحثين جوه الشركة حذّروا إن الـ Algorithm بيكافئ المحتوى المثير للانقسام، لكن الـ Engagement فضل هو اللي بيكسب. وفي الهند الاستعمارية، مكافأة الكوبرا الميتة خلت الناس تربّي كوبرا عشان تاخد المكافأة (Cobra Effect).</p></section>
+<section id="terms" class="prose"><h2>أهم المصطلحات</h2><div class="table-wrap"><table class="terms"><thead><tr><th>المصطلح</th><th>المعنى</th></tr></thead><tbody><tr><td lang="en" dir="ltr" class="term">Metric</td><td>رقم أو مقياس بنتابع بيه أداء المنتج</td></tr><tr><td lang="en" dir="ltr" class="term">Measure</td><td>مقياس</td></tr><tr><td lang="en" dir="ltr" class="term">Target</td><td>هدف</td></tr><tr><td lang="en" dir="ltr" class="term">Signal</td><td>إشارة أو مؤشر</td></tr><tr><td lang="en" dir="ltr" class="term">Dashboard</td><td>لوحة الأرقام والرسومات البيانية</td></tr><tr><td lang="en" dir="ltr" class="term">Daily Active Users (DAU)</td><td>عدد المستخدمين النشطين يومياً</td></tr><tr><td lang="en" dir="ltr" class="term">Retention</td><td>نسبة المستخدمين اللي بيرجعوا للمنتج</td></tr><tr><td lang="en" dir="ltr" class="term">NPS (Net Promoter Score)</td><td>قد إيه المستخدمين ممكن يرشحوا المنتج (من 0 لـ 10)</td></tr><tr><td lang="en" dir="ltr" class="term">Session Length</td><td>مدة استخدام المنتج في المرة الواحدة</td></tr><tr><td lang="en" dir="ltr" class="term">Engagement / Engagement Score</td><td>التفاعل / مقياس التفاعل</td></tr><tr><td lang="en" dir="ltr" class="term">Clicks</td><td>الضغطات</td></tr><tr><td lang="en" dir="ltr" class="term">Reactions / Comments / Reshares</td><td>ردود الفعل / التعليقات / إعادة المشاركة</td></tr><tr><td lang="en" dir="ltr" class="term">Quantitative Indicator</td><td>مؤشر رقمي</td></tr><tr><td lang="en" dir="ltr" class="term">Optimize / Optimized</td><td>يحسّن الرقم / اتحسّن</td></tr><tr><td lang="en" dir="ltr" class="term">Drift</td><td>انحراف تدريجي</td></tr><tr><td lang="en" dir="ltr" class="term">Failure Mode</td><td>الطريقة اللي الحاجة ممكن تفشل بيها</td></tr></tbody></table></div><p class="muted">كل المصطلحات في <a href="../glossary.html">القاموس</a>.</p></section>
+<section id="summary" class="summary prose"><h2>ملخص سريع للمراجعة</h2><ul><li>Goodhart&#x27;s Law: «لما الرقم يبقى هدف، بيبطّل يبقى مقياس كويس».</li><li>Campbell&#x27;s Law: كل ما مؤشر يُستخدم أكتر في القرارات، كل ما يتعرض للتلاعب ويشوّه اللي بيقيسه.</li><li>Proxy Metric: الرقم مؤشر بديل لحاجة مش بنقدر نقيسها مباشرة (زي الترمومتر والصحة).</li><li>مثال الترمومتر: الممرضة ممكن تعالج المريض، أو تحط الترمومتر في ماية ساقعة. الرقم هيبقى تمام والمريض لسه تعبان.</li><li>الحل: اسأل «إيه أسوأ طريقة نحرّك بيها الرقم ده؟»، وحط Counter-Metrics، وارجع للمستخدم الحقيقي دايماً.</li></ul></section>
+<section id="apply" class="apply"><h2>طبّقها في شغلك</h2><ul class="checks"><li><label><input type="checkbox" data-key="34-0"><span>لكل North Star Metric حط Counter-Metric بيحمي تجربة المستخدم.</span></label></li><li><label><input type="checkbox" data-key="34-1"><span>اقرا قصص وتسجيلات مستخدمين جنب الـ Dashboard.</span></label></li></ul></section>
+<section id="takeaway" class="takeaway"><h2>الخلاصة</h2><p><mark>الرقم بيبدأ كمؤشر على حال المستخدم، ولما تجري وراه بزيادة بيبقى هو الهدف والمستخدم بيختفي.</mark></p></section>
+<div class="done-row"><button type="button" class="done-btn" data-ch="34" aria-pressed="false">خلّصت مذاكرة الفصل ده</button></div>
+</article>
+<nav class="pager" aria-label="التنقل بين الفصول"><a class="prev" href="33-a-redesign-wont-save-you.html"><span>اللي فات</span>الـ Redesign مش هينقذك</a><a class="next" href="35-the-roadmap-ate-the-user.html"><span>اللي جاي</span>الـ Roadmap أكل المستخدم</a></nav>
+</main>
+<nav class="onpage" aria-label="في الصفحة دي"><p>في الصفحة دي</p><ol><li class="l2"><a href="#idea" dir="auto">الفكرة في جملة</a></li><li class="l2"><a href="#full" dir="auto">الشرح الكامل</a></li><li class="l3"><a href="#الفصل-كله-في-جملة-واحدة" dir="auto">الفصل كله في جملة واحدة</a></li><li class="l3"><a href="#الفكرة-الأساسية-tldr" dir="auto">الفكرة الأساسية (TL;DR)</a></li><li class="l3"><a href="#أولا-الفكرة-الأهم-في-الفصل-الترمومتر" dir="auto">أولاً: الفكرة الأهم في الفصل: الترمومتر 🌡️</a></li><li class="l3"><a href="#ثانيا-أمثلة-من-الحياة-العادية" dir="auto">ثانياً: أمثلة من الحياة العادية</a></li><li class="l3"><a href="#ثالثا-المشكلة-الرقم-بيبقى-هو-الشغل" dir="auto">ثالثاً: المشكلة: الرقم بيبقى هو الشغل</a></li><li class="l3"><a href="#رابعا-العلم-ورا-الكلام-ده" dir="auto">رابعاً: العلم ورا الكلام ده</a></li><li class="l3"><a href="#خامسا-دراسة-حالة-facebook-لقى-المشكلة-دي-برضه" dir="auto">خامساً: دراسة حالة: Facebook لقى المشكلة دي برضه</a></li><li class="l3"><a href="#سادسا-الحل-الأول-اسأل-سؤال-أسوأ-حالة" dir="auto">سادساً: الحل الأول: اسأل سؤال &quot;أسوأ حالة&quot;</a></li><li class="l3"><a href="#سابعا-الحل-التاني-الرقم-مش-هو-المستخدم" dir="auto">سابعاً: الحل التاني: الرقم مش هو المستخدم</a></li><li class="l3"><a href="#الربط-بالفصول-اللي-فاتت" dir="auto">🔗 الربط بالفصول اللي فاتت</a></li><li class="l3"><a href="#لو-حد-سألك-في-الامتحان-الفصل-بيقول-إيه" dir="auto">📝 لو حد سألك في الامتحان: الفصل بيقول إيه؟</a></li><li class="l3"><a href="#اختبر-نفسك-بسرعة" dir="auto">✅ اختبر نفسك بسرعة</a></li><li class="l2"><a href="#people" dir="auto">العلماء والتجارب</a></li><li class="l2"><a href="#case" dir="auto">مثال / دراسة حالة</a></li><li class="l2"><a href="#terms" dir="auto">أهم المصطلحات</a></li><li class="l2"><a href="#summary" dir="auto">ملخص سريع للمراجعة</a></li><li class="l2"><a href="#apply" dir="auto">طبّقها في شغلك</a></li></ol></nav>
+</div>
+<footer class="foot">
+  <p>الأفكار الأصلية والصور ملك <a href="https://productdesignpsychology.com/">Wouter de Bres</a> وكتاب Product Design Psychology، والصور معروضة من موقع الكتاب نفسه. الشرح هنا ملاحظات مذاكرة بالعربي لغرض تعليمي وغير تجاري، ومش ترجمة للكتاب ولا تابع له رسميًا. لو الشرح عجبك، اقرا الكتاب الأصلي وادعم الكاتب.</p>
+  <p>اتعمل بواسطة <a href="https://github.com/OSA98">Osama Abdelnaser</a>، Product Designer. الكود والملفات على <a href="https://github.com/OSA98/product-design-psychology-arabic">GitHub</a>.</p>
+</footer>
+<script src="../assets/app.js"></script>
+</body>
+</html>
