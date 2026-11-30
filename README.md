@@ -103,7 +103,7 @@
 ## تحميل
 
 - **Download ZIP:** من زرار `Code` ← `Download ZIP` فوق.
-- **Notion:** نزّل `Product-Design-Psychology-Notion.zip` من [Releases](../../releases) أو من فولدر [notion/](notion/)، وفي Notion: `Settings` ← `Import` ← `Markdown & CSV`.
+- **Notion:** نزّل [Product-Design-Psychology-Notion.zip](notion/Product-Design-Psychology-Notion.zip) من فولدر [notion/](notion/)، وفي Notion: `Settings` ← `Import` ← `Markdown & CSV`.
 
 ## ملاحظة عن الحقوق
 
